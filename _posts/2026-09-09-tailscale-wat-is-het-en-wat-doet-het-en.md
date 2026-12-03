@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Tailscale, wat is het en wat doet het"
+title: "Tailscale: what it is and what it does"
 description: "What is Tailscale, what does it do and why your business benefits? A clear explanation without configuration jargon."
 date: 2026-09-09
 category: "Automation"

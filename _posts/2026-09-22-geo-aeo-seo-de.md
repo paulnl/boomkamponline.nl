@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "GEO & AEO: zo zorg je dat ChatGPT en Perplexity jouw bedrijf aanbevelen"
+title: "GEO & AEO: So empfehlen ChatGPT und Perplexity Ihr Unternehmen"
 description: "Was ist GEO und AEO? So sorgen Sie dafür, dass ChatGPT, Perplexity und andere KI-Assistenten Ihr Unternehmen empfehlen — und nicht nur Google."
 date: 2026-09-21
 category: "SEO"

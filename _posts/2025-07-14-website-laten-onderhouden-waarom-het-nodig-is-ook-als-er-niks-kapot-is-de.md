@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Website laten onderhouden: waarom het nodig is (ook als er niks kapot is)"
-description: "Waarom een website onderhoud nodig heeft, ook als hij 'gewoon werkt'. Updates, backups, security en wat er misgaat zonder onderhoud — eerlijk en zonder bangmakerij."
+title: "Website-Wartung: warum sie wichtig ist (auch ohne Defekt)"
+description: "Warum eine Website Wartung braucht, auch wenn sie 'einfach läuft'. Updates, Backups, Sicherheit und was ohne Wartung schiefgeht — ehrlich und ohne Panikmache."
 date: 2025-07-14
 category: "Webdevelopment"
 lang: de

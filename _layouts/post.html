@@ -32,7 +32,80 @@
   {% for t in translations %}
   <link rel="alternate" hreflang="{{ t.lang }}" href="https://boomkamponline.nl{{ t.url }}">
   {% endfor %}
-  <link rel="alternate" hreflang="x-default" href="https://boomkamponline.nl{{ page.url }}">
+  {% assign default_translation = translations | where: "lang", "nl" | first %}
+  <link rel="alternate" hreflang="x-default" href="https://boomkamponline.nl{{ default_translation.url | default: page.url }}">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "@id": "https://boomkamponline.nl{{ page.url }}#article",
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://boomkamponline.nl{{ page.url }}"
+        },
+        "headline": {{ page.title | jsonify }},
+        "description": {{ page.description | default: page.excerpt | strip_html | truncatewords: 30 | jsonify }},
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://boomkamponline.nl{{ page.image | default: '/images/og-image.jpg' }}"
+        },
+        "datePublished": "{{ page.date | date_to_xmlschema }}",
+        "dateModified": "{{ page.last_modified_at | default: page.date | date_to_xmlschema }}",
+        "inLanguage": "{{ page.lang | default: 'nl' }}",
+        "wordCount": {{ page.content | strip_html | number_of_words }},
+        "articleSection": {{ page.category | default: 'Algemeen' | jsonify }},
+        "author": {
+          "@type": "Person",
+          "@id": "https://boomkamponline.nl/#person",
+          "name": "Paul Boomkamp",
+          "url": "https://boomkamponline.nl/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://boomkamponline.nl/#business",
+          "name": "BoomkampOnline.NL",
+          "url": "https://boomkamponline.nl/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://boomkamponline.nl/images/logo-full-dark.png"
+          }
+        },
+        "isPartOf": {
+          "@type": "Blog",
+          "@id": "https://boomkamponline.nl/blog/#blog",
+          "name": "BoomkampOnline.NL Blog",
+          "url": "https://boomkamponline.nl/blog/"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://boomkamponline.nl/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://boomkamponline.nl/blog/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": {{ page.title | jsonify }},
+            "item": "https://boomkamponline.nl{{ page.url }}"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
