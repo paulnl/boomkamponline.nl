@@ -1,21 +1,61 @@
 <!-- =====================================================
      CTA-blok voor blog/posts — herbruikbare include.
-     Link is een tijdelijke placeholder (vervang door de
-     echte contactpagina of het contactformulier zodra bekend).
+     Bevat een contextuele interne link naar de passende
+     dienstpagina op basis van page.post_id.
      ===================================================== -->
 {% assign cta_lang = page.lang | default: 'nl' %}
+
+{% comment %} Contextuele dienstlink per post_id {% endcomment %}
+{% case page.post_id %}
+{% when 'n8n-introductie', 'ai-in-n8n', 'agentic-ai-n8n', 'nocobase-no-code-platform', 'smart-automation-iot', 'ai-agent-guardrails', 'huisautomatisering-energie' %}
+  {% assign cta_service_url = '/services/n8n-automation/' %}
+  {% assign cta_service_key = 'automation' %}
+{% when 'tailscale', 'cyberbeveiligingswet-nis2-mkb' %}
+  {% assign cta_service_url = '/services/linux-server/' %}
+  {% assign cta_service_key = 'server' %}
+{% when 'typo3-kiezen', 'typo3-vs-wordpress', 'website-laten-bouwen-checklist', 'website-onderhoud', 'duidelijke-website', 'ai-ready-websites', 'agents-als-bezoeker', 'geo-aeo-seo', 'seo-kleine-bedrijven' %}
+  {% assign cta_service_url = '/services/php-laravel/' %}
+  {% assign cta_service_key = 'development' %}
+{% else %}
+  {% assign cta_service_url = '' %}
+{% endcase %}
+
 <div class="cta-blog">
   {% if cta_lang == 'en' %}
     <h3 class="cta-blog-title">Need help with this?</h3>
     <p class="cta-blog-text">I provide remote PHP, Laravel and N8N development — from a single fix to a complete workflow.</p>
     <a class="cta-blog-btn" href="https://boomkamponline.nl/#contact">Get in touch</a>
+    {% if cta_service_url != '' %}
+      {% case cta_service_key %}
+      {% when 'automation' %}{% assign cta_service_label = 'More about n8n & automation' %}
+      {% when 'server' %}{% assign cta_service_label = 'More about Linux & server management' %}
+      {% else %}{% assign cta_service_label = 'More about web development' %}
+      {% endcase %}
+      <a class="cta-blog-service" href="https://boomkamponline.nl{{ cta_service_url }}">&rarr; {{ cta_service_label }}</a>
+    {% endif %}
   {% elsif cta_lang == 'de' %}
     <h3 class="cta-blog-title">Brauchen Sie Hilfe dabei?</h3>
     <p class="cta-blog-text">Ich biete Remote-Entwicklung für PHP, Laravel und n8n — von einem einzelnen Fix bis zum kompletten Workflow.</p>
     <a class="cta-blog-btn" href="https://boomkamponline.nl/#contact">Kontakt aufnehmen</a>
+    {% if cta_service_url != '' %}
+      {% case cta_service_key %}
+      {% when 'automation' %}{% assign cta_service_label = 'Mehr über n8n & Automatisierung' %}
+      {% when 'server' %}{% assign cta_service_label = 'Mehr über Linux & Serververwaltung' %}
+      {% else %}{% assign cta_service_label = 'Mehr über Webentwicklung' %}
+      {% endcase %}
+      <a class="cta-blog-service" href="https://boomkamponline.nl{{ cta_service_url }}">&rarr; {{ cta_service_label }}</a>
+    {% endif %}
   {% else %}
     <h3 class="cta-blog-title">Hulp nodig bij dit onderwerp?</h3>
     <p class="cta-blog-text">Ik bied remote PHP-, Laravel- en n8n-ontwikkeling — van een losse fix tot een complete workflow.</p>
     <a class="cta-blog-btn" href="https://boomkamponline.nl/#contact">Neem contact op</a>
+    {% if cta_service_url != '' %}
+      {% case cta_service_key %}
+      {% when 'automation' %}{% assign cta_service_label = 'Meer over n8n & automatisering' %}
+      {% when 'server' %}{% assign cta_service_label = 'Meer over Linux & serverbeheer' %}
+      {% else %}{% assign cta_service_label = 'Meer over webontwikkeling' %}
+      {% endcase %}
+      <a class="cta-blog-service" href="https://boomkamponline.nl{{ cta_service_url }}">&rarr; {{ cta_service_label }}</a>
+    {% endif %}
   {% endif %}
 </div>
