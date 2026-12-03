@@ -88,6 +88,22 @@ permalink: /blog/
             "item": "https://boomkamponline.nl/blog/"
           }
         ]
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://boomkamponline.nl/blog/#itemlist",
+        "name": "Recente blogartikelen",
+        "itemListOrder": "https://schema.org/ItemListOrderDescending",
+        "itemListElement": [
+          {% for post in site.posts limit:10 %}
+          {
+            "@type": "ListItem",
+            "position": {{ forloop.index }},
+            "url": "https://boomkamponline.nl{{ post.url }}",
+            "name": {{ post.title | jsonify }}
+          }{% unless forloop.last %},{% endunless %}
+          {% endfor %}
+        ]
       }
     ]
   }
