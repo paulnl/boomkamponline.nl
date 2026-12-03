@@ -714,7 +714,54 @@
     },
     "meta.description": "Remote PHP-, Laravel- en Linux-support en n8n-automatisering. Effectieve hulp voor developers en bedrijven.",
     "meta.ogtitle": "BoomkampOnline — Remote PHP, Laravel, Linux & Automatisering",
-    "meta.ogdescription": "Remote PHP-, Laravel- en Linux-support en n8n-automatisering. Effectieve hulp voor developers en bedrijven."
+    "meta.ogdescription": "Remote PHP-, Laravel- en Linux-support en n8n-automatisering. Effectieve hulp voor developers en bedrijven.",
+    "faq": {
+      "label": "FAQ",
+      "title": "Veelgestelde vragen",
+      "subtitle": "Antwoorden op de vragen die ik het vaakst krijg.",
+      "items": [
+        {
+          "q": "Wat doet BoomkampOnline.NL precies?",
+          "a": "Ik help kleine bedrijven en bureaus met websites, servers en automatisering — van PHP/Laravel-ontwikkeling en Linux-serverbeheer tot n8n-workflows en AI-implementatie. Remote, zonder langlopende contracten."
+        },
+        {
+          "q": "Werk je remote of op locatie?",
+          "a": "Ik werk remote en ben wereldwijd beschikbaar. Communiceren gaat via e-mail, WhatsApp, Discord of een videogesprek."
+        },
+        {
+          "q": "Wat kost een project?",
+          "a": "Dat hangt af van de klus. Richtprijzen: PHP & Laravel vanaf $25, Linux & serverbeheer vanaf $30 en n8n-automatisering vanaf $50. Een Remote Technical Fix (één concreet probleem) kost $30–35. Je krijgt altijd een voorstel met prijs vóór ik start."
+        },
+        {
+          "q": "Zijn er langlopende contracten nodig?",
+          "a": "Nee. Ik werk per project of per opdracht. Geen abonnementen of verplichte doorlopende contracten."
+        },
+        {
+          "q": "Hoe snel kun je een technisch probleem oplossen?",
+          "a": "Een concreet probleem pak ik meestal binnen 48 uur op. Bij de Remote Technical Fix analyseer ik het probleem, los het op en leg kort de oorzaak uit."
+        },
+        {
+          "q": "Hoe verloopt een project?",
+          "a": "Eerst kennismaken (meestal 30 minuten), dan een plan van aanpak met wat ik doe, hoe lang het duurt en wat het kost. Daarna de uitvoering en tot slot oplevering met nazorg."
+        },
+        {
+          "q": "Ben je ook na oplevering bereikbaar?",
+          "a": "Ja. Na oplevering ben ik bereikbaar voor vragen. Ik verdwijn niet zodra het project klaar is."
+        },
+        {
+          "q": "Met welke technologieën werk je?",
+          "a": "PHP, Laravel, Linux, Docker, n8n en AI-koppelingen. Ook voor WordPress en TYPO3 kun je bij me terecht."
+        },
+        {
+          "q": "Kun je ook bestaande websites of servers onderhouden?",
+          "a": "Ja. Ik doe onderhoud, updates, security-hardening, migraties en reparaties — ook als er (nog) niets kapot is."
+        },
+        {
+          "q": "Hoe neem ik contact op?",
+          "a": "Stuur een bericht via het contactformulier, e-mail of WhatsApp. Ik reageer binnen één werkdag."
+        }
+      ]
+    }
   },
   "en": {
     "meta": {
@@ -1431,7 +1478,54 @@
     },
     "meta.description": "Remote PHP, Laravel and Linux support plus n8n automation. Effective help for developers and businesses.",
     "meta.ogtitle": "BoomkampOnline — Remote PHP, Laravel, Linux & Automation",
-    "meta.ogdescription": "Remote PHP, Laravel and Linux support plus n8n automation. Effective help for developers and businesses."
+    "meta.ogdescription": "Remote PHP, Laravel and Linux support plus n8n automation. Effective help for developers and businesses.",
+    "faq": {
+      "label": "FAQ",
+      "title": "Frequently asked questions",
+      "subtitle": "Answers to the questions I get most often.",
+      "items": [
+        {
+          "q": "What exactly does BoomkampOnline.NL do?",
+          "a": "I help small businesses and agencies with websites, servers and automation — from PHP/Laravel development and Linux server management to n8n workflows and AI implementation. Remote, without long-term contracts."
+        },
+        {
+          "q": "Do you work remotely or on site?",
+          "a": "I work remotely and am available worldwide. We communicate via email, WhatsApp, Discord or a video call."
+        },
+        {
+          "q": "What does a project cost?",
+          "a": "That depends on the job. Guide prices: PHP & Laravel from $25, Linux & server management from $30 and n8n automation from $50. A Remote Technical Fix (one specific problem) costs $30–35. You always get a quote with the price before I start."
+        },
+        {
+          "q": "Are long-term contracts required?",
+          "a": "No. I work per project or assignment. No subscriptions or mandatory ongoing contracts."
+        },
+        {
+          "q": "How fast can you fix a technical problem?",
+          "a": "I usually pick up a specific problem within 48 hours. With the Remote Technical Fix I analyse the problem, fix it and briefly explain the cause."
+        },
+        {
+          "q": "How does a project run?",
+          "a": "First an introduction (usually 30 minutes), then a plan of action with what I do, how long it takes and what it costs. Then execution and finally delivery with aftercare."
+        },
+        {
+          "q": "Are you available after delivery?",
+          "a": "Yes. After delivery I'm available for questions. I don't disappear once the project is done."
+        },
+        {
+          "q": "Which technologies do you work with?",
+          "a": "PHP, Laravel, Linux, Docker, n8n and AI integrations. You can also come to me for WordPress and TYPO3."
+        },
+        {
+          "q": "Can you also maintain existing websites or servers?",
+          "a": "Yes. I handle maintenance, updates, security hardening, migrations and repairs — even when nothing is broken (yet)."
+        },
+        {
+          "q": "How do I get in touch?",
+          "a": "Send a message via the contact form, email or WhatsApp. I respond within one business day."
+        }
+      ]
+    }
   },
   "de": {
     "meta": {
@@ -2148,6 +2242,53 @@
     },
     "meta.description": "Remote PHP-, Laravel- und Linux-Support sowie n8n-Automatisierung. Effektive Hilfe für Entwickler und Unternehmen.",
     "meta.ogtitle": "BoomkampOnline — Remote PHP, Laravel, Linux & Automatisierung",
-    "meta.ogdescription": "Remote PHP-, Laravel- und Linux-Support sowie n8n-Automatisierung. Effektive Hilfe für Entwickler und Unternehmen."
+    "meta.ogdescription": "Remote PHP-, Laravel- und Linux-Support sowie n8n-Automatisierung. Effektive Hilfe für Entwickler und Unternehmen.",
+    "faq": {
+      "label": "FAQ",
+      "title": "Häufige Fragen",
+      "subtitle": "Antworten auf die Fragen, die ich am häufigsten bekomme.",
+      "items": [
+        {
+          "q": "Was macht BoomkampOnline.NL genau?",
+          "a": "Ich helfe kleinen Unternehmen und Agenturen bei Websites, Servern und Automatisierung — von PHP/Laravel-Entwicklung und Linux-Serververwaltung bis zu n8n-Workflows und KI-Implementierung. Remote, ohne langfristige Verträge."
+        },
+        {
+          "q": "Arbeiten Sie remote oder vor Ort?",
+          "a": "Ich arbeite remote und bin weltweit verfügbar. Die Kommunikation läuft über E-Mail, WhatsApp, Discord oder ein Videogespräch."
+        },
+        {
+          "q": "Was kostet ein Projekt?",
+          "a": "Das hängt vom Auftrag ab. Richtpreise: PHP & Laravel ab $25, Linux & Serververwaltung ab $30 und n8n-Automatisierung ab $50. Ein Remote Technical Fix (ein konkretes Problem) kostet $30–35. Sie erhalten immer ein Angebot mit Preis, bevor ich beginne."
+        },
+        {
+          "q": "Sind langfristige Verträge erforderlich?",
+          "a": "Nein. Ich arbeite pro Projekt oder Auftrag. Keine Abos oder verpflichtenden Dauerverträge."
+        },
+        {
+          "q": "Wie schnell können Sie ein technisches Problem lösen?",
+          "a": "Ein konkretes Problem nehme ich meist innerhalb von 48 Stunden auf. Beim Remote Technical Fix analysiere ich das Problem, löse es und erkläre kurz die Ursache."
+        },
+        {
+          "q": "Wie läuft ein Projekt ab?",
+          "a": "Zuerst ein Kennenlernen (meist 30 Minuten), dann ein Plan mit dem, was ich tue, wie lange es dauert und was es kostet. Danach die Umsetzung und schließlich die Übergabe mit Nachbetreuung."
+        },
+        {
+          "q": "Sind Sie nach der Übergabe erreichbar?",
+          "a": "Ja. Nach der Übergabe bin ich für Fragen erreichbar. Ich verschwinde nicht, sobald das Projekt fertig ist."
+        },
+        {
+          "q": "Mit welchen Technologien arbeiten Sie?",
+          "a": "PHP, Laravel, Linux, Docker, n8n und KI-Integrationen. Auch für WordPress und TYPO3 können Sie zu mir kommen."
+        },
+        {
+          "q": "Können Sie auch bestehende Websites oder Server warten?",
+          "a": "Ja. Ich übernehme Wartung, Updates, Security-Hardening, Migrationen und Reparaturen — auch wenn (noch) nichts kaputt ist."
+        },
+        {
+          "q": "Wie nehme ich Kontakt auf?",
+          "a": "Senden Sie eine Nachricht über das Kontaktformular, per E-Mail oder WhatsApp. Ich antworte innerhalb eines Werktags."
+        }
+      ]
+    }
   }
 }

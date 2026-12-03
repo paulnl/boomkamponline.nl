@@ -122,6 +122,22 @@
         "name": "BoomkampOnline.NL",
         "publisher": { "@id": "https://boomkamponline.nl/#person" },
         "inLanguage": ["nl", "en", "de"]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://boomkamponline.nl/#faq",
+        "mainEntity": [
+          { "@type": "Question", "name": "Wat doet BoomkampOnline.NL precies?", "acceptedAnswer": { "@type": "Answer", "text": "Ik help kleine bedrijven en bureaus met websites, servers en automatisering — van PHP/Laravel-ontwikkeling en Linux-serverbeheer tot n8n-workflows en AI-implementatie. Remote, zonder langlopende contracten." } },
+          { "@type": "Question", "name": "Werk je remote of op locatie?", "acceptedAnswer": { "@type": "Answer", "text": "Ik werk remote en ben wereldwijd beschikbaar. Communiceren gaat via e-mail, WhatsApp, Discord of een videogesprek." } },
+          { "@type": "Question", "name": "Wat kost een project?", "acceptedAnswer": { "@type": "Answer", "text": "Dat hangt af van de klus. Richtprijzen: PHP & Laravel vanaf $25, Linux & serverbeheer vanaf $30 en n8n-automatisering vanaf $50. Een Remote Technical Fix (één concreet probleem) kost $30–35. Je krijgt altijd een voorstel met prijs vóór ik start." } },
+          { "@type": "Question", "name": "Zijn er langlopende contracten nodig?", "acceptedAnswer": { "@type": "Answer", "text": "Nee. Ik werk per project of per opdracht. Geen abonnementen of verplichte doorlopende contracten." } },
+          { "@type": "Question", "name": "Hoe snel kun je een technisch probleem oplossen?", "acceptedAnswer": { "@type": "Answer", "text": "Een concreet probleem pak ik meestal binnen 48 uur op. Bij de Remote Technical Fix analyseer ik het probleem, los het op en leg kort de oorzaak uit." } },
+          { "@type": "Question", "name": "Hoe verloopt een project?", "acceptedAnswer": { "@type": "Answer", "text": "Eerst kennismaken (meestal 30 minuten), dan een plan van aanpak met wat ik doe, hoe lang het duurt en wat het kost. Daarna de uitvoering en tot slot oplevering met nazorg." } },
+          { "@type": "Question", "name": "Ben je ook na oplevering bereikbaar?", "acceptedAnswer": { "@type": "Answer", "text": "Ja. Na oplevering ben ik bereikbaar voor vragen. Ik verdwijn niet zodra het project klaar is." } },
+          { "@type": "Question", "name": "Met welke technologieën werk je?", "acceptedAnswer": { "@type": "Answer", "text": "PHP, Laravel, Linux, Docker, n8n en AI-koppelingen. Ook voor WordPress en TYPO3 kun je bij me terecht." } },
+          { "@type": "Question", "name": "Kun je ook bestaande websites of servers onderhouden?", "acceptedAnswer": { "@type": "Answer", "text": "Ja. Ik doe onderhoud, updates, security-hardening, migraties en reparaties — ook als er (nog) niets kapot is." } },
+          { "@type": "Question", "name": "Hoe neem ik contact op?", "acceptedAnswer": { "@type": "Answer", "text": "Stuur een bericht via het contactformulier, e-mail of WhatsApp. Ik reageer binnen één werkdag." } }
+        ]
       }
     ]
   }
@@ -1582,6 +1598,15 @@
         padding: 14px 20px !important;
       }
     }
+    /* ===== FAQ ===== */
+    .faq-list { max-width: 760px; margin: 0 auto; }
+    .faq-item { border-bottom: 1px solid rgba(0,0,0,0.08); padding: 18px 0; }
+    .faq-item:first-child { border-top: 1px solid rgba(0,0,0,0.08); }
+    .faq-q { font-weight: 700; font-size: 1.0625rem; color: #1A1A2E; cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+    .faq-q::-webkit-details-marker { display: none; }
+    .faq-q::after { content: '+'; color: #FF6B00; font-size: 1.4rem; font-weight: 700; line-height: 1; flex-shrink: 0; }
+    .faq-item[open] .faq-q::after { content: '–'; }
+    .faq-a { margin-top: 12px; color: #4A4A5A; line-height: 1.65; }
   </style>
   <script src="main.js" defer></script>
 </head>
@@ -1749,6 +1774,57 @@
           <div class="werkwijze-title" data-i18n="werkwijze.step_3_title">Oplevering &amp; nazorg</div>
           <div class="werkwijze-desc" data-i18n="werkwijze.step_3_desc">Na oplevering ben ik bereikbaar voor vragen. Ik verdwijn niet zodra het project klaar is.</div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="section faq" id="faq" aria-label="Veelgestelde vragen">
+    <div class="container">
+      <span class="section-label fade-up" data-i18n="faq.label">FAQ</span>
+      <h2 class="section-title fade-up" data-i18n="faq.title">Veelgestelde vragen</h2>
+      <p class="section-subtitle fade-up" data-i18n="faq.subtitle">Antwoorden op de vragen die ik het vaakst krijg.</p>
+      <div class="faq-list" id="faq-list">
+        <details class="faq-item" open>
+          <summary class="faq-q">Wat doet BoomkampOnline.NL precies?</summary>
+          <p class="faq-a">Ik help kleine bedrijven en bureaus met websites, servers en automatisering — van PHP/Laravel-ontwikkeling en Linux-serverbeheer tot n8n-workflows en AI-implementatie. Remote, zonder langlopende contracten.</p>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">Werk je remote of op locatie?</summary>
+          <p class="faq-a">Ik werk remote en ben wereldwijd beschikbaar. Communiceren gaat via e-mail, WhatsApp, Discord of een videogesprek.</p>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">Wat kost een project?</summary>
+          <p class="faq-a">Dat hangt af van de klus. Richtprijzen: PHP &amp; Laravel vanaf $25, Linux &amp; serverbeheer vanaf $30 en n8n-automatisering vanaf $50. Een Remote Technical Fix (één concreet probleem) kost $30–35. Je krijgt altijd een voorstel met prijs vóór ik start.</p>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">Zijn er langlopende contracten nodig?</summary>
+          <p class="faq-a">Nee. Ik werk per project of per opdracht. Geen abonnementen of verplichte doorlopende contracten.</p>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">Hoe snel kun je een technisch probleem oplossen?</summary>
+          <p class="faq-a">Een concreet probleem pak ik meestal binnen 48 uur op. Bij de Remote Technical Fix analyseer ik het probleem, los het op en leg kort de oorzaak uit.</p>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">Hoe verloopt een project?</summary>
+          <p class="faq-a">Eerst kennismaken (meestal 30 minuten), dan een plan van aanpak met wat ik doe, hoe lang het duurt en wat het kost. Daarna de uitvoering en tot slot oplevering met nazorg.</p>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">Ben je ook na oplevering bereikbaar?</summary>
+          <p class="faq-a">Ja. Na oplevering ben ik bereikbaar voor vragen. Ik verdwijn niet zodra het project klaar is.</p>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">Met welke technologieën werk je?</summary>
+          <p class="faq-a">PHP, Laravel, Linux, Docker, n8n en AI-koppelingen. Ook voor WordPress en TYPO3 kun je bij me terecht.</p>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">Kun je ook bestaande websites of servers onderhouden?</summary>
+          <p class="faq-a">Ja. Ik doe onderhoud, updates, security-hardening, migraties en reparaties — ook als er (nog) niets kapot is.</p>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">Hoe neem ik contact op?</summary>
+          <p class="faq-a">Stuur een bericht via het contactformulier, e-mail of WhatsApp. Ik reageer binnen één werkdag.</p>
+        </details>
       </div>
     </div>
   </section>

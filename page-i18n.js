@@ -165,6 +165,7 @@
 
     // Dienstblokken op de overzichtspagina renderen
     renderServiceBlocks(lang);
+    renderFaq(lang);
   }
 
   // =====================================================================
@@ -218,6 +219,26 @@
         '</div>';
     });
 
+    container.innerHTML = html;
+  }
+
+  // =====================================================================
+  // FAQ RENDERING (homepage)
+  // Vervangt de statische NL-FAQ door de gekozen taal
+  // =====================================================================
+  function renderFaq(lang) {
+    var container = document.getElementById('faq-list');
+    if (!container) return;
+    if (!contentData || !contentData[lang]) return;
+    var f = contentData[lang].faq;
+    if (!f || !Array.isArray(f.items)) return;
+    var html = '';
+    f.items.forEach(function (item, i) {
+      html += '<details class="faq-item"' + (i === 0 ? ' open' : '') + '>' +
+        '<summary class="faq-q">' + item.q + '</summary>' +
+        '<p class="faq-a">' + item.a + '</p>' +
+        '</details>';
+    });
     container.innerHTML = html;
   }
 
