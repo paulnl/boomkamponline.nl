@@ -156,12 +156,19 @@
       el.href = '/work/?lang=' + lang;
     });
 
-    document.querySelector('meta[name="description"]')
-      ?.setAttribute('content', t.meta.description);
-    document.querySelector('meta[property="og:title"]')
-      ?.setAttribute('content', t.meta.ogtitle);
-    document.querySelector('meta[property="og:description"]')
-      ?.setAttribute('content', t.meta.ogdescription);
+    // ----- Meta tags: alleen als de pagina geen eigen data-i18n-attr heeft -----
+    // Pagina's met een eigen meta-key (via data-i18n-attr) zijn hierboven al gezet.
+    [
+      ['meta[name="description"]', 'meta.description'],
+      ['meta[property="og:title"]', 'meta.ogtitle'],
+      ['meta[property="og:description"]', 'meta.ogdescription']
+    ].forEach(function (pair) {
+      var el = document.querySelector(pair[0]);
+      if (el && !el.hasAttribute('data-i18n-attr')) {
+        var v = getNested(t, pair[1]);
+        if (v !== undefined) el.setAttribute('content', v);
+      }
+    });
 
     // Dienstblokken op de overzichtspagina renderen
     renderServiceBlocks(lang);

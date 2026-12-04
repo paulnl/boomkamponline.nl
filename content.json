@@ -164,7 +164,8 @@
         "reason_opt_3": "Remote Technical Fix",
         "reason_opt_4": "Iets anders",
         "reason_opt_5": "Iets anders"
-      }
+      },
+      "meta_title": "Neem contact op — BoomkampOnline.NL"
     },
     "hamburger": {
       "open": "Menu openen",
@@ -186,7 +187,10 @@
       "body_html": "<p>Ik ben Paul — zelfstandig webontwikkelaar en AI-consultant. Ik werk voor klanten in Nederland en daarbuiten. Websites bouwen, servers beheren en processen automatiseren: dat is waar ik elke dag mee bezig ben.</p><p>Mijn achtergrond ligt in PHP, Laravel, WordPress en TYPO3. De afgelopen jaren ben ik me steeds meer gaan specialiseren in AI-automatisering — van slimme workflows met n8n tot het bouwen van AI-agents voor praktische bedrijfstoepassingen.</p><p>Ik werk het liefst direct met de opdrachtgever. Geen tussenpersonen, geen vage offertes. Gewoon duidelijk afspreken wat er nodig is en het dan ook goed doen.</p>",
       "body_p1": "Ik ben Paul — zelfstandig webontwikkelaar en AI-consultant. Ik werk voor klanten in Nederland en daarbuiten. Websites bouwen, servers beheren en processen automatiseren: dat is waar ik elke dag mee bezig ben.",
       "body_p2": "Mijn achtergrond ligt in PHP, Laravel, WordPress en TYPO3. De afgelopen jaren ben ik me steeds meer gaan specialiseren in AI-automatisering — van slimme workflows met n8n tot het bouwen van AI-agents voor praktische bedrijfstoepassingen.",
-      "body_p3": "Ik werk het liefst direct met de opdrachtgever. Geen tussenpersonen, geen vage offertes. Gewoon duidelijk afspreken wat er nodig is en het dan ook goed doen."
+      "body_p3": "Ik werk het liefst direct met de opdrachtgever. Geen tussenpersonen, geen vage offertes. Gewoon duidelijk afspreken wat er nodig is en het dan ook goed doen.",
+      "note": "Beschikbaar per project, per uur of als maandelijks onderhoud. Remote vanaf elke locatie — geen langlopende contracten.",
+      "onderweg": "We bouwen, beheren en automatiseren volop — en staan klaar voor jouw volgende project. Neem gerust contact op.",
+      "meta_title": "Wie is Paul Boomkamp? — BoomkampOnline.NL"
     },
     "services": {
       "label": "Diensten",
@@ -928,7 +932,8 @@
         "reason_opt_3": "Remote Technical Fix",
         "reason_opt_4": "Something else",
         "reason_opt_5": "Something else"
-      }
+      },
+      "meta_title": "Get in touch — BoomkampOnline.NL"
     },
     "hamburger": {
       "open": "Open menu",
@@ -950,7 +955,10 @@
       "body_html": "<p>I'm Paul — an independent web developer and AI consultant working with clients in the Netherlands and beyond. Building websites, managing servers and automating processes is what I do every day.</p><p>My background is in PHP, Laravel, WordPress and TYPO3. Over the past few years I've increasingly specialised in AI automation — from smart workflows with n8n to building AI agents for practical business applications.</p><p>I prefer working directly with the client. No middlemen, no vague proposals. Just clear agreements about what's needed and then getting it done properly.</p>",
       "body_p1": "I'm Paul — an independent web developer and AI consultant working with clients in the Netherlands and beyond. Building websites, managing servers and automating processes is what I do every day.",
       "body_p2": "My background is in PHP, Laravel, WordPress and TYPO3. Over the past few years I've increasingly specialised in AI automation — from smart workflows with n8n to building AI agents for practical business applications.",
-      "body_p3": "I prefer working directly with the client. No middlemen, no vague proposals. Just clear agreements about what's needed and then getting it done properly."
+      "body_p3": "I prefer working directly with the client. No middlemen, no vague proposals. Just clear agreements about what's needed and then getting it done properly.",
+      "note": "Available per project, per hour or as monthly maintenance. Remote from any location — no long-term contracts.",
+      "onderweg": "We are actively building, managing and automating — and ready for your next project. Feel free to get in touch.",
+      "meta_title": "Who is Paul Boomkamp? — BoomkampOnline.NL"
     },
     "services": {
       "label": "Services",
@@ -1692,7 +1700,8 @@
         "reason_opt_3": "Remote Technical Fix",
         "reason_opt_4": "Etwas anderes",
         "reason_opt_5": "Etwas anderes"
-      }
+      },
+      "meta_title": "Kontakt aufnehmen — BoomkampOnline.NL"
     },
     "hamburger": {
       "open": "Menü öffnen",
@@ -1714,7 +1723,10 @@
       "body_html": "<p>Ich bin Paul — selbstständiger Webentwickler und KI-Berater tätig für Kunden in den Niederlanden und darüber hinaus. Websites entwickeln, Server verwalten und Prozesse automatisieren — das ist mein Alltag.</p><p>Mein Hintergrund liegt in PHP, Laravel, WordPress und TYPO3. In den letzten Jahren habe ich mich zunehmend auf KI-Automatisierung spezialisiert — von intelligenten Workflows mit n8n bis hin zur Entwicklung von KI-Agenten für praktische Unternehmensanwendungen.</p><p>Ich arbeite am liebsten direkt mit dem Auftraggeber zusammen. Keine Zwischenhändler, keine unklaren Angebote. Klare Absprachen darüber, was gebraucht wird — und dann gute Arbeit leisten.</p>",
       "body_p1": "Ich bin Paul — selbstständiger Webentwickler und KI-Berater tätig für Kunden in den Niederlanden und darüber hinaus. Websites entwickeln, Server verwalten und Prozesse automatisieren — das ist mein Alltag.",
       "body_p2": "Mein Hintergrund liegt in PHP, Laravel, WordPress und TYPO3. In den letzten Jahren habe ich mich zunehmend auf KI-Automatisierung spezialisiert — von intelligenten Workflows mit n8n bis hin zur Entwicklung von KI-Agenten für praktische Unternehmensanwendungen.",
-      "body_p3": "Ich arbeite am liebsten direkt mit dem Auftraggeber zusammen. Keine Zwischenhändler, keine unklaren Angebote. Klare Absprachen darüber, was gebraucht wird — und dann gute Arbeit leisten."
+      "body_p3": "Ich arbeite am liebsten direkt mit dem Auftraggeber zusammen. Keine Zwischenhändler, keine unklaren Angebote. Klare Absprachen darüber, was gebraucht wird — und dann gute Arbeit leisten.",
+      "note": "Verfügbar pro Projekt, pro Stunde oder als monatliche Wartung. Remote von überall — keine langfristigen Verträge.",
+      "onderweg": "Wir bauen, verwalten und automatisieren aktiv — und sind bereit für Ihr nächstes Projekt. Nehmen Sie gerne Kontakt auf.",
+      "meta_title": "Wer ist Paul Boomkamp? — BoomkampOnline.NL"
     },
     "services": {
       "label": "Leistungen",
