@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Cybersecurity Act for your website and server: 10 things you can fix today as an SME"
+title: "Cybersecurity Act: 10 things SMEs must fix today"
 description: "The Dutch Cybersecurity Act has applied since 15 August 2026. What does NIS2 mean for your website and server? 10 practical steps for SMEs."
 date: 2026-11-26
 category: "Web Development"

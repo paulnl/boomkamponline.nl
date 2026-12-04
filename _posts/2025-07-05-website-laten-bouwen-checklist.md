@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Website laten bouwen: een complete checklist — waar moet je op letten?"
+title: "Website laten bouwen: een complete checklist"
 description: "Een website laten bouwen is spannend en kostbaar. Met deze checklist weet je precies waar je op moet letten — van doelstelling tot oplevering en verder."
 date: 2025-07-05
 category: "Webdevelopment"

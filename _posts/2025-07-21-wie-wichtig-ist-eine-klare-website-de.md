@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Wie wichtig ist eine klare Website? Wichtiger, als Sie denken"
+title: "Wie wichtig ist eine klare Website?"
 description: "Ihre Website ist erster Eindruck, Verkäufer und Visitenkarte in einem. Warum Klarheit auf Ihrer Website vielleicht das Wichtigste ist — und was sie Ihnen bringt."
 date: 2025-07-21
 category: "Webentwicklung"

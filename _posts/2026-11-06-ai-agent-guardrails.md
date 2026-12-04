@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Wie let er op je AI-agent? Over guardrails, kill switch en menselijke controle"
+title: "Wie let er op je AI-agent? Guardrails en controle"
 description: "Je AI-agent mag steeds meer zelf doen. Zo houd je controle: duidelijke grenzen, een kill switch, logging en een mens die goedkeurt wat telt."
 date: 2026-11-06
 category: "AI"

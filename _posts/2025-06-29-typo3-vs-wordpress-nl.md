@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "TYPO3 vs WordPress: een eerlijke vergelijking — welk systeem past bij jouw project?"
+title: "TYPO3 vs WordPress: een eerlijke vergelijking"
 description: "TYPO3 en WordPress zijn beide volwassen CMS-platformen, maar ze verschillen fundamenteel. Dit artikel vergelijkt ze op 10 punten, eerlijk en zonder poespas."
 date: 2025-06-29
 category: "Webontwikkeling"

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "WordPress vs TYPO3: an honest comparison — which CMS fits your project?"
+title: "WordPress vs TYPO3: an honest comparison"
 description: "WordPress and TYPO3 are both mature CMS platforms, but they differ fundamentally. This article compares them on 10 points, honest and without the fluff."
 date: 2025-06-29
 category: "Web Development"

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Hausautomation und KI: Wie ich meine Stromrechnung mit smarten Lampen und einem Akku gesenkt habe"
-description: "Mit einer Kombination aus smarter Beleuchtung, einem Hausakku und einem KI-gesteuerten Energiesystem spare ich hunderte Euro pro Jahr. In diesem Artikel erkläre ich, wie es funktioniert und was es kostet."
+title: "Hausautomation und KI: so senkte ich meine Stromrechnung"
+description: "Mit smarter Beleuchtung, einem Hausakku und einem KI-gesteuerten Energiesystem spare ich hunderte Euro pro Jahr. So funktioniert es."
 date: 2025-06-08
 category: "KI"
 lang: de

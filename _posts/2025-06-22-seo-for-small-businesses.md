@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "SEO for small businesses: why it matters and how to get started"
+title: "SEO for small businesses: why it matters and how to start"
 description: "SEO often sounds expensive and technical, but for small businesses it's the best marketing you can do. This article explains why — and how to start yourself."
 date: 2025-06-22
 category: "SEO"

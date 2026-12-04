@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Waarom TYPO3? 5 redenen voor middelgrote organisaties"
-description: "TYPO3 is een van de meest volwassen Content Management Systemen op de markt. In dit artikel bespreek ik de belangrijkste voordelen — snelheid, veiligheid, meertaligheid en schaalbaarheid — met praktijkvoorbeelden."
+description: "TYPO3 is een van de meest volwassen CMS'en. De voordelen — snelheid, veiligheid, meertaligheid en schaalbaarheid — met praktijkvoorbeelden."
 date: 2025-06-15
 category: "Webdevelopment"
 lang: nl

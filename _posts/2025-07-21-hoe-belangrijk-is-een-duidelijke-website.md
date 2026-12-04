@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Hoe belangrijk is een duidelijke website? Eerlijker dan je denkt"
-description: "Je website is je eerste indruk, je verkoper en je visitekaartje tegelijk. Waarom duidelijkheid op je site misschien wel het belangrijkste is — en wat het je oplevert."
+title: "Hoe belangrijk is een duidelijke website?"
+description: "Je website is je eerste indruk, je verkoper en je visitekaartje tegelijk. Waarom duidelijkheid op je site het belangrijkste is — en wat het oplevert."
 date: 2025-07-21
 category: "Webdevelopment"
 lang: nl

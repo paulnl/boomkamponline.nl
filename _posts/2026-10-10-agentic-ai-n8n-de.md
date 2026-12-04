@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Vom Chatbot zum KI-Agenten: lass n8n deine Arbeitsprozesse automatisch erledigen"
+title: "Vom Chatbot zum KI-Agenten mit n8n"
 description: "Vom einfachen Chatbot zum KI-Agenten: So automatisieren Sie Arbeitsabläufe mit n8n und gewinnen Zeit zurück."
 date: 2026-10-10
 category: "Automatisering"

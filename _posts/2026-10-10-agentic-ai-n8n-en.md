@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "From chatbot to AI agent: let n8n automate your work processes"
+title: "From chatbot to AI agent with n8n"
 description: "From simple chatbot to AI agent: how to automate work processes with n8n and get your time back."
 date: 2026-10-10
 category: "Automatisering"

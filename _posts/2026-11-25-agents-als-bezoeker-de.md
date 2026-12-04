@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Bald kommt kein Besucher, sondern ein Agent: Ist deine Website dafür bereit?"
+title: "Bald kommt kein Besucher, sondern ein KI-Agent"
 description: "KI-Agenten werden die neuen Besucher deiner Website. Was das Personal Agent Protocol ändert, warum Websites Agenten blockieren und was du jetzt regeln kannst."
 date: 2026-11-24
 category: "Webentwicklung"

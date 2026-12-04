@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Wer passt auf deinen KI-Agenten auf? Guardrails, Kill Switch und menschliche Kontrolle"
+title: "KI-Agenten unter Kontrolle: Guardrails und Kill Switch"
 description: "Dein KI-Agent darf immer mehr selbst tun. So behältst du die Kontrolle: klare Grenzen, ein Kill Switch, Logging und ein Mensch, der freigibt, was zählt."
 date: 2026-11-06
 category: "KI"

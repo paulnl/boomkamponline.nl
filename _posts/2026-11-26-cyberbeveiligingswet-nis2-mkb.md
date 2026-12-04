@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Cyberbeveiligingswet voor je website en server: 10 dingen die je als mkb'er vandaag kunt regelen"
+title: "Cyberbeveiligingswet: 10 dingen die je nu moet regelen"
 description: "De Cyberbeveiligingswet geldt sinds 15 augustus 2026. Wat betekent NIS2 voor jouw website en server? 10 praktische stappen voor mkb'ers."
 date: 2026-11-26
 category: "Webdevelopment"

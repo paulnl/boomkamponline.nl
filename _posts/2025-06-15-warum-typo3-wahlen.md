@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Warum TYPO3 wählen? 5 Gründe, warum dieses CMS ideal für mittlere und große Organisationen ist"
-description: "TYPO3 ist eines der ausgereiftesten Content-Management-Systeme auf dem Markt. Dieser Artikel behandelt die wichtigsten Vorteile — Geschwindigkeit, Sicherheit, Mehrsprachigkeit und Skalierbarkeit — mit Praxisbeispielen."
+title: "Warum TYPO3? 5 Gründe für mittelgroße Organisationen"
+description: "TYPO3 ist eines der ausgereiftesten CMS. Vorteile — Geschwindigkeit, Sicherheit, Mehrsprachigkeit und Skalierbarkeit — mit Praxisbeispielen."
 date: 2025-06-15
 category: "Webentwicklung"
 lang: de

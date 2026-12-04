@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Website laten onderhouden: waarom het nodig is (ook als er niks kapot is)"
+title: "Website laten onderhouden: waarom het nodig is"
 description: "Waarom een website onderhoud nodig heeft, ook als hij 'gewoon werkt'. Updates, backups, security en wat er misgaat zonder onderhoud — eerlijk en zonder bangmakerij."
 date: 2025-07-14
 category: "Webdevelopment"

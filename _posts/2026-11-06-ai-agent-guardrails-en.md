@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Who is watching your AI agent? Guardrails, kill switch and human control"
-description: "Your AI agent is allowed to do more and more on its own. Here is how you stay in control: clear boundaries, a kill switch, logging, and a human who approves what matters."
+title: "Who is watching your AI agent? Guardrails and control"
+description: "Your AI agent does more and more on its own. Here is how you stay in control: clear boundaries, a kill switch, logging and human approval."
 date: 2026-11-06
 category: "AI"
 lang: en

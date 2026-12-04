@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "GEO & AEO: how to get ChatGPT and Perplexity to recommend you"
+title: "GEO & AEO: get ChatGPT and Perplexity to recommend you"
 description: "What is GEO and AEO? How to get ChatGPT, Perplexity and other AI assistants to recommend your business — instead of just Google."
 date: 2026-09-21
 category: "SEO"

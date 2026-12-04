@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "How important is a clear website? More than you think"
-description: "Your website is your first impression, your salesperson, and your business card all at once. Why clarity on your site might be the most important thing — and what it gets you."
+description: "Your website is your first impression, salesperson and business card all at once. Why clarity on your site matters most — and what it gets you."
 date: 2025-07-21
 category: "Webdevelopment"
 lang: en

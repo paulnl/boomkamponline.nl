@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "From smart home to smart business: automating your energy contract with IoT"
+title: "From smart home to smart business with IoT"
 description: "Dynamic energy contracts and IoT: how smart controls lower your energy bill, even at business scale."
 date: 2026-09-14
 category: "IoT"

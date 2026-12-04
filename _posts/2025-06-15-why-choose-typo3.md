@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Why choose TYPO3? 5 reasons this CMS is ideal for medium and large organizations"
-description: "TYPO3 is one of the most mature Content Management Systems on the market. This article covers its key advantages — speed, security, multilingual support, and scalability — with real-world examples."
+title: "Why choose TYPO3? 5 reasons for mid-sized organizations"
+description: "TYPO3 is one of the most mature CMS platforms. Its key advantages — speed, security, multilingual support and scalability — with real-world examples."
 date: 2025-06-15
 category: "Webdevelopment"
 lang: en

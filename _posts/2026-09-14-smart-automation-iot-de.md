@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Vom Smart Home zum Smart Business: Energievertrag mit IoT automatisieren"
+title: "Vom Smart Home zum Smart Business mit IoT"
 description: "Dynamische Energieverträge und IoT: Wie intelligente Steuerung Ihre Energierechnung senkt, auch auf Unternehmensebene."
 date: 2026-09-14
 category: "IoT"

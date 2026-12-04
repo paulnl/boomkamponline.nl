@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "NocoBase: build your own business system, without code"
-description: "What is NocoBase and what is it good for? This is how you build your own CRM, project management and internal tools with this open-source no-code platform — self-hosted and without a subscription."
+description: "What is NocoBase and what is it good for? Build your own CRM, project management and internal tools with this open-source no-code platform — self-hosted."
 date: 2026-10-21
 category: "Automatisering"
 lang: en

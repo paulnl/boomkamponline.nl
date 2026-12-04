@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Website maintenance: why it matters, even when nothing breaks"
+title: "Website maintenance: why it matters (even now)"
 description: "Why a website needs maintenance even when it 'just works'. Updates, backups, security and what goes wrong without maintenance — honest, without scare tactics."
 date: 2025-07-14
 category: "Webdevelopment"

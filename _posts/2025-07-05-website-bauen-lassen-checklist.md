@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Website bauen lassen: eine vollständige Checkliste — worauf Sie achten müssen"
-description: "Eine Website bauen zu lassen ist spannend und kostspielig. Diese Checkliste zeigt Ihnen genau, worauf Sie achten müssen — von der Zielsetzung bis zur Übergabe und darüber hinaus."
+title: "Website bauen lassen: die komplette Checkliste"
+description: "Eine Website bauen zu lassen ist spannend und kostspielig. Diese Checkliste zeigt, worauf Sie achten müssen — von der Zielsetzung bis zur Übergabe."
 date: 2025-07-05
 category: "Webentwicklung"
 lang: de

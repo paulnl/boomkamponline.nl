@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Van slim huis naar slim bedrijf: je energiecontract automatisch regelen met IoT"
+title: "Van slim huis naar slim bedrijf met IoT"
 description: "Dynamische energiecontracten en IoT: hoe je met slimme sturing je energierekening verlaagt, ook op bedrijfsschaal."
 date: 2026-09-14
 category: "IoT"
