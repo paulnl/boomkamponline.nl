@@ -47,6 +47,12 @@
   // LANGUAGE DETECTION
   // =====================================================================
   function detectLanguage() {
+    var params = new URLSearchParams(window.location.search);
+    var urlLang = params.get('lang');
+    if (urlLang && contentData && contentData[urlLang]) {
+      localStorage.setItem(STORAGE_KEY, urlLang);
+      return urlLang;
+    }
     var stored = localStorage.getItem(STORAGE_KEY);
     if (stored && contentData && contentData[stored]) return stored;
     var browserLang = (navigator.language || navigator.userLanguage || '').substring(0, 2);
