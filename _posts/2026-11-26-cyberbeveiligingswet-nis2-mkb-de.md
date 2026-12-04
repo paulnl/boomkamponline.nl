@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Cyberbeveiligungsgesetz für deine Website und deinen Server: 10 Dinge, die du als KMU heute regeln kannst"
+title: "Cyberbeveiligungsgesetz: 10 Dinge, die du als KMU regeln musst"
 description: "Das niederländische Cyberbeveiligungsgesetz gilt seit 15. August 2026. NIS2 für Website und Server: 10 Schritte für KMU."
 date: 2026-11-26
 category: "Webentwicklung"
