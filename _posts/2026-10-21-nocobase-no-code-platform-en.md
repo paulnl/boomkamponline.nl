@@ -6,6 +6,9 @@ date: 2026-10-21
 category: "Automatisering"
 lang: en
 post_id: "nocobase-no-code-platform"
+permalink: /blog/en/2026/10/nocobase-no-code-platform-en/
+redirect_from:
+  - /blog/2026/10/nocobase-no-code-platform-en/
 image: /images/nocobase-no-code-platform-og-en.jpg
 ---
 

@@ -6,6 +6,9 @@ date: 2025-06-15
 category: "Webdevelopment"
 lang: en
 post_id: "typo3-kiezen"
+permalink: /blog/en/2025/06/why-choose-typo3/
+redirect_from:
+  - /blog/2025/06/why-choose-typo3/
 ---
 
 TYPO3 is often overlooked. WordPress has the marketing, Drupal has 

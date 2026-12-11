@@ -6,6 +6,9 @@ date: 2025-05-20
 category: "Automation"
 lang: en
 post_id: "ai-in-n8n"
+permalink: /blog/en/2025/05/using-ai-within-n8n/
+redirect_from:
+  - /blog/2025/05/using-ai-within-n8n/
 ---
 
 n8n is already powerful when you connect forms, emails, and spreadsheets. 

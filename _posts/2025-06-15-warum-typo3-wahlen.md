@@ -6,6 +6,9 @@ date: 2025-06-15
 category: "Webentwicklung"
 lang: de
 post_id: "typo3-kiezen"
+permalink: /blog/de/2025/06/warum-typo3-wahlen/
+redirect_from:
+  - /blog/2025/06/warum-typo3-wahlen/
 ---
 
 TYPO3 wird oft übersehen. WordPress hat das Marketing, Drupal die 

@@ -6,6 +6,9 @@ date: 2025-06-22
 category: "SEO"
 lang: en
 post_id: "seo-kleine-bedrijven"
+permalink: /blog/en/2025/06/seo-for-small-businesses/
+redirect_from:
+  - /blog/2025/06/seo-for-small-businesses/
 ---
 
 I often hear small business owners say: "SEO is for big companies 

@@ -28,7 +28,7 @@
   <meta property="article:author" content="Paul Boomkamp">
 
   <!-- Hreflang alternates -->
-  {% assign translations = site.posts | where: "post_id", page.post_id %}
+  {% assign translations = site.posts | where: "post_id", page.post_id | sort: "lang" %}
   {% for t in translations %}
   <link rel="alternate" hreflang="{{ t.lang }}" href="https://boomkamponline.nl{{ t.url }}">
   {% endfor %}
@@ -737,14 +737,14 @@
         <a href="/services/">Diensten</a>
         <a href="/work/" class="work-link">Werk</a>
         <a href="/over/">Over mij</a>
-        <a href="/blog/" class="blog-link">Blog</a>
+        <a href="{% case page.lang %}{% when 'en' %}/blog/en/{% when 'de' %}/blog/de/{% else %}/blog/{% endcase %}" class="blog-link">Blog</a>
         <a href="/contact/" class="nav-cta">Contact</a>
         <div class="lang-switcher lang-switcher--mobile">
-          {% for code in header_langs %}{% assign header_href = "/blog/" %}{% for t in header_translations %}{% if t.lang == code %}{% assign header_href = t.url | relative_url %}{% endif %}{% endfor %}{% if page.lang == code %}<a class="lang-btn" data-lang="{{ code }}" href="{{ page.url | relative_url }}">{{ code | upcase }}</a>{% else %}<a class="lang-btn" data-lang="{{ code }}" href="{{ header_href }}">{{ code | upcase }}</a>{% endif %}{% endfor %}
+          {% for code in header_langs %}{% assign header_href = "/blog/" %}{% if code == "en" %}{% assign header_href = "/blog/en/" %}{% elsif code == "de" %}{% assign header_href = "/blog/de/" %}{% endif %}{% for t in header_translations %}{% if t.lang == code %}{% assign header_href = t.url | relative_url %}{% endif %}{% endfor %}{% if page.lang == code %}<a class="lang-btn" data-lang="{{ code }}" href="{{ page.url | relative_url }}" aria-current="page">{{ code | upcase }}</a>{% else %}<a class="lang-btn" data-lang="{{ code }}" href="{{ header_href }}">{{ code | upcase }}</a>{% endif %}{% endfor %}
         </div>
       </nav>
       <div class="lang-switcher">
-        {% for code in header_langs %}{% assign header_href = "/blog/" %}{% for t in header_translations %}{% if t.lang == code %}{% assign header_href = t.url | relative_url %}{% endif %}{% endfor %}{% if page.lang == code %}<a class="lang-btn" data-lang="{{ code }}" href="{{ page.url | relative_url }}">{{ code | upcase }}</a>{% else %}<a class="lang-btn" data-lang="{{ code }}" href="{{ header_href }}">{{ code | upcase }}</a>{% endif %}{% endfor %}
+        {% for code in header_langs %}{% assign header_href = "/blog/" %}{% if code == "en" %}{% assign header_href = "/blog/en/" %}{% elsif code == "de" %}{% assign header_href = "/blog/de/" %}{% endif %}{% for t in header_translations %}{% if t.lang == code %}{% assign header_href = t.url | relative_url %}{% endif %}{% endfor %}{% if page.lang == code %}<a class="lang-btn" data-lang="{{ code }}" href="{{ page.url | relative_url }}" aria-current="page">{{ code | upcase }}</a>{% else %}<a class="lang-btn" data-lang="{{ code }}" href="{{ header_href }}">{{ code | upcase }}</a>{% endif %}{% endfor %}
       </div>
       <button class="hamburger" id="hamburger" aria-label="Menu openen" aria-expanded="false">
         <span></span><span></span><span></span>
@@ -755,7 +755,7 @@
   <main>
     <div class="article-wrap">
 
-      <a href="/blog/" class="back-to-blog">← {% case page.lang %}{% when "nl" %}Alle artikelen{% when "en" %}All articles{% when "de" %}Alle Artikel{% endcase %}</a>
+      <a href="{% case page.lang %}{% when 'en' %}/blog/en/{% when 'de' %}/blog/de/{% else %}/blog/{% endcase %}" class="back-to-blog">← {% case page.lang %}{% when "nl" %}Alle artikelen{% when "en" %}All articles{% when "de" %}Alle Artikel{% endcase %}</a>
 
       {% if page.post_id %}
       {% assign translations = site.posts | where: "post_id", page.post_id | sort: "lang" %}
@@ -836,7 +836,7 @@
     <p>
       <a href="/">boomkamponline.nl</a>
       &nbsp;&middot;&nbsp;
-      <a href="/blog/">{% case page.lang %}{% when "nl" %}Blog{% when "en" %}Blog{% when "de" %}Blog{% endcase %}</a>
+      <a href="{% case page.lang %}{% when 'en' %}/blog/en/{% when 'de' %}/blog/de/{% else %}/blog/{% endcase %}">Blog</a>
       &nbsp;&middot;&nbsp;
       <a href="mailto:paul@boomkamponline.nl">paul@boomkamponline.nl</a>
     </p>

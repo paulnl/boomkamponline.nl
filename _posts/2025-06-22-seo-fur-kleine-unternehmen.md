@@ -6,6 +6,9 @@ date: 2025-06-22
 category: "SEO"
 lang: de
 post_id: "seo-kleine-bedrijven"
+permalink: /blog/de/2025/06/seo-fur-kleine-unternehmen/
+redirect_from:
+  - /blog/2025/06/seo-fur-kleine-unternehmen/
 ---
 
 Ich höre es oft von kleinen Unternehmern: "SEO ist etwas für große 

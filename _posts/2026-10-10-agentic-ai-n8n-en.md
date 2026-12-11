@@ -6,6 +6,9 @@ date: 2026-10-10
 category: "Automatisering"
 lang: en
 post_id: "agentic-ai-n8n"
+permalink: /blog/en/2026/10/agentic-ai-n8n-en/
+redirect_from:
+  - /blog/2026/10/agentic-ai-n8n-en/
 image: /images/agentic-ai-n8n-og-en.jpg
 ---
 

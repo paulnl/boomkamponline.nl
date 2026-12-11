@@ -6,6 +6,9 @@ date: 2026-11-24
 category: "Web Development"
 lang: en
 post_id: "agents-als-bezoeker"
+permalink: /blog/en/2026/11/agents-als-bezoeker-en/
+redirect_from:
+  - /blog/2026/11/agents-als-bezoeker-en/
 image: /images/agents-als-bezoeker-og-en.jpg
 ---
 

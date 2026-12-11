@@ -6,6 +6,9 @@ date: 2025-05-13
 category: "Automatisierung"
 lang: de
 post_id: "n8n-introductie"
+permalink: /blog/de/2025/05/was-ist-n8n-automatisierung/
+redirect_from:
+  - /blog/2025/05/was-ist-n8n-automatisierung/
 ---
 
 Viele Unternehmen verbringen Stunden pro Woche mit Aufgaben, die ein 

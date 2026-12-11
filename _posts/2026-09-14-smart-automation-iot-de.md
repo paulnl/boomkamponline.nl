@@ -6,6 +6,9 @@ date: 2026-09-14
 category: "IoT"
 lang: de
 post_id: "smart-automation-iot"
+permalink: /blog/de/2026/09/smart-automation-iot-de/
+redirect_from:
+  - /blog/2026/09/smart-automation-iot-de/
 image: /images/smart-automation-iot-og-de.jpg
 ---
 

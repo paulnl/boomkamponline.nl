@@ -6,6 +6,9 @@ date: 2025-07-21
 category: "Webdevelopment"
 lang: en
 post_id: "duidelijke-website"
+permalink: /blog/en/2025/07/how-important-is-a-clear-website-en/
+redirect_from:
+  - /blog/2025/07/how-important-is-a-clear-website-en/
 ---
 
 I see it too often: beautifully designed websites, full of great photos and animations, where visitors leave after ten seconds because they don't understand what it's about.

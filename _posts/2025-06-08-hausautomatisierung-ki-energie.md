@@ -6,6 +6,9 @@ date: 2025-06-08
 category: "KI"
 lang: de
 post_id: "huisautomatisering-energie"
+permalink: /blog/de/2025/06/hausautomatisierung-ki-energie/
+redirect_from:
+  - /blog/2025/06/hausautomatisierung-ki-energie/
 ---
 
 Vor ein paar Jahren fing ich an, mit Hausautomation zu experimentieren. 

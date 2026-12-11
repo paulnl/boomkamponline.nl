@@ -6,6 +6,9 @@ date: 2025-07-21
 category: "Webentwicklung"
 lang: de
 post_id: "duidelijke-website"
+permalink: /blog/de/2025/07/wie-wichtig-ist-eine-klare-website-de/
+redirect_from:
+  - /blog/2025/07/wie-wichtig-ist-eine-klare-website-de/
 ---
 
 Ich sehe es zu oft: wunderschön gestaltete Websites, voller toller Fotos und Animationen, die Besucher nach zehn Sekunden wieder verlassen, weil sie nicht verstehen, worum es geht.

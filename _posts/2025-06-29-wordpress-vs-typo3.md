@@ -6,6 +6,9 @@ date: 2025-06-29
 category: "Web Development"
 lang: en
 post_id: "typo3-vs-wordpress"
+permalink: /blog/en/2025/06/wordpress-vs-typo3/
+redirect_from:
+  - /blog/2025/06/wordpress-vs-typo3/
 ---
 
 I've been working with both systems for years. WordPress for

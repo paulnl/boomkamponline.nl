@@ -6,6 +6,9 @@ date: 2025-05-13
 category: "Automation"
 lang: en
 post_id: "n8n-introductie"
+permalink: /blog/en/2025/05/what-is-n8n-automation/
+redirect_from:
+  - /blog/2025/05/what-is-n8n-automation/
 ---
 
 Many businesses spend hours every week on tasks a computer could handle.

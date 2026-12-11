@@ -6,6 +6,9 @@ date: 2025-06-08
 category: "AI"
 lang: en
 post_id: "huisautomatisering-energie"
+permalink: /blog/en/2025/06/home-automation-ai-energy/
+redirect_from:
+  - /blog/2025/06/home-automation-ai-energy/
 ---
 
 A few years ago, I started experimenting with home automation. Not 

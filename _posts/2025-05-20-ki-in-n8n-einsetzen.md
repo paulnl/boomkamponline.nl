@@ -6,6 +6,9 @@ date: 2025-05-20
 category: "Automatisierung"
 lang: de
 post_id: "ai-in-n8n"
+permalink: /blog/de/2025/05/ki-in-n8n-einsetzen/
+redirect_from:
+  - /blog/2025/05/ki-in-n8n-einsetzen/
 ---
 
 n8n ist bereits leistungsstark, wenn Sie Formulare, E-Mails und 

@@ -6,6 +6,9 @@ date: 2026-10-04
 category: "Web Development"
 lang: en
 post_id: "ai-ready-websites"
+permalink: /blog/en/2026/10/ai-ready-websites-en/
+redirect_from:
+  - /blog/2026/10/ai-ready-websites-en/
 image: /images/ai-ready-websites-og-en.jpg
 ---
 

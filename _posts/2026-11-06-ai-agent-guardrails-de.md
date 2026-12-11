@@ -6,6 +6,9 @@ date: 2026-11-06
 category: "KI"
 lang: de
 post_id: "ai-agent-guardrails"
+permalink: /blog/de/2026/11/ai-agent-guardrails-de/
+redirect_from:
+  - /blog/2026/11/ai-agent-guardrails-de/
 image: /images/ai-agent-guardrails-og-de.jpg
 ---
 

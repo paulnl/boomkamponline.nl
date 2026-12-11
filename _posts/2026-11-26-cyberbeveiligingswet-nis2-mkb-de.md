@@ -6,6 +6,9 @@ date: 2026-11-26
 category: "Webentwicklung"
 lang: de
 post_id: "cyberbeveiligingswet-nis2-mkb"
+permalink: /blog/de/2026/11/cyberbeveiligingswet-nis2-mkb-de/
+redirect_from:
+  - /blog/2026/11/cyberbeveiligingswet-nis2-mkb-de/
 image: /images/cyberbeveiligingswet-nis2-mkb-og-de.jpg
 ---
 

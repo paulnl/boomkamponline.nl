@@ -22,8 +22,8 @@ permalink: /blog/
   <meta name="description" content="Praktische artikelen over webdevelopment, SEO en AI door Paul Boomkamp">
   <link rel="canonical" href="https://boomkamponline.nl/blog/">
   <link rel="alternate" hreflang="nl" href="https://boomkamponline.nl/blog/">
-  <link rel="alternate" hreflang="en" href="https://boomkamponline.nl/blog/?lang=en">
-  <link rel="alternate" hreflang="de" href="https://boomkamponline.nl/blog/?lang=de">
+  <link rel="alternate" hreflang="en" href="https://boomkamponline.nl/blog/en/">
+  <link rel="alternate" hreflang="de" href="https://boomkamponline.nl/blog/de/">
   <link rel="alternate" hreflang="x-default" href="https://boomkamponline.nl/blog/">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://boomkamponline.nl/blog/">
@@ -95,7 +95,8 @@ permalink: /blog/
         "name": "Recente blogartikelen",
         "itemListOrder": "https://schema.org/ItemListOrderDescending",
         "itemListElement": [
-          {% for post in site.posts limit:10 %}
+          {% assign posts_nl = site.posts | where: "lang", "nl" %}
+          {% for post in posts_nl limit:10 %}
           {
             "@type": "ListItem",
             "position": {{ forloop.index }},
@@ -678,15 +679,15 @@ permalink: /blog/
         <a href="/blog/" class="blog-link">Blog</a>
         <a href="/contact/" class="nav-cta">Contact</a>
         <div class="lang-switcher lang-switcher--mobile">
-          <button class="lang-btn" data-lang="nl">NL</button>
-          <button class="lang-btn" data-lang="en">EN</button>
-          <button class="lang-btn" data-lang="de">DE</button>
+          <a class="lang-btn active" data-lang="nl" href="/blog/" aria-current="page">NL</a>
+          <a class="lang-btn" data-lang="en" href="/blog/en/">EN</a>
+          <a class="lang-btn" data-lang="de" href="/blog/de/">DE</a>
         </div>
       </nav>
       <div class="lang-switcher">
-        <button class="lang-btn" data-lang="nl">NL</button>
-        <button class="lang-btn" data-lang="en">EN</button>
-        <button class="lang-btn" data-lang="de">DE</button>
+        <a class="lang-btn active" data-lang="nl" href="/blog/" aria-current="page">NL</a>
+        <a class="lang-btn" data-lang="en" href="/blog/en/">EN</a>
+        <a class="lang-btn" data-lang="de" href="/blog/de/">DE</a>
       </div>
       <button class="hamburger" id="hamburger" aria-label="Menu openen" aria-expanded="false">
         <span></span><span></span><span></span>
@@ -704,17 +705,12 @@ permalink: /blog/
       </div>
 
       <section class="posts-section">
-        {% if site.posts.size > 0 %}
+        {% assign posts_nl = site.posts | where: "lang", "nl" %}
+        {% if posts_nl.size > 0 %}
 
-        <div class="lang-filters" role="tablist" aria-label="Filter op taal">
-          <button class="lang-filter-btn" data-filter="all" role="tab" aria-selected="false">Alle</button>
-          <button class="lang-filter-btn active" data-filter="nl" role="tab" aria-selected="true">🇳🇱 Nederlands</button>
-          <button class="lang-filter-btn" data-filter="en" role="tab" aria-selected="false">🇬🇧 English</button>
-          <button class="lang-filter-btn" data-filter="de" role="tab" aria-selected="false">🇩🇪 Deutsch</button>
-        </div>
 
         <div class="posts-grid" id="posts-grid">
-          {% for post in site.posts %}
+          {% for post in posts_nl %}
           <article class="post-card" data-lang="{{ post.lang }}">
             <div class="post-meta">
               <span class="post-date">{{ post.date | date: "%-d %B %Y" }}</span>
@@ -810,68 +806,10 @@ permalink: /blog/
   </footer>
 
   <script>
-  (function() {
-    var filterBtns = document.querySelectorAll('.lang-filter-btn');
-    var posts = document.querySelectorAll('.post-card');
-    var grid = document.getElementById('posts-grid');
+  // Taalkeuze gebruikt echte links naar /blog/, /blog/en/, /blog/de/.
+  </script>
 
-    function filterByLang(lang) {
-      // Update active tab
-      filterBtns.forEach(function(b) {
-        b.classList.remove('active');
-        b.setAttribute('aria-selected', 'false');
-      });
-      var activeBtn = grid.parentElement.querySelector('[data-filter="' + lang + '"]');
-      if (activeBtn) {
-        activeBtn.classList.add('active');
-        activeBtn.setAttribute('aria-selected', 'true');
-      }
-
-      // Filter posts
-      var visibleCount = 0;
-      posts.forEach(function(post) {
-        if (lang === 'all' || post.getAttribute('data-lang') === lang) {
-          post.style.display = '';
-          visibleCount++;
-        } else {
-          post.style.display = 'none';
-        }
-      });
-
-      // Update no-results bericht
-      var noResults = grid.querySelector('.no-results');
-      if (visibleCount === 0 && lang !== 'all') {
-        if (!noResults) {
-          noResults = document.createElement('div');
-          noResults.className = 'no-results';
-          noResults.style.cssText = 'text-align:center;padding:48px 0;color:#999;';
-          grid.appendChild(noResults);
-        }
-        var label = { nl: 'Nederlands', en: 'English', de: 'Deutsch' }[lang] || lang;
-        noResults.innerHTML = '<p>Geen artikelen in <strong>' + label + '</strong>.</p><p style="margin-top:8px">Probeer een andere taal.</p>';
-      } else if (noResults) {
-        noResults.remove();
-      }
-    }
-
-    // Klik handlers op filter knoppen
-    filterBtns.forEach(function(btn) {
-      btn.addEventListener('click', function() {
-        filterByLang(this.getAttribute('data-filter'));
-      });
-    });
-
-    // URL parameter uitlezen (?lang=nl), anders standaard Nederlands
-    var urlParams = new URLSearchParams(window.location.search);
-    var urlLang = urlParams.get('lang');
-    if (urlLang && ['nl', 'en', 'de'].indexOf(urlLang) !== -1) {
-      filterByLang(urlLang);
-    } else {
-      // Geen parameter: standaard Nederlands
-      filterByLang('nl');
-    }
-  })();
-
+  <script>
   // Nieuwsbrief formulier
   (function() {
     var form = document.getElementById('nieuwsbrief-form');
@@ -961,12 +899,7 @@ permalink: /blog/
       }
       window.addEventListener('scroll', updateShadow, { passive: true });
       updateShadow();
-      document.querySelectorAll('.lang-switcher .lang-btn, .lang-switcher--mobile .lang-btn').forEach(function(btn) {
-        btn.addEventListener('click', function() {
-          var filter = document.querySelector('.lang-filter-btn[data-filter="' + btn.getAttribute('data-lang') + '"]');
-          if (filter) filter.click();
-        });
-      });
+
     })();
   </script>
 

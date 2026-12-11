@@ -6,6 +6,9 @@ date: 2025-07-14
 category: "Webdevelopment"
 lang: de
 post_id: "website-onderhoud"
+permalink: /blog/de/2025/07/website-laten-onderhouden-waarom-het-nodig-is-ook-als-er-niks-kapot-is-de/
+redirect_from:
+  - /blog/2025/07/website-laten-onderhouden-waarom-het-nodig-is-ook-als-er-niks-kapot-is-de/
 ---
 
 Ich baue und pflege seit Jahren Websites für Unternehmen. Das Gespräch, das ich am häufigsten führe? "Die Seite funktioniert doch, warum sollte ich für Wartung zahlen?" Schwer zu erklären — bis etwas schiefgeht.

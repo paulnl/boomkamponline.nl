@@ -6,6 +6,9 @@ date: 2026-09-21
 category: "SEO"
 lang: en
 post_id: geo-aeo-seo
+permalink: /blog/en/2026/09/geo-aeo-seo-en/
+redirect_from:
+  - /blog/2026/09/geo-aeo-seo-en/
 image: /images/geo-aeo-seo-og-en.jpg
 ---
 

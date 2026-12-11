@@ -6,6 +6,9 @@ date: 2026-09-09
 category: "Automatisierung"
 lang: de
 post_id: "tailscale"
+permalink: /blog/de/2026/09/tailscale-wat-is-het-en-wat-doet-het-de/
+redirect_from:
+  - /blog/2026/09/tailscale-wat-is-het-en-wat-doet-het-de/
 image: /images/tailscale-og-de.jpg
 ---
 
