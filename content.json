@@ -28,6 +28,8 @@
       "subtitle": "Ik koppel je website aan je klantenlijst en stuur je direct een melding op je telefoon. Vaste prijs, binnen een week klaar.",
       "cta_primary": "Stuur je probleem",
       "cta_secondary": "Bekijk hoe het werkt",
+      "other_help_prefix": "Iets anders nodig?",
+      "other_help_link": "Ook WordPress, TYPO3, PHP/Laravel en serverbeheer.",
       "banner_alt": "BoomkampOnline.NL – websites en automatisering die aanvragen niet meer kwijt laten raken"
     },
     "diensten": {
@@ -860,7 +862,7 @@
     "ook_hulp_bij": {
       "label": "Ook hulp bij",
       "title": "Ook hulp bij",
-      "subtitle": "Geen pakketten, gewoon meedenken waar nodig.",
+      "subtitle": "Ik heb 25+ jaar ervaring met deze systemen en repareer of bouw tegen een vaste prijs, na een kort gesprek.",
       "items": [
         "WordPress/TYPO3 onderhoud",
         "PHP/Laravel",
@@ -898,6 +900,8 @@
       "subtitle": "I connect your website to your customer list and send you an instant notification on your phone. Fixed price, ready within a week.",
       "cta_primary": "Send your issue",
       "cta_secondary": "See how it works",
+      "other_help_prefix": "Need something else?",
+      "other_help_link": "Also WordPress, TYPO3, PHP/Laravel and server management.",
       "banner_alt": "BoomkampOnline.NL – websites and automation so you never lose a request again"
     },
     "diensten": {
@@ -1730,7 +1734,7 @@
     "ook_hulp_bij": {
       "label": "Also help with",
       "title": "Also help with",
-      "subtitle": "No packages, just practical help where needed.",
+      "subtitle": "I have 25+ years of experience with these systems and fix or build at a fixed price, after a short call.",
       "items": [
         "WordPress/TYPO3 maintenance",
         "PHP/Laravel",
@@ -1768,6 +1772,8 @@
       "subtitle": "Ich verbinde Ihre Website mit Ihrer Kundenliste und sende Ihnen sofort eine Benachrichtigung auf Ihr Handy. Fester Preis, innerhalb einer Woche fertig.",
       "cta_primary": "Problem schicken",
       "cta_secondary": "So funktioniert's",
+      "other_help_prefix": "Brauchen Sie etwas anderes?",
+      "other_help_link": "Auch WordPress, TYPO3, PHP/Laravel und Serververwaltung.",
       "banner_alt": "BoomkampOnline.NL – Websites und Automatisierung, damit keine Anfrage mehr verloren geht"
     },
     "diensten": {
@@ -2600,7 +2606,7 @@
     "ook_hulp_bij": {
       "label": "Auch Hilfe bei",
       "title": "Auch Hilfe bei",
-      "subtitle": "Keine Pakete, einfach praktisch mitdenken.",
+      "subtitle": "Ich habe 25+ Jahre Erfahrung mit diesen Systemen und repariere oder baue zu einem festen Preis, nach einem kurzen Gespräch.",
       "items": [
         "WordPress/TYPO3-Wartung",
         "PHP/Laravel",
