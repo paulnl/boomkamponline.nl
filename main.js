@@ -620,15 +620,22 @@
       form.addEventListener('submit', function (e) {
         e.preventDefault();
 
-        var bedrijfsnaam = document.getElementById('bedrijfsnaam').value.trim();
-        var contactpersoon = document.getElementById('contactpersoon').value.trim();
-        var email = document.getElementById('email').value.trim();
-        var telefoonBedrijf = document.getElementById('telefoon_bedrijf').value.trim();
-        var telefoonContact = document.getElementById('telefoon_contact').value.trim();
-        var woonplaats = document.getElementById('woonplaats').value.trim();
-        var branche = document.getElementById('branche').value;
-        var reden = document.getElementById('reden').value;
-        var bericht = document.getElementById('bericht').value.trim();
+        // Velden die op de homepage niet (meer) zichtbaar zijn, gaan als lege
+        // string mee zodat de n8n-workflow niet breekt. Op /contact/ zijn ze
+        // wél aanwezig en worden ze gewoon uitgelezen.
+        function fieldValue(id) {
+          var el = document.getElementById(id);
+          return el ? el.value.trim() : '';
+        }
+        var bedrijfsnaam = fieldValue('bedrijfsnaam');
+        var contactpersoon = fieldValue('contactpersoon');
+        var email = fieldValue('email');
+        var telefoonBedrijf = fieldValue('telefoon_bedrijf');
+        var telefoonContact = fieldValue('telefoon_contact');
+        var woonplaats = fieldValue('woonplaats');
+        var branche = fieldValue('branche');
+        var reden = fieldValue('reden');
+        var bericht = fieldValue('bericht');
 
         var t = contentData ? contentData[currentLang] : null;
 
@@ -650,7 +657,7 @@
           bedrijfsnaam: bedrijfsnaam,
           contactpersoon: contactpersoon,
           email: email,
-          telefoon_bedrijf: telefoonBedrijf || null,
+          telefoon_bedrijf: telefoonBedrijf,
           telefoon_contact: telefoonContact,
           woonplaats: woonplaats,
           branche: branche,
@@ -688,8 +695,8 @@
             if (typeof gtag === 'function') {
               gtag('event', 'qualify_lead', {
                 'form_name': 'contact_formulier',
-                'reden': document.getElementById('reden')?.value || 'onbekend',
-                'branche': document.getElementById('branche')?.value || 'onbekend'
+                'reden': fieldValue('reden'),
+                'branche': fieldValue('branche')
               });
             } else {
               console.warn('[BoomkampOnline] gtag niet geladen bij formulierverzending');
@@ -697,8 +704,8 @@
             if (typeof umami !== 'undefined' && typeof umami.track === 'function') {
               umami.track('qualify_lead', {
                 form_name: 'contact_formulier',
-                reden: document.getElementById('reden')?.value || 'onbekend',
-                branche: document.getElementById('branche')?.value || 'onbekend'
+                reden: fieldValue('reden'),
+                branche: fieldValue('branche')
               });
             }
             statusEl.className = 'form-status success';

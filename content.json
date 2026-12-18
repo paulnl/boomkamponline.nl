@@ -27,7 +27,8 @@
       "title": "Geen aanvraag meer kwijt.",
       "subtitle": "Ik koppel je website aan je klantenlijst en stuur je direct een melding op je telefoon. Vaste prijs, binnen een week klaar.",
       "cta_primary": "Stuur je probleem",
-      "cta_secondary": "Bekijk hoe het werkt"
+      "cta_secondary": "Bekijk hoe het werkt",
+      "banner_alt": "BoomkampOnline.NL – websites en automatisering die aanvragen niet meer kwijt laten raken"
     },
     "diensten": {
       "label": "Wat ik doe",
@@ -169,7 +170,9 @@
         "reason_opt_2": "SEO & vindbaarheid",
         "reason_opt_3": "AI advies of implementatie",
         "reason_opt_4": "ZZP / detachering",
-        "reason_opt_5": "Iets anders"
+        "reason_opt_5": "Iets anders",
+        "name": "Naam",
+        "phone": "Telefoon (optioneel)"
       },
       "meta_title": "Neem contact op — BoomkampOnline.NL"
     },
@@ -204,7 +207,6 @@
       "onderweg": "We bouwen, beheren en automatiseren volop — en staan klaar voor jouw volgende project. Neem gerust contact op.",
       "meta_title": "Wie is Paul Boomkamp? — BoomkampOnline.NL",
       "proof_items": [
-        "25+ jaar ervaring",
         "30+ projecten afgerond",
         "NL / EN / DE",
         "Wereldwijd beschikbaar"
@@ -236,7 +238,7 @@
     "referenties": {
       "label": "Wat klanten zeggen",
       "title": "Wat klanten zeggen",
-      "subtitle": "Een greep uit projecten waar ik aan heb meegewerkt.",
+      "subtitle": "Websites en automatisering voor echte klanten",
       "items": [
         {
           "id": "kieskunstgras",
@@ -840,7 +842,7 @@
     "pakket": {
       "label": "Pakket en prijs",
       "title": "Eén duidelijk pakket",
-      "subtitle": "Vaste prijs, binnen een week klaar.",
+      "subtitle": "Vaste prijs na een kort gesprek over jouw situatie",
       "name": "Website-koppeling + melding",
       "price_setup": "vanaf € 499",
       "price_setup_label": "eenmalig voor inrichting",
@@ -895,7 +897,8 @@
       "title": "Never miss a lead again.",
       "subtitle": "I connect your website to your customer list and send you an instant notification on your phone. Fixed price, ready within a week.",
       "cta_primary": "Send your issue",
-      "cta_secondary": "See how it works"
+      "cta_secondary": "See how it works",
+      "banner_alt": "BoomkampOnline.NL – websites and automation so you never lose a request again"
     },
     "diensten": {
       "label": "What I do",
@@ -1037,7 +1040,9 @@
         "reason_opt_2": "SEO & visibility",
         "reason_opt_3": "AI advice or implementation",
         "reason_opt_4": "Freelance / secondment",
-        "reason_opt_5": "Something else"
+        "reason_opt_5": "Something else",
+        "name": "Name",
+        "phone": "Phone (optional)"
       },
       "meta_title": "Get in touch — BoomkampOnline.NL"
     },
@@ -1072,7 +1077,6 @@
       "onderweg": "We are actively building, managing and automating — and ready for your next project. Feel free to get in touch.",
       "meta_title": "Who is Paul Boomkamp? — BoomkampOnline.NL",
       "proof_items": [
-        "25+ years of experience",
         "30+ projects completed",
         "NL / EN / DE",
         "Available worldwide"
@@ -1104,7 +1108,7 @@
     "referenties": {
       "label": "What clients say",
       "title": "What clients say",
-      "subtitle": "A selection of projects I have worked on.",
+      "subtitle": "Websites and automation for real clients",
       "items": [
         {
           "id": "kieskunstgras",
@@ -1708,7 +1712,7 @@
     "pakket": {
       "label": "Package & price",
       "title": "One clear package",
-      "subtitle": "Fixed price, ready within a week.",
+      "subtitle": "Fixed price after a short conversation about your situation",
       "name": "Website connection + notification",
       "price_setup": "from € 499",
       "price_setup_label": "one-time setup",
@@ -1763,7 +1767,8 @@
       "title": "Keine Anfrage mehr verpassen.",
       "subtitle": "Ich verbinde Ihre Website mit Ihrer Kundenliste und sende Ihnen sofort eine Benachrichtigung auf Ihr Handy. Fester Preis, innerhalb einer Woche fertig.",
       "cta_primary": "Problem schicken",
-      "cta_secondary": "So funktioniert's"
+      "cta_secondary": "So funktioniert's",
+      "banner_alt": "BoomkampOnline.NL – Websites und Automatisierung, damit keine Anfrage mehr verloren geht"
     },
     "diensten": {
       "label": "Meine Leistungen",
@@ -1905,7 +1910,9 @@
         "reason_opt_2": "SEO & Sichtbarkeit",
         "reason_opt_3": "KI-Beratung oder -Implementierung",
         "reason_opt_4": "Freiberufler / Arbeitnehmerüberlassung",
-        "reason_opt_5": "Sonstiges"
+        "reason_opt_5": "Sonstiges",
+        "name": "Name",
+        "phone": "Telefon (optional)"
       },
       "meta_title": "Kontakt aufnehmen — BoomkampOnline.NL"
     },
@@ -1940,7 +1947,6 @@
       "onderweg": "Wir bauen, verwalten und automatisieren aktiv — und sind bereit für Ihr nächstes Projekt. Nehmen Sie gerne Kontakt auf.",
       "meta_title": "Wer ist Paul Boomkamp? — BoomkampOnline.NL",
       "proof_items": [
-        "25+ Jahre Erfahrung",
         "30+ abgeschlossene Projekte",
         "NL / EN / DE",
         "Weltweit verfügbar"
@@ -1972,7 +1978,7 @@
     "referenties": {
       "label": "Was Kunden sagen",
       "title": "Was Kunden sagen",
-      "subtitle": "Eine Auswahl von Projekten, an denen ich mitgewirkt habe.",
+      "subtitle": "Websites und Automatisierung für echte Kunden",
       "items": [
         {
           "id": "kieskunstgras",
@@ -2576,7 +2582,7 @@
     "pakket": {
       "label": "Paket & Preis",
       "title": "Ein klares Paket",
-      "subtitle": "Fester Preis, innerhalb einer Woche fertig.",
+      "subtitle": "Fester Preis nach einem kurzen Gespräch über Ihre Situation",
       "name": "Website-Verknüpfung + Benachrichtigung",
       "price_setup": "ab 499 €",
       "price_setup_label": "einmalig für die Einrichtung",
