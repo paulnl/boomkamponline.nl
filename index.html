@@ -24,8 +24,8 @@
         type="image/webp"
         media="(max-width: 768px)"
         fetchpriority="high">
-  <title data-i18n="meta.title">Paul Boomkamp – Freelance Webontwikkelaar &amp; AI-consultant | BoomkampOnline.NL</title>
-  <meta name="description" data-i18n-attr="content:meta.description" content="Meer dan 25 jaar ervaring in webontwikkeling, SEO en AI-implementatie. Ik bouw websites die werken en help bedrijven slimmer te werken met AI. Beschikbaar als ZZP'er.">
+  <title data-i18n="meta.title">Geen aanvraag meer kwijt | Paul Boomkamp</title>
+  <meta name="description" data-i18n-attr="content:meta.description" content="Ik koppel je website aan je klantenlijst en stuur je direct een melding op je telefoon. Vaste prijs, binnen een week klaar. BoomkampOnline.NL.">
   <meta name="author" content="Paul Boomkamp">
   <meta name="robots" content="index, follow">
 
@@ -41,8 +41,8 @@
   <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://boomkamponline.nl/">
-  <meta property="og:title" data-i18n-attr="content:meta.ogtitle" content="Paul Boomkamp – Freelance Webontwikkelaar &amp; AI-consultant">
-  <meta property="og:description" data-i18n-attr="content:meta.ogdescription" content="Van een nieuwe website tot AI-automatisering — ik denk graag met je mee.">
+  <meta property="og:title" data-i18n-attr="content:meta.ogtitle" content="Geen aanvraag meer kwijt | Paul Boomkamp">
+  <meta property="og:description" data-i18n-attr="content:meta.ogdescription" content="Ik koppel je website aan je klantenlijst en stuur je direct een melding op je telefoon. Vaste prijs, binnen een week klaar.">
   <meta property="og:image" content="https://boomkamponline.nl/images/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -51,8 +51,8 @@
 
   <!-- Twitter/X Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Paul Boomkamp – Freelance Webontwikkelaar &amp; AI-consultant">
-  <meta name="twitter:description" content="Meer dan 25 jaar ervaring in webontwikkeling, SEO en AI.">
+  <meta name="twitter:title" data-i18n-attr="content:meta.ogtitle" content="Geen aanvraag meer kwijt | Paul Boomkamp">
+  <meta name="twitter:description" data-i18n-attr="content:meta.description" content="Ik koppel je website aan je klantenlijst en stuur je direct een melding op je telefoon. Vaste prijs, binnen een week klaar.">
   <meta name="twitter:image" content="https://boomkamponline.nl/images/og-image.jpg">
 
   <!-- Google Fonts non-blocking -->
@@ -78,7 +78,7 @@
         "@type": "Person",
         "@id": "https://boomkamponline.nl/#person",
         "name": "Paul Boomkamp",
-        "jobTitle": "Freelance Webontwikkelaar & AI-consultant",
+        "jobTitle": "Freelance webontwikkelaar & AI-consultant",
         "url": "https://boomkamponline.nl",
         "email": "paul@boomkamponline.nl",
         "telephone": "+31623493326",
@@ -87,8 +87,14 @@
           "https://github.com/paulnl"
         ],
         "knowsAbout": [
-          "Webontwikkeling", "WordPress", "TYPO3", "Laravel", "PHP",
-          "SEO", "Kunstmatige intelligentie", "n8n automatisering", "Systeembeheer"
+          "Website-koppelingen",
+          "Lead notificaties",
+          "WordPress",
+          "TYPO3",
+          "PHP",
+          "Laravel",
+          "n8n automatisering",
+          "Linux serverbeheer"
         ],
         "knowsLanguage": ["nl", "en", "de"]
       },
@@ -99,20 +105,20 @@
         "url": "https://boomkamponline.nl",
         "logo": "https://boomkamponline.nl/images/logo-full-dark.png",
         "image": "https://boomkamponline.nl/images/og-image.jpg",
-        "description": "Freelance webontwikkeling, SEO en AI-consultancy door Paul Boomkamp. Meer dan 25 jaar ervaring.",
+        "description": "Ik koppel je website aan je klantenlijst en stuur je direct een melding op je telefoon. Vaste prijs, binnen een week klaar. Ook hulp bij WordPress/TYPO3 onderhoud, PHP/Laravel, Linux/server en n8n automatisering.",
         "founder": { "@id": "https://boomkamponline.nl/#person" },
         "email": "paul@boomkamponline.nl",
         "telephone": "+31623493326",
-        "vatID": "90600805",
-        "areaServed": ["NL", "DE", "BE"],
+        "areaServed": ["NL", "DE", "BE", "Worldwide"],
         "availableLanguage": ["Dutch", "English", "German"],
         "serviceType": [
-          "Website bouwen",
-          "SEO optimalisatie",
-          "AI advies en implementatie",
-          "Freelance programmeren"
-        ],
-        "priceRange": "$$"
+          "Website-koppeling aan klantenlijst",
+          "Lead notificaties",
+          "WordPress/TYPO3 onderhoud",
+          "PHP/Laravel ontwikkeling",
+          "Linux/server beheer",
+          "n8n automatisering"
+        ]
       },
       {
         "@type": "WebSite",
@@ -1391,6 +1397,109 @@
         padding: 14px 20px !important;
       }
     }
+
+    /* ===== HERO (REBUILD) ===== */
+    .hero {
+      position: relative;
+      min-height: 72vh;
+      display: flex;
+      align-items: center;
+      padding: 120px 0 56px;
+      background: linear-gradient(160deg, #fafafa 0%, #fff 40%, #fff4ed 100%);
+      overflow: hidden;
+    }
+    .hero-bg { position:absolute; inset:0; pointer-events:none; overflow:hidden; z-index:0; }
+    .hero-blob { position:absolute; border-radius:50%; filter:blur(80px); opacity:0.4; }
+    .hero-blob--orange { width:500px; height:500px; background:#FF6B00; top:-150px; right:-100px; opacity:0.15; }
+    .hero-blob--dark { width:400px; height:400px; background:#1A1A2E; bottom:-120px; left:-80px; opacity:0.06; }
+    .hero-blob--accent { width:300px; height:300px; background:#FF6B00; bottom:20%; right:10%; opacity:0.08; filter:blur(100px); }
+    .hero-grid { position:absolute; inset:0; pointer-events:none; z-index:0; opacity:0.03; background-image: linear-gradient(to right, #1A1A2E 1px, transparent 1px), linear-gradient(to bottom, #1A1A2E 1px, transparent 1px); background-size: 80px 80px; }
+    .hero-content { position:relative; z-index:1; max-width: 760px; }
+    .hero-name { font-size: 3.25rem; font-weight: 800; line-height: 1.1; margin-bottom: 20px; color:#1A1A2E; letter-spacing: -0.02em; }
+    .hero-tagline { font-size: 1.25rem; color: #444; margin-bottom: 28px; line-height: 1.6; max-width: 680px; }
+    .hero-actions { display:flex; align-items:center; gap: 20px; flex-wrap:wrap; }
+    .hero-cta { display:inline-flex; align-items:center; gap:10px; background:#FF6B00; color:#fff; font-size:1.0625rem; font-weight:600; padding:16px 32px; border-radius:10px; box-shadow:0 4px 16px rgba(255,107,0,0.25); transition:background 0.2s, transform 0.2s, box-shadow 0.2s; }
+    .hero-cta:hover { background:#e05e00; text-decoration:none; transform:translateY(-2px); box-shadow:0 8px 28px rgba(255,107,0,0.35); color:#fff; }
+    .hero-secondary { font-size:0.9375rem; font-weight:600; color:#555; text-decoration:underline; text-underline-offset:3px; }
+    .hero-secondary:hover { color:#FF6B00; }
+    .hero-owner { margin-top: 28px; font-size:0.9375rem; color:#666; }
+    .hero-owner strong { color:#1A1A2E; }
+
+    /* ===== PROOF STRIP ===== */
+    .proof-strip { background:#1A1A2E; color:#fff; padding: 20px 0; }
+    .proof-strip-inner { display:flex; align-items:center; justify-content:center; gap: 28px; flex-wrap:wrap; }
+    .proof-item { display:flex; align-items:baseline; gap:8px; }
+    .proof-value { font-size:1.125rem; font-weight:800; color:#FF6B00; white-space:nowrap; }
+    .proof-label { font-size:0.875rem; color:#ddd; }
+    .proof-divider { width:1px; height:28px; background:rgba(255,255,255,0.15); flex-shrink:0; }
+
+    /* ===== PROBLEM ===== */
+    .problem-section { background:#fff; }
+    .problem-list { list-style:none; margin-top:32px; display:grid; gap:16px; max-width: 760px; }
+    .problem-item { display:flex; gap:14px; align-items:flex-start; font-size:1.0625rem; color:#333; line-height:1.6; }
+    .problem-icon { width:28px; height:28px; flex-shrink:0; background:#FFF0E6; color:#FF6B00; border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:800; font-size:0.875rem; margin-top:2px; }
+
+    /* ===== AANPAK ===== */
+    .aanpak { background:#f9fafb; }
+    .aanpak-grid { display:grid; grid-template-columns: repeat(3, 1fr); gap:24px; margin-top:40px; }
+    .aanpak-step { background:#fff; border:1px solid #eee; border-radius:16px; padding:28px 24px; }
+    .aanpak-number { font-size:2.25rem; font-weight:800; color:#FF6B00; opacity:0.25; line-height:1; margin-bottom:12px; }
+    .aanpak-title { font-size:1.125rem; font-weight:700; margin-bottom:8px; color:#1A1A2E; }
+    .aanpak-desc { font-size:0.9375rem; color:#555; line-height:1.65; }
+    .video-slot { margin-top:32px; border:2px dashed #ddd; border-radius:16px; padding:28px 24px; background:#fff; color:#666; text-align:center; max-width: 760px; }
+    .video-slot-title { font-weight:700; color:#1A1A2E; margin-bottom:6px; }
+    .video-slot-note { font-size:0.9375rem; }
+
+    /* ===== PAKKET ===== */
+    .pakket-section { background:#fff; }
+    .pakket-card { margin-top:36px; max-width: 760px; background:#fff; border:2px solid #FF6B00; border-radius:20px; padding:36px 32px; box-shadow:0 8px 32px rgba(255,107,0,0.08); }
+    .pakket-name { font-size:1.5rem; font-weight:800; color:#1A1A2E; margin-bottom:20px; }
+    .pakket-prices { display:grid; grid-template-columns: 1fr 1fr; gap:16px; margin-bottom:24px; }
+    .pakket-price { background:#faf7f4; border-radius:12px; padding:18px 20px; }
+    .pakket-price-value { display:block; font-size:1.5rem; font-weight:800; color:#1A1A2E; margin-bottom:4px; }
+    .pakket-price-label { font-size:0.875rem; color:#666; }
+    .pakket-includes-title { font-size:0.9375rem; font-weight:700; margin-bottom:12px; color:#1A1A2E; }
+    .pakket-includes { list-style:none; display:grid; gap:10px; margin-bottom:24px; }
+    .pakket-includes li { padding-left:26px; position:relative; color:#444; line-height:1.5; }
+    .pakket-includes li::before { content:"✓"; position:absolute; left:0; color:#FF6B00; font-weight:800; }
+    .pakket-note { margin-top:16px; font-size:0.875rem; color:#666; }
+
+    /* ===== OOK HULP BIJ ===== */
+    .ook-section { background:#f9fafb; }
+    .ook-list { list-style:none; margin-top:28px; display:flex; flex-wrap:wrap; gap:12px; max-width: 820px; }
+    .ook-list li { background:#fff; border:1px solid #e5e5e5; border-radius:999px; padding:10px 18px; font-size:0.9375rem; color:#444; font-weight:500; }
+
+    /* ===== REFERENTIES (proof) ===== */
+    .referenties-section { background:#fff; overflow:hidden; }
+
+    /* ===== ABOUT ===== */
+    .over-mij { background:#f9fafb; }
+    .about-proof { margin-top: 20px; display:flex; flex-wrap:wrap; gap:10px; }
+    .about-proof span { background:#fff; border:1px solid #e8e8e8; border-radius:8px; padding:8px 14px; font-size:0.875rem; color:#555; font-weight:500; }
+
+    /* ===== CONTACT adjustments ===== */
+    .contact { background: linear-gradient(180deg, #fff 0%, #fafafa 100%); }
+    .contact-response-note { margin-top: 14px; font-size:0.9375rem; color:#666; font-weight:500; }
+
+    /* ===== RESPONSIVE overrides for new sections ===== */
+    @media (max-width: 900px) {
+      .aanpak-grid { grid-template-columns: 1fr; }
+      .pakket-prices { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 768px) {
+      .hero { min-height: auto; padding: 108px 0 44px; }
+      .hero-name { font-size: 2.25rem; }
+      .hero-tagline { font-size: 1.0625rem; }
+      .hero-actions { flex-direction:column; align-items:flex-start; }
+      .proof-strip-inner { gap:14px 20px; justify-content:flex-start; }
+      .proof-divider { display:none; }
+      .pakket-card { padding: 28px 22px; }
+    }
+    @media (max-width: 480px) {
+      .hero-name { font-size: 2rem; }
+      .hero-cta { width:100%; justify-content:center; }
+      .proof-item { min-width: 40%; }
+    }
   </style>
   <script src="main.js" defer></script>
 </head>
@@ -1400,10 +1509,11 @@
   <header class="header" role="banner">
     <div class="container header-inner">
       <a href="#" class="logo" aria-label="BoomkampOnline home">
-        <img src="images/logo-full-dark.png" alt="BoomkampOnline.NL logo" width="197" height="32" style="height:32px; width:auto;" loading="lazy">
+        <img src="images/logo-full-dark.png" alt="BoomkampOnline.NL logo" width="197" height="32" style="height:32px; width:auto;" loading="eager" fetchpriority="high" decoding="async">
       </a>
       <nav class="nav" id="main-nav" role="navigation" aria-label="Hoofdnavigatie">
-        <a href="#diensten" data-i18n="nav.diensten">Diensten</a>
+        <a href="#aanpak" data-i18n="nav.aanpak">Zo werkt het</a>
+        <a href="#referenties" data-i18n="nav.resultaten">Resultaten</a>
         <a href="#over-mij" data-i18n="nav.over">Over mij</a>
         <a href="/blog/" class="blog-link" data-i18n="nav.blog">Blog</a>
         <a href="#contact" class="nav-cta" data-i18n="nav.contact">Contact</a>
@@ -1425,31 +1535,13 @@
   </header>
 
   <main id="main-content" role="main">
+
   <!-- ===== HERO ===== -->
   <section class="hero" id="hero" aria-label="Introductie">
-    <!-- Hero banner afbeelding — gepreload voor snelle LCP -->
     <picture class="hero-banner-img" aria-hidden="true">
-      <source
-        srcset="images/banner-top01-mobile.webp"
-        media="(max-width: 768px)"
-        type="image/webp"
-        width="768"
-        height="500">
-      <source
-        srcset="images/banner-top01.webp"
-        media="(min-width: 769px)"
-        type="image/webp"
-        width="1920"
-        height="700">
-      <img
-        src="images/banner-top01.webp"
-        alt=""
-        aria-hidden="true"
-        width="1920"
-        height="700"
-        fetchpriority="high"
-        decoding="async"
-        loading="eager">
+      <source srcset="images/banner-top01-mobile.webp" media="(max-width: 768px)" type="image/webp" width="768" height="500">
+      <source srcset="images/banner-top01.webp" media="(min-width: 769px)" type="image/webp" width="1920" height="700">
+      <img src="images/banner-top01.webp" alt="" aria-hidden="true" width="1920" height="700" fetchpriority="high" decoding="async" loading="eager">
     </picture>
     <div class="hero-bg" aria-hidden="true">
       <div class="hero-blob hero-blob--orange"></div>
@@ -1458,108 +1550,112 @@
       <div class="hero-grid"></div>
     </div>
     <div class="container hero-content">
-      <p class="hero-greeting fade-up" data-i18n="hero.greeting">Hallo, ik ben</p>
-      <h1 class="hero-name fade-up">
-        <span class="highlight">Paul Boomkamp</span>
-      </h1>
-      <p class="hero-function fade-up" data-i18n="hero.function">Freelance Webontwikkelaar &amp; AI-consultant</p>
-      <p class="hero-tagline fade-up" data-i18n="hero.tagline">Websites. SEO. AI. Beschikbaar als ZZP'er.</p>
-      <a href="#contact" class="hero-cta fade-up">
-        <span data-i18n="hero.cta_button">Neem contact op</span>
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-      </a>
-      <div class="hero-stats fade-up">
-        <div class="hero-stat">
-          <span class="hero-stat-number" data-i18n="hero.badge_number">25+</span>
-          <span class="hero-stat-label" data-i18n="hero.badge_label">jaar ervaring</span>
-        </div>
-        <div class="hero-stat-divider"></div>
-        <div class="hero-stat">
-          <span class="hero-stat-number">30+</span>
-          <span class="hero-stat-label">projecten afgerond</span>
-        </div>
-        <div class="hero-stat-divider"></div>
-        <div class="hero-stat">
-          <span class="hero-stat-number">3</span>
-          <span class="hero-stat-label">talen</span>
-        </div>
+      <h1 class="hero-name fade-up" data-i18n="hero.title">Geen aanvraag meer kwijt.</h1>
+      <p class="hero-tagline fade-up" data-i18n="hero.subtitle">Ik koppel je website aan je klantenlijst en stuur je direct een melding op je telefoon. Vaste prijs, binnen een week klaar.</p>
+      <div class="hero-actions fade-up">
+        <a href="#contact" class="hero-cta">
+          <span data-i18n="hero.cta_primary">Stuur je probleem</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+        <a href="#aanpak" class="hero-secondary" data-i18n="hero.cta_secondary">Bekijk hoe het werkt</a>
       </div>
     </div>
   </section>
 
-  <!-- ===== DIENSTEN ===== -->
-  <section class="section diensten" id="diensten" aria-label="Diensten">
+  <!-- ===== PROOF STRIP ===== -->
+  <div class="proof-strip" aria-label="Kerngegevens">
     <div class="container">
-      <span class="section-label fade-up" data-i18n="diensten.label">Diensten</span>
-      <h2 class="section-title fade-up" data-i18n="diensten.title">Wat ik voor je kan doen</h2>
-      <p class="section-subtitle fade-up" data-i18n="diensten.subtitle">Van het bouwen van een nieuwe website tot AI-advies — ik werk als zelfstandige en denk graag met je mee.</p>
-      <div class="diensten-grid" id="diensten-grid">
+      <div class="proof-strip-inner fade-up" id="proof-strip-items">
         <!-- Dynamisch gevuld door main.js -->
       </div>
     </div>
+  </div>
+
+  <!-- ===== PROBLEEM ===== -->
+  <section class="section problem-section" id="probleem" aria-label="Het probleem">
+    <div class="container">
+      <span class="section-label fade-up" data-i18n="problem.label">Het probleem</span>
+      <h2 class="section-title fade-up" data-i18n="problem.title">Herken je dit?</h2>
+      <ul class="problem-list" id="problem-list">
+        <!-- Dynamisch gevuld door main.js -->
+      </ul>
+    </div>
   </section>
 
-  <!-- ===== WERKWIJZE ===== -->
-  <section class="section werkwijze" id="werkwijze">
+  <!-- ===== AANPAK ===== -->
+  <section class="section aanpak" id="aanpak" aria-label="Zo werkt het">
     <div class="container">
-      <span class="section-label fade-up" data-i18n="werkwijze.label">Werkwijze</span>
-      <h2 class="section-title fade-up" data-i18n="werkwijze.title">Zo werk ik</h2>
-      <p class="section-subtitle fade-up" data-i18n="werkwijze.subtitle">Geen grote verhalen, gewoon doen.</p>
-      <div class="werkwijze-grid" id="werkwijze-steps">
-        <div class="werkwijze-step fade-up">
-          <div class="werkwijze-number">01</div>
-          <div class="werkwijze-title" data-i18n="werkwijze.step_0_title">Kennismaken</div>
-          <div class="werkwijze-desc" data-i18n="werkwijze.step_0_desc">We bespreken wat je nodig hebt, wat je al hebt en waar je naartoe wil. Dat duurt meestal 30 minuten.</div>
-        </div>
-        <div class="werkwijze-step fade-up">
-          <div class="werkwijze-number">02</div>
-          <div class="werkwijze-title" data-i18n="werkwijze.step_1_title">Plan van aanpak</div>
-          <div class="werkwijze-desc" data-i18n="werkwijze.step_1_desc">Ik maak een concreet voorstel — wat ik doe, hoe lang het duurt en wat het kost. Geen verrassingen achteraf.</div>
-        </div>
-        <div class="werkwijze-step fade-up">
-          <div class="werkwijze-number">03</div>
-          <div class="werkwijze-title" data-i18n="werkwijze.step_2_title">Uitvoering</div>
-          <div class="werkwijze-desc" data-i18n="werkwijze.step_2_desc">Ik ga aan de slag. Je houdt zicht op de voortgang en we schakelen snel als er iets verandert.</div>
-        </div>
-        <div class="werkwijze-step fade-up">
-          <div class="werkwijze-number">04</div>
-          <div class="werkwijze-title" data-i18n="werkwijze.step_3_title">Oplevering &amp; nazorg</div>
-          <div class="werkwijze-desc" data-i18n="werkwijze.step_3_desc">Na oplevering ben ik bereikbaar voor vragen. Ik verdwijn niet zodra het project klaar is.</div>
-        </div>
+      <span class="section-label fade-up" data-i18n="aanpak.label">Zo werkt het</span>
+      <h2 class="section-title fade-up" data-i18n="aanpak.title">In drie stappen geregeld</h2>
+      <p class="section-subtitle fade-up" data-i18n="aanpak.subtitle">Geen groot traject. Gewoon werkend maken.</p>
+      <div class="aanpak-grid" id="aanpak-steps">
+        <!-- Dynamisch gevuld door main.js -->
+      </div>
+      <div class="video-slot fade-up" id="demo-video-slot">
+        <!-- TODO: demo video -->
+        <p class="video-slot-title" data-i18n="aanpak.video_title">Demo-video</p>
+        <p class="video-slot-note" data-i18n="aanpak.video_placeholder">Demo-video volgt binnenkort.</p>
       </div>
     </div>
   </section>
 
-  <!-- ===== REFERENTIES SLIDER ===== -->
-  <section class="section referenties-section" id="referenties">
+  <!-- ===== REFERENTIES / WAT KLANTEN ZEGGEN ===== -->
+  <section class="section referenties-section" id="referenties" aria-label="Wat klanten zeggen">
     <div class="container">
-      <span class="section-label" data-i18n="referenties.label">Referenties</span>
-      <h2 class="section-title" data-i18n="referenties.title">Wat klanten zeggen</h2>
-      <p class="section-subtitle" data-i18n="referenties.subtitle"></p>
-
-      <!-- Slider wrapper -->
+      <span class="section-label fade-up" data-i18n="referenties.label">Wat klanten zeggen</span>
+      <h2 class="section-title fade-up" data-i18n="referenties.title">Wat klanten zeggen</h2>
+      <p class="section-subtitle fade-up" data-i18n="referenties.subtitle">Een greep uit projecten waar ik aan heb meegewerkt.</p>
       <div class="ref-slider-wrapper">
         <div class="ref-slider" id="ref-slider">
           <!-- Dynamisch gevuld door main.js -->
         </div>
-
-        <!-- Navigatie pijlen -->
         <button class="ref-nav ref-nav--prev" id="ref-prev" aria-label="Vorige referentie">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-               stroke-linecap="round" stroke-linejoin="round" width="20" height="20">
-            <polyline points="15 18 9 12 15 6"/>
-          </svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="20" height="20" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
         </button>
         <button class="ref-nav ref-nav--next" id="ref-next" aria-label="Volgende referentie">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-               stroke-linecap="round" stroke-linejoin="round" width="20" height="20">
-            <polyline points="9 18 15 12 9 6"/>
-          </svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="20" height="20" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
         </button>
       </div>
-
-      <!-- Dots navigatie -->
       <div class="ref-dots" id="ref-dots"></div>
+    </div>
+  </section>
+
+  <!-- ===== PAKKET EN PRIJS ===== -->
+  <section class="section pakket-section" id="pakket" aria-label="Pakket en prijs">
+    <div class="container">
+      <span class="section-label fade-up" data-i18n="pakket.label">Pakket en prijs</span>
+      <h2 class="section-title fade-up" data-i18n="pakket.title">Eén duidelijk pakket</h2>
+      <p class="section-subtitle fade-up" data-i18n="pakket.subtitle">Vaste prijs, binnen een week klaar.</p>
+      <div class="pakket-card fade-up">
+        <h3 class="pakket-name" data-i18n="pakket.name">Website-koppeling + melding</h3>
+        <div class="pakket-prices">
+          <div class="pakket-price">
+            <span class="pakket-price-value" data-i18n="pakket.price_setup">[PRIJS INRICHTING]</span>
+            <span class="pakket-price-label" data-i18n="pakket.price_setup_label">eenmalig voor inrichting</span>
+          </div>
+          <div class="pakket-price">
+            <span class="pakket-price-value" data-i18n="pakket.price_monthly">[PRIJS PER MAAND BEHEER]</span>
+            <span class="pakket-price-label" data-i18n="pakket.price_monthly_label">per maand voor beheer (optioneel)</span>
+          </div>
+        </div>
+        <p class="pakket-includes-title" data-i18n="pakket.includes_title">Dit zit erin</p>
+        <ul class="pakket-includes" id="pakket-includes">
+          <!-- Dynamisch gevuld door main.js -->
+        </ul>
+        <p class="pakket-note" data-i18n="pakket.note">Prijs op maat? Stuur je situatie door, dan geef ik eerlijk aan of dit past.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== OOK HULP BIJ ===== -->
+  <section class="section ook-section" id="ook-hulp-bij" aria-label="Ook hulp bij">
+    <div class="container">
+      <span class="section-label fade-up" data-i18n="ook_hulp_bij.label">Ook hulp bij</span>
+      <h2 class="section-title fade-up" data-i18n="ook_hulp_bij.title">Ook hulp bij</h2>
+      <p class="section-subtitle fade-up" data-i18n="ook_hulp_bij.subtitle">Geen pakketten, gewoon meedenken waar nodig.</p>
+      <ul class="ook-list fade-up" id="ook-hulp-list">
+        <!-- Dynamisch gevuld door main.js -->
+      </ul>
     </div>
   </section>
 
@@ -1567,16 +1663,19 @@
   <section class="section over-mij" id="over-mij" aria-label="Over mij">
     <div class="container">
       <span class="section-label fade-up" data-i18n="about.label">Over mij</span>
-      <h2 class="section-title fade-up" data-i18n="about.title">Wie is Paul Boomkamp?</h2>
+      <h2 class="section-title fade-up" data-i18n="about.title">Over mij</h2>
       <div class="over-grid">
         <div class="over-foto fade-up">
           <img src="images/paul.png" alt="Paul Boomkamp – freelance webontwikkelaar en AI-consultant" width="240" height="240" style="width:100%;height:100%;object-fit:cover;" loading="lazy">
         </div>
         <div class="over-content fade-up">
-          <h3 data-i18n="about.subtitle">Ruim 25 jaar ervaring in webdevelopment en systeembeheer</h3>
-          <p data-i18n="about.body_p1">Ik ben Paul — zelfstandig webontwikkelaar en AI-consultant. Ik werk vanuit de Filipijnen voor klanten in Nederland en daarbuiten. Websites bouwen, servers beheren en processen automatiseren: dat is waar ik elke dag mee bezig ben.</p>
-          <p data-i18n="about.body_p2">Mijn achtergrond ligt in PHP, Laravel, WordPress en TYPO3. De afgelopen jaren ben ik me steeds meer gaan specialiseren in AI-automatisering — van slimme workflows met n8n tot het bouwen van AI-agents voor praktische bedrijfstoepassingen.</p>
-          <p data-i18n="about.body_p3">Ik werk het liefst direct met de opdrachtgever. Geen tussenpersonen, geen vage offertes. Gewoon duidelijk afspreken wat er nodig is en het dan ook goed doen.</p>
+          <h3 data-i18n="about.subtitle">Paul Boomkamp, freelance webontwikkelaar &amp; AI-consultant</h3>
+          <p data-i18n="about.body_p1">Ik ben Paul. Ik help ondernemers hun website en systemen slim te koppelen, zodat aanvragen niet meer weglekken.</p>
+          <p data-i18n="about.body_p2">Ik werk al meer dan 25 jaar met webdevelopment en systeembeheer. Mijn achtergrond ligt in PHP, Laravel, WordPress en TYPO3. De laatste jaren bouw ik vooral praktische automatiseringen met tools als n8n.</p>
+          <p data-i18n="about.body_p3">Ik werk het liefst direct met je samen. Geen tussenpersonen, geen vage afspraken. Je kunt me gewoon bereiken vanuit Nederland en daarbuiten.</p>
+          <div class="about-proof" id="about-proof" aria-label="Kerngegevens">
+            <!-- Dynamisch gevuld door main.js -->
+          </div>
         </div>
       </div>
     </div>
@@ -1586,15 +1685,15 @@
   <section class="section contact" id="contact" aria-label="Contact">
     <div class="container">
       <span class="section-label fade-up" data-i18n="contact.label">Contact</span>
-      <h2 class="section-title fade-up" data-i18n="contact.title">Neem contact op</h2>
-      <p class="section-subtitle fade-up" data-i18n="contact.subtitle">Heb je een vraag of wil je een project bespreken? Stuur me een bericht en ik neem binnen 24 uur contact met je op.</p>
+      <h2 class="section-title fade-up" data-i18n="contact.title">Stuur je probleem</h2>
+      <p class="section-subtitle fade-up" data-i18n="contact.subtitle">Vertel kort wat er misgaat of wat je wilt koppelen. Ik reageer binnen 24 uur op werkdagen.</p>
       <div class="contact-grid">
         <div class="contact-info-card fade-up">
           <h3 data-i18n="contact.info_title">Contactgegevens</h3>
           <div class="contact-info-item">
             <div class="icon">📧</div>
             <div>
-              <div style="font-size:0.8125rem;color:#999;margin-bottom:2px;" data-i18n="contact.info_email_label">Email</div>
+              <div style="font-size:0.8125rem;color:#999;margin-bottom:2px;" data-i18n="contact.info_email_label">E-mail</div>
               <a href="mailto:paul@boomkamponline.nl">paul@boomkamponline.nl</a>
             </div>
           </div>
@@ -1613,22 +1712,15 @@
             </div>
           </div>
           <div class="contact-info-item">
-            <div class="icon">🎮</div>
-            <div>
-              <div style="font-size:0.8125rem;color:#999;margin-bottom:2px;" data-i18n="contact.info_discord_label">Discord</div>
-              <span>paulnl</span>
-            </div>
-          </div>
-          <div class="contact-info-item">
             <div class="icon">📍</div>
             <div>
               <div style="font-size:0.8125rem;color:#999;margin-bottom:2px;" data-i18n="contact.info_location_label">Locatie</div>
-              <span data-i18n="contact.info_location_value">Wereldwijd</span>
+              <span data-i18n="contact.info_location_value">Wereldwijd beschikbaar</span>
             </div>
           </div>
           <div class="contact-info-availability">
-            <strong data-i18n="contact.info_availability_title">Beschikbaar</strong>
-            <span data-i18n="contact.info_availability_body">Voor projecten, detachering en freelance opdrachten.</span>
+            <strong data-i18n="contact.info_availability_title">Reactietijd</strong>
+            <span data-i18n="contact.info_availability_body">Ik reageer binnen 24 uur op werkdagen.</span>
           </div>
         </div>
         <div class="form-card fade-up">
@@ -1643,7 +1735,7 @@
                 <input type="text" id="contactpersoon" name="contactpersoon" required autocomplete="name" data-i18n-placeholder="contact.form.contact_name_placeholder" placeholder="Voor- en achternaam" aria-required="true">
               </div>
               <div class="form-group">
-                <label for="email"><span data-i18n="contact.form.email">Email</span><span class="required-star" aria-hidden="true">*</span></label>
+                <label for="email"><span data-i18n="contact.form.email">E-mail</span><span class="required-star" aria-hidden="true">*</span></label>
                 <input type="email" id="email" name="email" required autocomplete="email" data-i18n-placeholder="contact.form.email_placeholder" placeholder="jouw@email.nl" aria-required="true">
               </div>
               <div class="form-group">
@@ -1687,14 +1779,14 @@
               </div>
               <div class="form-group full-width">
                 <label for="bericht"><span data-i18n="contact.form.message">Bericht</span><span class="required-star" aria-hidden="true">*</span></label>
-                <textarea id="bericht" name="bericht" required data-i18n-placeholder="contact.form.message_placeholder" placeholder="Waar kan ik u mee helpen? Beschrijf uw vraag of project." aria-required="true"></textarea>
+                <textarea id="bericht" name="bericht" required data-i18n-placeholder="contact.form.message_placeholder" placeholder="Beschrijf kort je probleem of vraag. Wat loopt er nu mis of wat wil je geregeld hebben?" aria-required="true"></textarea>
               </div>
               <div class="full-width">
                 <button type="submit" class="btn-submit" id="submit-btn">
-                  <span data-i18n="contact.form.submit">Verstuur bericht</span>
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                  <span data-i18n="contact.form.submit">Stuur je probleem</span>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
                 </button>
-                <div class="form-status" id="form-status" role="status"></div>
+                <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
               </div>
             </div>
           </form>
@@ -1710,10 +1802,12 @@
     <div class="container footer-inner">
       <div class="footer-top">
         <div class="footer-brand">
-          <p class="footer-tagline" data-i18n="footer.tagline">Freelance webontwikkelaar & AI-consultant</p>
+          <p class="footer-tagline" data-i18n="footer.tagline">Freelance webontwikkelaar &amp; AI-consultant</p>
+          <p style="margin-top:8px; font-size:0.875rem; color:#888;" data-i18n="footer.response_time">Reactie binnen 24 uur op werkdagen</p>
         </div>
         <div class="footer-links">
-          <a href="#diensten" data-i18n="nav.diensten">Diensten</a>
+          <a href="#aanpak" data-i18n="nav.aanpak">Zo werkt het</a>
+          <a href="#referenties" data-i18n="nav.resultaten">Resultaten</a>
           <a href="#over-mij" data-i18n="nav.over">Over mij</a>
           <a href="/blog/" class="blog-link" data-i18n="nav.blog">Blog</a>
           <a href="#contact" data-i18n="nav.contact">Contact</a>
@@ -1721,15 +1815,12 @@
         <div class="footer-nieuwsbrief">
           <span class="footer-nieuwsbrief-label" data-i18n="footer.newsletter_label">Blijf op de hoogte</span>
           <form class="footer-nieuwsbrief-form" id="footer-nieuwsbrief-form">
-            <input type="text" class="footer-nieuwsbrief-input footer-nieuwsbrief-input-full" id="footer-nieuwsbrief-naam"
-              placeholder="Je naam" autocomplete="name" data-i18n-placeholder="footer.newsletter_name_placeholder">
+            <input type="text" class="footer-nieuwsbrief-input footer-nieuwsbrief-input-full" id="footer-nieuwsbrief-naam" placeholder="Je naam" autocomplete="name" data-i18n-placeholder="footer.newsletter_name_placeholder">
             <div class="footer-nieuwsbrief-row">
-              <input type="email" class="footer-nieuwsbrief-input" id="footer-nieuwsbrief-email"
-                placeholder="jouw@email.nl" required autocomplete="email">
-              <button type="submit" class="footer-nieuwsbrief-btn" id="footer-nieuwsbrief-submit"
-                data-i18n="footer.newsletter_btn">Inschrijven</button>
+              <input type="email" class="footer-nieuwsbrief-input" id="footer-nieuwsbrief-email" placeholder="jouw@email.nl" required autocomplete="email" data-i18n-placeholder="footer.newsletter_email_placeholder">
+              <button type="submit" class="footer-nieuwsbrief-btn" id="footer-nieuwsbrief-submit" data-i18n="footer.newsletter_btn">Inschrijven</button>
             </div>
-            <div class="footer-nieuwsbrief-msg" id="footer-nieuwsbrief-msg"></div>
+            <div class="footer-nieuwsbrief-msg" id="footer-nieuwsbrief-msg" role="status" aria-live="polite"></div>
           </form>
         </div>
       </div>
@@ -1741,36 +1832,44 @@
     </div>
   </footer>
 
-  <!-- Translations loaded from content.json via main.js -->
-
   <script>
-  // Footer nieuwsbrief formulier
+  // Footer nieuwsbrief formulier (i18n via content.json, geen hardcoded NL statusmeldingen)
   (function() {
     var form = document.getElementById('footer-nieuwsbrief-form');
     if (!form) return;
-
     var email = document.getElementById('footer-nieuwsbrief-email');
     var naam = document.getElementById('footer-nieuwsbrief-naam');
     var submitBtn = document.getElementById('footer-nieuwsbrief-submit');
     var msg = document.getElementById('footer-nieuwsbrief-msg');
 
+    function getLang() { return (document.documentElement.getAttribute('data-current-lang') || document.documentElement.lang || 'nl'); }
+    function t(key, fallback) {
+      try {
+        var lang = getLang();
+        var data = window.__contentData && window.__contentData[lang];
+        if (!data) return fallback;
+        var parts = key.split('.');
+        var cur = data;
+        for (var i=0;i<parts.length;i++){ cur = cur && cur[parts[i]]; }
+        return (typeof cur === 'string') ? cur : fallback;
+      } catch(e) { return fallback; }
+    }
+
     form.addEventListener('submit', function(e) {
       e.preventDefault();
-
       var emailVal = email.value.trim();
       if (!emailVal || !emailVal.includes('@')) {
-        msg.textContent = 'Voer een geldig e-mailadres in.';
+        msg.textContent = t('footer.newsletter_error_invalid', 'Voer een geldig e-mailadres in.');
         msg.className = 'footer-nieuwsbrief-msg error';
         return;
       }
-
+      var originalBtn = submitBtn.textContent;
       submitBtn.disabled = true;
-      submitBtn.textContent = 'Bezig...';
+      submitBtn.textContent = t('footer.newsletter_loading', 'Bezig...');
       msg.textContent = '';
       msg.className = 'footer-nieuwsbrief-msg';
 
-      var taal = document.documentElement.lang || 'nl';
-
+      var taal = getLang();
       var data = {
         type: 'nieuwsbrief',
         email: emailVal,
@@ -1790,25 +1889,25 @@
         return resp.json();
       })
       .then(function() {
-        msg.textContent = '\u2705 Gelukt! Je ontvangt binnenkort de eerste nieuwsbrief.';
+        msg.textContent = t('footer.newsletter_success', 'Gelukt! Je ontvangt binnenkort de eerste nieuwsbrief.');
         msg.className = 'footer-nieuwsbrief-msg success';
         form.reset();
       })
       .catch(function(err) {
-        msg.textContent = '\u274c Er ging iets mis. Probeer het later opnieuw of mail naar paul@boomkamponline.nl.';
+        msg.textContent = t('footer.newsletter_error', 'Er ging iets mis. Probeer het later opnieuw of mail naar paul@boomkamponline.nl.');
         msg.className = 'footer-nieuwsbrief-msg error';
         console.error('Nieuwsbrief error:', err);
       })
       .finally(function() {
         submitBtn.disabled = false;
-        submitBtn.textContent = 'Inschrijven';
+        submitBtn.textContent = t('footer.newsletter_btn', originalBtn);
       });
     });
   })();
   </script>
 
   <a href="https://wa.me/31623493326" class="whatsapp-fab" target="_blank" rel="noopener noreferrer" aria-label="Contact via WhatsApp">
-    <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
+    <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28" aria-hidden="true">
       <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347"/>
     </svg>
   </a>
