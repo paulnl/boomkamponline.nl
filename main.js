@@ -615,18 +615,36 @@
     var form = document.getElementById('contact-form');
     var statusEl = document.getElementById('form-status');
     var submitBtn = document.getElementById('submit-btn');
+    // Laatste redmiddel als content.json niet geladen is: altijd email + WhatsApp.
+    var CONTACT_FALLBACK = 'Versturen lukt niet? Mail naar paul@boomkamponline.nl of app via WhatsApp op +31 6 23493326.';
 
     if (form) {
       form.addEventListener('submit', function (e) {
         e.preventDefault();
 
-        // Velden die op de homepage niet (meer) zichtbaar zijn, gaan als lege
-        // string mee zodat de n8n-workflow niet breekt. Op /contact/ zijn ze
-        // wél aanwezig en worden ze gewoon uitgelezen.
+        if (!statusEl) {
+          console.error('[BoomkampOnline] form-status ontbreekt; kan geen status tonen.');
+          return;
+        }
+
+        // Null-veilige uitlezing. Velden die op de homepage niet (meer)
+        // zichtbaar zijn, gaan als lege string mee zodat de n8n-workflow
+        // niet breekt. Op /contact/ zijn ze wél aanwezig en worden ze
+        // gewoon uitgelezen.
         function fieldValue(id) {
           var el = document.getElementById(id);
-          return el ? el.value.trim() : '';
+          return (el && typeof el.value === 'string') ? el.value.trim() : '';
         }
+        var t = contentData ? contentData[currentLang] : null;
+        function message(key, fallback) {
+          var value = t ? getNested(t, key) : null;
+          return (typeof value === 'string' && value) ? value : fallback;
+        }
+        function showError(fallback) {
+          statusEl.className = 'form-status error';
+          statusEl.textContent = message('contact.form.error', fallback || CONTACT_FALLBACK);
+        }
+
         var bedrijfsnaam = fieldValue('bedrijfsnaam');
         var contactpersoon = fieldValue('contactpersoon');
         var email = fieldValue('email');
@@ -637,19 +655,14 @@
         var reden = fieldValue('reden');
         var bericht = fieldValue('bericht');
 
-        var t = contentData ? contentData[currentLang] : null;
-
-        // Required fields (only contactpersoon, email, bericht)
+        // Alleen Naam, E-mail en Bericht zijn verplicht; Telefoon is optioneel.
         if (!contactpersoon || !email || !bericht) {
-          statusEl.className = 'form-status error';
-          statusEl.textContent = t ? getNested(t, 'contact.form.error') : 'Vul alle verplichte velden in.';
+          showError('Vul naam, e-mailadres en bericht in. ' + CONTACT_FALLBACK);
           return;
         }
 
-        // Email validation
         if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-          statusEl.className = 'form-status error';
-          statusEl.textContent = t ? getNested(t, 'contact.form.error') : 'Voer een geldig emailadres in.';
+          showError('Voer een geldig e-mailadres in. ' + CONTACT_FALLBACK);
           return;
         }
 
@@ -667,13 +680,11 @@
           timestamp: new Date().toISOString()
         };
 
-        var submitBtnSpan = submitBtn.querySelector('span');
-        submitBtn.disabled = true;
-        if (submitBtnSpan) {
-          submitBtnSpan.textContent = t ? getNested(t, 'contact.form.loading') : 'Versturen...';
-        }
+        var submitBtnSpan = submitBtn ? submitBtn.querySelector('span') : null;
+        if (submitBtn) submitBtn.disabled = true;
+        if (submitBtnSpan) submitBtnSpan.textContent = message('contact.form.loading', 'Versturen...');
         statusEl.className = 'form-status loading';
-        statusEl.textContent = t ? getNested(t, 'contact.form.loading') : 'Bericht wordt verzonden...';
+        statusEl.textContent = message('contact.form.loading', 'Bericht wordt verzonden...');
 
         var webhookUrl = WEBHOOK_URL;
         // Als WEBHOOK_URL nog /webhook-test/ bevat, corrigeer naar /webhook/
@@ -709,19 +720,16 @@
               });
             }
             statusEl.className = 'form-status success';
-            statusEl.textContent = t ? getNested(t, 'contact.form.success') : 'Bedankt voor je bericht!';
+            statusEl.textContent = message('contact.form.success', 'Bedankt voor je bericht!');
             form.reset();
           })
           .catch(function (err) {
             console.error('[BoomkampOnline] Form submit error:', err);
-            statusEl.className = 'form-status error';
-            statusEl.textContent = t ? getNested(t, 'contact.form.error') : 'Er ging iets mis. Probeer het later opnieuw.';
+            showError(CONTACT_FALLBACK);
           })
           .finally(function () {
-            submitBtn.disabled = false;
-            if (submitBtnSpan) {
-              submitBtnSpan.textContent = t ? getNested(t, 'contact.form.submit') : 'Verstuur bericht';
-            }
+            if (submitBtn) submitBtn.disabled = false;
+            if (submitBtnSpan) submitBtnSpan.textContent = message('contact.form.submit', 'Verstuur bericht');
           });
       });
     }
