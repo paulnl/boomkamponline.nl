@@ -174,9 +174,32 @@
     if (!contentData || !contentData[currentLang]) return;
     var items = contentData[currentLang].ook_hulp_bij && contentData[currentLang].ook_hulp_bij.items;
     if (!items || !Array.isArray(items)) return;
-    items.forEach(function (text) {
+    items.forEach(function (item) {
       var li = document.createElement('li');
-      li.textContent = text;
+      li.className = 'service-card';
+
+      // Nieuwe structuur: object met titel, zin en optionele link.
+      // Oude string-items blijven werken als titel zonder beschrijving.
+      var title = (typeof item === 'string') ? item : (item && item.title);
+      if (typeof title !== 'string') return;
+      var description = (item && typeof item.description === 'string') ? item.description : '';
+      var url = (item && typeof item.url === 'string') ? item.url : '';
+
+      var inner = document.createElement(url ? 'a' : 'div');
+      inner.className = 'service-card-inner';
+      if (url) inner.href = url;
+
+      var heading = document.createElement('h3');
+      heading.className = 'service-card-title';
+      heading.textContent = title;
+
+      var sentence = document.createElement('p');
+      sentence.className = 'service-card-desc';
+      sentence.textContent = description;
+
+      inner.appendChild(heading);
+      inner.appendChild(sentence);
+      li.appendChild(inner);
       container.appendChild(li);
     });
   }

@@ -1,9 +1,10 @@
-// Service Worker v4 — network-first voor documenten/content, cache-first voor afbeeldingen
+// Service Worker v5 — network-first voor documenten/content, cache-first voor afbeeldingen
 // Reden v3: v2 was cache-first voor alles en serveerde daardoor verouderde content.json
 // en pagina's na deploys. V3 haalt altijd de verse versie op en gebruikt de cache alleen
 // als fallback (offline) of voor statische afbeeldingen.
 // Reden v4: nieuwe hero-regel, nav-item en subtitle — verse cache na deploy.
-const CACHE_NAME = 'boomkamp-v4';
+// Reden v5: diensten-sectie omgebouwd naar kaarten, nieuwe subtitle en CTA — verse cache na deploy.
+const CACHE_NAME = 'boomkamp-v5';
 const CORE_ASSETS = [
   '/',
   '/index.html',

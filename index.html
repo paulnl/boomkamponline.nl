@@ -1483,10 +1483,17 @@
     .pakket-includes li::before { content:"✓"; position:absolute; left:0; color:#FF6B00; font-weight:800; }
     .pakket-note { margin-top:16px; font-size:0.875rem; color:#666; }
 
-    /* ===== OOK HULP BIJ ===== */
-    .ook-section { background:#f9fafb; }
-    .ook-list { list-style:none; margin-top:28px; display:flex; flex-wrap:wrap; gap:12px; max-width: 820px; }
-    .ook-list li { background:#fff; border:1px solid #e5e5e5; border-radius:999px; padding:10px 18px; font-size:0.9375rem; color:#444; font-weight:500; }
+    /* ===== DIENSTEN ===== */
+    .diensten-section { background:#f9fafb; }
+    .service-grid { list-style:none; margin-top:28px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; max-width:900px; }
+    @media (max-width:768px) { .service-grid { grid-template-columns:1fr; } }
+    .service-card { background:#fff; border:1px solid #e5e5e5; border-radius:14px; padding:20px 22px; }
+    .service-card-inner { display:block; text-decoration:none; color:inherit; }
+    a.service-card-inner:hover .service-card-title { color:#FF6B00; }
+    .service-card-title { margin:0 0 8px; font-size:1.0625rem; font-weight:700; color:#1A1A2E; }
+    .service-card-desc { margin:0; font-size:0.9375rem; line-height:1.6; color:#555; }
+    .service-cta { display:inline-flex; align-items:center; gap:10px; margin-top:28px; background:#FF6B00; color:#fff; font-size:1rem; font-weight:600; padding:14px 28px; border-radius:10px; text-decoration:none; box-shadow:0 4px 16px rgba(255,107,0,0.25); transition:background 0.2s, transform 0.2s; }
+    .service-cta:hover { background:#e05e00; color:#fff; transform:translateY(-2px); }
 
     /* ===== REFERENTIES (proof) ===== */
     .referenties-section { background:#fff; overflow:hidden; }
@@ -1691,15 +1698,15 @@
     </div>
   </section>
 
-  <!-- ===== OOK HULP BIJ ===== -->
-  <section class="section ook-section" id="ook-hulp-bij" aria-label="Ook hulp bij">
+  <!-- ===== DIENSTEN ===== -->
+  <section class="section diensten-section" id="ook-hulp-bij" aria-label="Diensten">
     <div class="container">
-      <span class="section-label fade-up" data-i18n="ook_hulp_bij.label">Ook hulp bij</span>
-      <h2 class="section-title fade-up" data-i18n="ook_hulp_bij.title">Ook hulp bij</h2>
-      <p class="section-subtitle fade-up" data-i18n="ook_hulp_bij.subtitle">Ik heb 25+ jaar ervaring met deze systemen en repareer of bouw tegen een vaste prijs, na een kort gesprek.</p>
-      <ul class="ook-list fade-up" id="ook-hulp-list">
+      <h2 class="section-title fade-up" data-i18n="ook_hulp_bij.title">Diensten</h2>
+      <p class="section-subtitle fade-up" data-i18n="ook_hulp_bij.subtitle">Repareren of bouwen tegen een vaste prijs, na een kort gesprek.</p>
+      <ul class="service-grid fade-up" id="ook-hulp-list">
         <!-- Dynamisch gevuld door main.js -->
       </ul>
+      <a href="#contact" class="service-cta fade-up"><span data-i18n="ook_hulp_bij.cta">Beschrijf je klus</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
     </div>
   </section>
 
