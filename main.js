@@ -23,7 +23,7 @@
   // =====================================================================
   async function init() {
     try {
-      var resp = await fetch('/content.json');
+      var resp = await fetch('/content.json?v=6');
       if (!resp.ok) throw new Error('HTTP ' + resp.status);
       contentData = await resp.json();
       window.__contentData = contentData;
@@ -175,32 +175,25 @@
     var items = contentData[currentLang].ook_hulp_bij && contentData[currentLang].ook_hulp_bij.items;
     if (!items || !Array.isArray(items)) return;
     items.forEach(function (item) {
+      if (!item || typeof item !== 'object') return;
+      var title = (typeof item.title === 'string') ? item.title : '';
+      if (!title) return;
+      var description = (typeof item.description === 'string') ? item.description : '';
+      var iconSvg = ICON_MAP[item.icon] || '';
+      var url = (typeof item.url === 'string') ? item.url : '';
+
       var li = document.createElement('li');
-      li.className = 'service-card';
-
-      // Nieuwe structuur: object met titel, zin en optionele link.
-      // Oude string-items blijven werken als titel zonder beschrijving.
-      var title = (typeof item === 'string') ? item : (item && item.title);
-      if (typeof title !== 'string') return;
-      var description = (item && typeof item.description === 'string') ? item.description : '';
-      var url = (item && typeof item.url === 'string') ? item.url : '';
-
-      var inner = document.createElement(url ? 'a' : 'div');
-      inner.className = 'service-card-inner';
-      if (url) inner.href = url;
-
-      var heading = document.createElement('h3');
-      heading.className = 'service-card-title';
-      heading.textContent = title;
-
-      var sentence = document.createElement('p');
-      sentence.className = 'service-card-desc';
-      sentence.textContent = description;
-
-      inner.appendChild(heading);
-      inner.appendChild(sentence);
-      li.appendChild(inner);
+      li.className = 'dienst-card fade-up';
+      var html =
+        '<div class="dienst-icon"><svg viewBox="0 0 24 24" aria-hidden="true">' + iconSvg + '</svg></div>' +
+        '<div class="dienst-title">' + title + '</div>' +
+        '<div class="dienst-desc">' + description + '</div>';
+      if (url) {
+        html += '<a class="dienst-link" href="' + url + '" aria-label="' + title + '">&#8594;</a>';
+      }
+      li.innerHTML = html;
       container.appendChild(li);
+      if (window.fadeObserver) window.fadeObserver.observe(li);
     });
   }
 

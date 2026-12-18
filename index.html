@@ -1487,11 +1487,12 @@
     .diensten-section { background:#f9fafb; }
     .service-grid { list-style:none; margin-top:28px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; max-width:900px; }
     @media (max-width:768px) { .service-grid { grid-template-columns:1fr; } }
-    .service-card { background:#fff; border:1px solid #e5e5e5; border-radius:14px; padding:20px 22px; }
-    .service-card-inner { display:block; text-decoration:none; color:inherit; }
-    a.service-card-inner:hover .service-card-title { color:#FF6B00; }
-    .service-card-title { margin:0 0 8px; font-size:1.0625rem; font-weight:700; color:#1A1A2E; }
-    .service-card-desc { margin:0; font-size:0.9375rem; line-height:1.6; color:#555; }
+    /* Kaarten hergebruiken de .dienst-card-stijl uit "Zo werkt het" */
+    .diensten-section .dienst-card { box-shadow:0 4px 16px rgba(0,0,0,0.05); padding:28px 24px; }
+    .diensten-section .dienst-icon { margin-bottom:16px; }
+    .diensten-section .dienst-title { font-size:1.0625rem; }
+    .diensten-section .dienst-link { display:inline-block; margin-top:14px; color:#FF6B00; font-size:1.25rem; font-weight:700; text-decoration:none; }
+    .diensten-section .dienst-link:hover { color:#e05e00; }
     .service-cta { display:inline-flex; align-items:center; gap:10px; margin-top:28px; background:#FF6B00; color:#fff; font-size:1rem; font-weight:600; padding:14px 28px; border-radius:10px; text-decoration:none; box-shadow:0 4px 16px rgba(255,107,0,0.25); transition:background 0.2s, transform 0.2s; }
     .service-cta:hover { background:#e05e00; color:#fff; transform:translateY(-2px); }
 
@@ -1555,7 +1556,7 @@
       .proof-item { min-width: 40%; }
     }
   </style>
-  <script src="main.js" defer></script>
+  <script src="main.js?v=6" defer></script>
 </head>
 <body>
 
@@ -1701,7 +1702,8 @@
   <!-- ===== DIENSTEN ===== -->
   <section class="section diensten-section" id="ook-hulp-bij" aria-label="Diensten">
     <div class="container">
-      <h2 class="section-title fade-up" data-i18n="ook_hulp_bij.title">Diensten</h2>
+      <span class="section-label fade-up" data-i18n="ook_hulp_bij.label">Diensten</span>
+      <h2 class="section-title fade-up" data-i18n="ook_hulp_bij.title">Ook voor andere klussen</h2>
       <p class="section-subtitle fade-up" data-i18n="ook_hulp_bij.subtitle">Repareren of bouwen tegen een vaste prijs, na een kort gesprek.</p>
       <ul class="service-grid fade-up" id="ook-hulp-list">
         <!-- Dynamisch gevuld door main.js -->

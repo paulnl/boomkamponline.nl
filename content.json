@@ -860,28 +860,33 @@
       "note": "Prijs op maat? Stuur je situatie door, dan geef ik eerlijk aan of dit past."
     },
     "ook_hulp_bij": {
-      "title": "Diensten",
+      "label": "Diensten",
+      "title": "Ook voor andere klussen",
       "subtitle": "Repareren of bouwen tegen een vaste prijs, na een kort gesprek.",
       "cta": "Beschrijf je klus",
       "items": [
         {
           "title": "WordPress/TYPO3 onderhoud",
-          "description": "Ik onderhoud je site: updates, beveiliging, snelheid en migraties.",
+          "description": "Updates, beveiliging, snelheid en kleine aanpassingen. Ook migraties naar een nieuwe versie of server.",
+          "icon": "monitor",
           "url": ""
         },
         {
           "title": "PHP/Laravel",
-          "description": "Ik bouw maatwerkfuncties en verhelp fouten in je code.",
+          "description": "Maatwerk, koppelingen en reparaties aan bestaande applicaties.",
+          "icon": "code",
           "url": "/services/php-laravel/"
         },
         {
           "title": "Linux/server",
-          "description": "Ik richt servers in, hard ze af en migreer ze zonder downtime.",
+          "description": "Inrichting, beveiliging en migratie van servers en hosting.",
+          "icon": "server",
           "url": "/services/linux-server/"
         },
         {
           "title": "n8n automatisering",
-          "description": "Ik bouw workflows die formulieren, CRM en notificaties verbinden.",
+          "description": "Workflows die formulieren, klantenlijst, e-mail en meldingen aan elkaar koppelen.",
+          "icon": "zap",
           "url": "/services/n8n-automation/"
         }
       ]
@@ -1748,28 +1753,33 @@
       "note": "Need something different? Send your situation and I'll tell you honestly if this fits."
     },
     "ook_hulp_bij": {
-      "title": "Services",
+      "label": "Services",
+      "title": "Also for other jobs",
       "subtitle": "Fix or build at a fixed price, after a short call.",
       "cta": "Describe your job",
       "items": [
         {
           "title": "WordPress/TYPO3 maintenance",
-          "description": "I maintain your site: updates, security, speed and migrations.",
+          "description": "Updates, security, speed and small adjustments. Also migrations to a new version or server.",
+          "icon": "monitor",
           "url": ""
         },
         {
           "title": "PHP/Laravel",
-          "description": "I build custom features and fix bugs in your code.",
+          "description": "Custom features, integrations and fixes to existing applications.",
+          "icon": "code",
           "url": "/services/php-laravel/"
         },
         {
           "title": "Linux/server",
-          "description": "I set up, harden and migrate servers without downtime.",
+          "description": "Server and hosting setup, security and migration.",
+          "icon": "server",
           "url": "/services/linux-server/"
         },
         {
           "title": "n8n automation",
-          "description": "I build workflows that connect forms, CRM and notifications.",
+          "description": "Workflows that connect forms, customer list, email and notifications.",
+          "icon": "zap",
           "url": "/services/n8n-automation/"
         }
       ]
@@ -2636,28 +2646,33 @@
       "note": "Etwas anderes nötig? Schicken Sie Ihre Situation, dann sage ich ehrlich, ob das passt."
     },
     "ook_hulp_bij": {
-      "title": "Leistungen",
+      "label": "Leistungen",
+      "title": "Auch für andere Aufträge",
       "subtitle": "Reparieren oder bauen zu einem festen Preis, nach einem kurzen Gespräch.",
       "cta": "Beschreibe deinen Auftrag",
       "items": [
         {
           "title": "WordPress/TYPO3-Wartung",
-          "description": "Ich warte Ihre Website: Updates, Sicherheit, Geschwindigkeit und Migrationen.",
+          "description": "Updates, Sicherheit, Geschwindigkeit und kleine Anpassungen. Auch Migrationen auf eine neue Version oder einen neuen Server.",
+          "icon": "monitor",
           "url": ""
         },
         {
           "title": "PHP/Laravel",
-          "description": "Ich baue individuelle Funktionen und behebe Fehler in Ihrem Code.",
+          "description": "Individuelle Funktionen, Schnittstellen und Reparaturen bestehender Anwendungen.",
+          "icon": "code",
           "url": "/services/php-laravel/"
         },
         {
           "title": "Linux/Server",
-          "description": "Ich richte Server ein, härte sie ab und migriere sie ohne Ausfallzeit.",
+          "description": "Einrichtung, Sicherheit und Migration von Servern und Hosting.",
+          "icon": "server",
           "url": "/services/linux-server/"
         },
         {
           "title": "n8n-Automatisierung",
-          "description": "Ich baue Workflows, die Formulare, CRM und Benachrichtigungen verbinden.",
+          "description": "Workflows, die Formulare, Kundenliste, E-Mail und Benachrichtigungen verbinden.",
+          "icon": "zap",
           "url": "/services/n8n-automation/"
         }
       ]
