@@ -7,7 +7,6 @@
       "ogdescription": "Ik koppel je website aan je klantenlijst en stuur je direct een melding op je telefoon. Vaste prijs, binnen een week klaar."
     },
     "nav": {
-      "diensten": "Aanbod",
       "aanpak": "Zo werkt het",
       "resultaten": "Resultaten",
       "over": "Over mij",
@@ -89,7 +88,6 @@
         "Test en oplevering binnen een week",
         "Korte uitleg zodat je ermee kunt werken"
       ],
-      "cta": "Stuur je probleem",
       "note": "Prijs op maat? Stuur je situatie door, dan geef ik eerlijk aan of dit past."
     },
     "ook_hulp_bij": {
@@ -192,7 +190,6 @@
       "info_email_label": "E-mail",
       "info_phone_label": "Telefoon",
       "info_whatsapp_label": "WhatsApp",
-      "info_discord_label": "Discord",
       "info_location_label": "Locatie",
       "info_location_value": "Wereldwijd beschikbaar",
       "info_availability_title": "Reactietijd",
@@ -265,7 +262,6 @@
       "ogdescription": "I connect your website to your customer list and send you an instant notification on your phone. Fixed price, ready within a week."
     },
     "nav": {
-      "diensten": "Offer",
       "aanpak": "How it works",
       "resultaten": "Results",
       "over": "About",
@@ -347,7 +343,6 @@
         "Testing and delivery within a week",
         "Short handover so you know how to use it"
       ],
-      "cta": "Send your issue",
       "note": "Need something different? Send your situation and I'll tell you honestly if this fits."
     },
     "ook_hulp_bij": {
@@ -450,7 +445,6 @@
       "info_email_label": "Email",
       "info_phone_label": "Phone",
       "info_whatsapp_label": "WhatsApp",
-      "info_discord_label": "Discord",
       "info_location_label": "Location",
       "info_location_value": "Available worldwide",
       "info_availability_title": "Response time",
@@ -523,7 +517,6 @@
       "ogdescription": "Ich verbinde Ihre Website mit Ihrer Kundenliste und sende Ihnen sofort eine Benachrichtigung auf Ihr Handy. Fester Preis, innerhalb einer Woche fertig."
     },
     "nav": {
-      "diensten": "Angebot",
       "aanpak": "So funktioniert's",
       "resultaten": "Ergebnisse",
       "over": "Über mich",
@@ -605,7 +598,6 @@
         "Test und Übergabe innerhalb einer Woche",
         "Kurze Einweisung, damit Sie damit arbeiten können"
       ],
-      "cta": "Problem schicken",
       "note": "Etwas anderes nötig? Schicken Sie Ihre Situation, dann sage ich ehrlich, ob das passt."
     },
     "ook_hulp_bij": {
@@ -708,7 +700,6 @@
       "info_email_label": "E-Mail",
       "info_phone_label": "Telefon",
       "info_whatsapp_label": "WhatsApp",
-      "info_discord_label": "Discord",
       "info_location_label": "Standort",
       "info_location_value": "Weltweit verfügbar",
       "info_availability_title": "Reaktionszeit",
