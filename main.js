@@ -7,16 +7,7 @@
   var WEBHOOK_URL = 'https://n8n.synapsisai.nl/webhook/beb1ca46-b6a4-4afd-afb7-75367472088f';
 
   // Service card icons — remain the same across languages
-  var SERVICE_ICONS = [
-    // Website bouwen — monitor
-    '<svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>',
-    // SEO optimalisatie — cog
-    '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>',
-    // AI advies — pie / half-circle
-    '<svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 10 10h-10V2z"/><path d="M22 12A10 10 0 0 0 12 2v10h10z"/></svg>',
-    // ZZP verhuur — monitor (alt)
-    '<svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>'
-  ];
+  // (SERVICE_ICONS verwijderd - niet meer gebruikt)
 
   // =====================================================================
   // INIT
@@ -26,10 +17,15 @@
       var resp = await fetch('content.json');
       if (!resp.ok) throw new Error('HTTP ' + resp.status);
       contentData = await resp.json();
+      window.__contentData = contentData;
 
       currentLang = detectLanguage();
-      renderServices();
-      renderWerkwijze();
+      renderProofStrip();
+      renderProblem();
+      renderAanpak();
+      renderPakket();
+      renderOokHulp();
+      renderAboutProof();
       applyLanguage(currentLang);
       bindEvents();
       observeFadeElements();
@@ -65,84 +61,119 @@
   // =====================================================================
   // RENDER SERVICES CARDS
   // =====================================================================
-  var ICON_MAP = {
-    monitor: '<polyline points="23 7 13 17 8 12 1 19"/><polyline points="16 7 23 7 23 14"/>',
-    search: '<circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>',
-    cpu: '<rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/>',
-    user: '<path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>'
-  };
-  function renderServices() {
-    var grid = document.getElementById('diensten-grid');
-    if (!grid) return;
-    grid.innerHTML = '';
-    if (!contentData || !contentData[currentLang]) return;
-
-    var items = contentData[currentLang].diensten.items;
-    if (!items || !Array.isArray(items)) return;
-
-    items.forEach(function (item) {
-      var iconSvg = ICON_MAP[item.icon] || '';
-      var article = document.createElement('article');
-      article.className = 'dienst-card fade-up';
-      article.innerHTML =
-        '<div class="dienst-icon"><svg viewBox="0 0 24 24">' + iconSvg + '</svg></div>' +
-        '<div class="dienst-title">' + item.title + '</div>' +
-        '<div class="dienst-desc">' + item.description + '</div>';
-      grid.appendChild(article);
-      if (window.fadeObserver) {
-        window.fadeObserver.observe(article);
-      }
-    });
-  }
-
   // =====================================================================
-  // RENDER WERKWIJZE STEPS
+  // RENDER PROOF STRIP
   // =====================================================================
-  function renderWerkwijze() {
-    var container = document.getElementById('werkwijze-steps');
+  function renderProofStrip() {
+    var container = document.getElementById('proof-strip-items');
     if (!container) return;
     container.innerHTML = '';
     if (!contentData || !contentData[currentLang]) return;
-
-    var steps = contentData[currentLang].werkwijze.steps;
-    if (!steps || !Array.isArray(steps)) return;
-
-    steps.forEach(function (step) {
-      var div = document.createElement('div');
-      div.className = 'werkwijze-step fade-up';
-      div.innerHTML =
-        '<div class="werkwijze-number">' + step.number + '</div>' +
-        '<div class="werkwijze-title">' + step.title + '</div>' +
-        '<div class="werkwijze-desc">' + step.description + '</div>';
-      container.appendChild(div);
-      if (window.fadeObserver) {
-        window.fadeObserver.observe(div);
+    var items = contentData[currentLang].proof_strip && contentData[currentLang].proof_strip.items;
+    if (!items || !Array.isArray(items)) return;
+    items.forEach(function (item, idx) {
+      if (idx > 0) {
+        var sep = document.createElement('div');
+        sep.className = 'proof-divider';
+        sep.setAttribute('aria-hidden', 'true');
+        container.appendChild(sep);
       }
+      var div = document.createElement('div');
+      div.className = 'proof-item';
+      div.innerHTML = '<span class="proof-value">' + item.value + '</span><span class="proof-label">' + item.label + '</span>';
+      container.appendChild(div);
     });
   }
 
   // =====================================================================
-  // RENDER SELECT OPTIONS
+  // RENDER PROBLEM LIST
   // =====================================================================
-  function renderSelectOptions(selectId, optionsKey) {
-    var select = document.getElementById(selectId);
-    if (!select) return;
+  function renderProblem() {
+    var container = document.getElementById('problem-list');
+    if (!container) return;
+    container.innerHTML = '';
     if (!contentData || !contentData[currentLang]) return;
+    var items = contentData[currentLang].problem && contentData[currentLang].problem.items;
+    if (!items || !Array.isArray(items)) return;
+    items.forEach(function (text) {
+      var li = document.createElement('li');
+      li.className = 'problem-item fade-up';
+      li.innerHTML = '<span class="problem-icon" aria-hidden="true">!</span><span>' + text + '</span>';
+      container.appendChild(li);
+      if (window.fadeObserver) window.fadeObserver.observe(li);
+    });
+  }
 
-    var langData = contentData[currentLang];
-    var options = getNested(langData, 'contact.form.' + optionsKey);
-    if (!options || !Array.isArray(options)) return;
+  // =====================================================================
+  // RENDER AANPAK STEPS
+  // =====================================================================
+  function renderAanpak() {
+    var container = document.getElementById('aanpak-steps');
+    if (!container) return;
+    container.innerHTML = '';
+    if (!contentData || !contentData[currentLang]) return;
+    var steps = contentData[currentLang].aanpak && contentData[currentLang].aanpak.steps;
+    if (!steps || !Array.isArray(steps)) return;
+    steps.forEach(function (step) {
+      var div = document.createElement('div');
+      div.className = 'aanpak-step fade-up';
+      div.innerHTML =
+        '<div class="aanpak-number">' + step.number + '</div>' +
+        '<h3 class="aanpak-title">' + step.title + '</h3>' +
+        '<p class="aanpak-desc">' + step.description + '</p>';
+      container.appendChild(div);
+      if (window.fadeObserver) window.fadeObserver.observe(div);
+    });
+  }
 
-    // Keep the first (placeholder) option, remove the rest
-    while (select.options.length > 1) {
-      select.remove(1);
-    }
+  // =====================================================================
+  // RENDER PAKKET INCLUDES
+  // =====================================================================
+  function renderPakket() {
+    var container = document.getElementById('pakket-includes');
+    if (!container) return;
+    container.innerHTML = '';
+    if (!contentData || !contentData[currentLang]) return;
+    var items = contentData[currentLang].pakket && contentData[currentLang].pakket.includes;
+    if (!items || !Array.isArray(items)) return;
+    items.forEach(function (text) {
+      var li = document.createElement('li');
+      li.textContent = text;
+      container.appendChild(li);
+    });
+  }
 
-    options.forEach(function (text) {
-      var opt = document.createElement('option');
-      opt.value = text;
-      opt.textContent = text;
-      select.appendChild(opt);
+  // =====================================================================
+  // RENDER OOK HULP BIJ
+  // =====================================================================
+  function renderOokHulp() {
+    var container = document.getElementById('ook-hulp-list');
+    if (!container) return;
+    container.innerHTML = '';
+    if (!contentData || !contentData[currentLang]) return;
+    var items = contentData[currentLang].ook_hulp_bij && contentData[currentLang].ook_hulp_bij.items;
+    if (!items || !Array.isArray(items)) return;
+    items.forEach(function (text) {
+      var li = document.createElement('li');
+      li.textContent = text;
+      container.appendChild(li);
+    });
+  }
+
+  // =====================================================================
+  // RENDER ABOUT PROOF
+  // =====================================================================
+  function renderAboutProof() {
+    var container = document.getElementById('about-proof');
+    if (!container) return;
+    container.innerHTML = '';
+    if (!contentData || !contentData[currentLang]) return;
+    var items = contentData[currentLang].about && contentData[currentLang].about.proof_items;
+    if (!items || !Array.isArray(items)) return;
+    items.forEach(function (text) {
+      var span = document.createElement('span');
+      span.textContent = text;
+      container.appendChild(span);
     });
   }
 
@@ -221,13 +252,16 @@
       ?.setAttribute('content', t.meta.ogdescription);
 
     // Re-render dynamic content
-    renderServices();
-    renderWerkwijze();
-    // Opties zijn statisch in HTML met data-i18n — worden vertaald door de handler hierboven
+    renderProofStrip();
+    renderProblem();
+    renderAanpak();
+    renderPakket();
+    renderOokHulp();
+    renderAboutProof();
 
-    // Referenties slider opbouwen
+    // Referenties slider opbouwen (alleen als items aanwezig zijn)
     var refItems = t.referenties ? t.referenties.items : null;
-    if (refItems) {
+    if (refItems && refItems.length) {
       currentSlideRef = 0; // Reset bij taalwissel
       buildSlider(refItems);
     }
