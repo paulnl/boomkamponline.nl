@@ -1,0 +1,33 @@
+# BoomkampOnline.NL
+
+Naam: Paul Boomkamp
+Bedrijf: BoomkampOnline.NL
+Website: https://boomkamponline.nl
+E-mail: paul@boomkamponline.nl
+Telefoon/WhatsApp: +31 6 23493326
+Locatie: Wereldwijd beschikbaar (werkzaam voor klanten in Nederland en daarbuiten)
+Talen: Nederlands, Engels, Duits
+
+## Aanbod
+Ik koppel je website aan je klantenlijst en stuur je direct een melding op je telefoon.
+Vaste prijs, binnen een week klaar.
+
+## Wat zit erin
+- Koppeling van je websiteformulier aan je klantenlijst
+- Directe melding op je telefoon bij een nieuwe aanvraag
+- Test en oplevering binnen een week
+- Korte uitleg zodat je ermee kunt werken
+
+## Prijzen
+- Inrichting: [PRIJS INRICHTING] (eenmalig)
+- Beheer: [PRIJS PER MAAND BEHEER] per maand (optioneel)
+
+## Ook hulp bij
+- WordPress/TYPO3 onderhoud
+- PHP/Laravel
+- Linux/server
+- n8n automatisering
+
+## Contact
+Stuur je probleem via https://boomkamponline.nl/#contact of mail naar paul@boomkamponline.nl.
+Reactietijd: binnen 24 uur op werkdagen.
