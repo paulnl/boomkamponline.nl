@@ -1,11 +1,14 @@
 ---
 layout: post
 title: "Was ist n8n und warum sollten kleine Unternehmen es nutzen?"
-description: "n8n ist ein Open-Source-Automatisierungstool, mit dem Sie wiederkehrende Aufgaben ohne Programmierung automatisieren können. Dieser Artikel erklärt, was es ist, was es kostet und wann es sinnvoll ist."
+description: "n8n ist ein Open-Source-Tool, mit dem Sie wiederkehrende Aufgaben ohne Programmierung automatisieren. Was es kann, kostet und wann es sinnvoll ist."
 date: 2025-05-13
 category: "Automatisierung"
 lang: de
 post_id: "n8n-introductie"
+permalink: /blog/de/2025/05/was-ist-n8n-automatisierung/
+redirect_from:
+  - /blog/2025/05/was-ist-n8n-automatisierung/
 ---
 
 Viele Unternehmen verbringen Stunden pro Woche mit Aufgaben, die ein 

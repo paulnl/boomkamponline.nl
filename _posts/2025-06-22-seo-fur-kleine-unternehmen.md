@@ -1,11 +1,14 @@
 ---
 layout: post
-title: "SEO für kleine Unternehmen: Warum es wichtig ist und wie Sie selbst beginnen"
-description: "SEO klingt oft teuer und technisch, aber für kleine Unternehmen ist es das beste Marketing, das Sie betreiben können. Dieser Artikel erklärt warum — und wie Sie selbst starten."
+title: "SEO für kleine Unternehmen: so starten Sie selbst"
+description: "SEO klingt teuer und technisch, ist aber für kleine Unternehmen das beste Marketing. Dieser Artikel erklärt warum — und wie Sie selbst starten."
 date: 2025-06-22
 category: "SEO"
 lang: de
 post_id: "seo-kleine-bedrijven"
+permalink: /blog/de/2025/06/seo-fur-kleine-unternehmen/
+redirect_from:
+  - /blog/2025/06/seo-fur-kleine-unternehmen/
 ---
 
 Ich höre es oft von kleinen Unternehmern: "SEO ist etwas für große 

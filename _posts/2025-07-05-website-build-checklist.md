@@ -1,11 +1,14 @@
 ---
 layout: post
-title: "Building a website: a complete checklist — what to look out for"
+title: "Building a website: a complete checklist"
 description: "Having a website built is exciting and expensive. This checklist covers everything you need to consider — from goals to launch and beyond."
 date: 2025-07-05
 category: "Web Development"
 lang: en
 post_id: "website-laten-bouwen-checklist"
+permalink: /blog/en/2025/07/website-build-checklist/
+redirect_from:
+  - /blog/2025/07/website-build-checklist/
 ---
 
 I've been helping business owners build their websites for years.

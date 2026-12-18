@@ -1,11 +1,14 @@
 ---
 layout: post
-title: "KI in n8n einsetzen: intelligente Workflows mit künstlicher Intelligenz bauen"
+title: "KI in n8n einsetzen: intelligente Workflows bauen"
 description: "n8n unterstützt nativ KI-Modelle wie OpenAI, Claude und lokale LLMs. Dieser Artikel zeigt, wie Sie KI zu Ihren Automatisierungen hinzufügen — ganz ohne Code."
 date: 2025-05-20
 category: "Automatisierung"
 lang: de
 post_id: "ai-in-n8n"
+permalink: /blog/de/2025/05/ki-in-n8n-einsetzen/
+redirect_from:
+  - /blog/2025/05/ki-in-n8n-einsetzen/
 ---
 
 n8n ist bereits leistungsstark, wenn Sie Formulare, E-Mails und 

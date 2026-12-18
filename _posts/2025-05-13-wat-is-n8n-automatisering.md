@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Wat is n8n en waarom zou je het gebruiken als klein bedrijf?"
-description: "n8n is een open-source automatiseringstool waarmee je herhaalde taken kunt automatiseren zonder te programmeren. In dit artikel leg ik uit wat het is, wat het kost en wanneer het zinvol is."
+description: "n8n is een open-source tool waarmee je herhaalde taken automatiseert zonder te programmeren. Wat het is, wat het kost en wanneer het zinvol is."
 date: 2025-05-13
 category: "Automatisering"
 lang: nl

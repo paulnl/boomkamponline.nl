@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Huisautomatisering en AI: hoe ik mijn energierekening heb verlaagd met slimme lampen en een accu"
-description: "Met een combinatie van slimme verlichting, een thuisaccu en een AI-gestuurd energiesysteem bespaar ik honderden euro's per jaar. In dit artikel deel ik hoe het werkt en wat het kost."
+title: "Huisautomatisering en AI: zo verlaag ik mijn energierekening"
+description: "Met slimme verlichting, een thuisaccu en een AI-gestuurd energiesysteem bespaar ik honderden euro's per jaar. Zo werkt het."
 date: 2025-06-08
 category: "AI"
 lang: nl

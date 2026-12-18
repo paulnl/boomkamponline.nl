@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "SEO voor kleine bedrijven: waarom het belangrijk is en hoe je zelf kunt beginnen"
-description: "SEO klinkt vaak als een duur en technisch verhaal, maar voor kleine bedrijven is het juist de beste marketing die je kunt doen. In dit artikel leg ik uit waarom én hoe je zelf kunt beginnen."
+title: "SEO voor kleine bedrijven: waarom het telt en hoe je start"
+description: "SEO klinkt duur en technisch, maar is voor kleine bedrijven juist de beste marketing. Ik leg uit waarom én hoe je zelf kunt beginnen."
 date: 2025-06-22
 category: "SEO"
 lang: nl

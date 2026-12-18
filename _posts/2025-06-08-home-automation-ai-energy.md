@@ -1,11 +1,14 @@
 ---
 layout: post
-title: "Home automation and AI: how I lowered my energy bill with smart lights and a battery"
+title: "Home automation and AI: how I cut my energy bill"
 description: "Combining smart lighting, a home battery, and an AI-driven energy system saves me hundreds of euros per year. This article shares how it works and what it costs."
 date: 2025-06-08
 category: "AI"
 lang: en
 post_id: "huisautomatisering-energie"
+permalink: /blog/en/2025/06/home-automation-ai-energy/
+redirect_from:
+  - /blog/2025/06/home-automation-ai-energy/
 ---
 
 A few years ago, I started experimenting with home automation. Not 

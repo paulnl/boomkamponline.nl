@@ -1,11 +1,14 @@
 ---
 layout: post
-title: "Website laten onderhouden: waarom het nodig is (ook als er niks kapot is)"
-description: "Waarom een website onderhoud nodig heeft, ook als hij 'gewoon werkt'. Updates, backups, security en wat er misgaat zonder onderhoud — eerlijk en zonder bangmakerij."
+title: "Website maintenance: why it matters (even now)"
+description: "Why a website needs maintenance even when it 'just works'. Updates, backups, security and what goes wrong without maintenance — honest, without scare tactics."
 date: 2025-07-14
 category: "Webdevelopment"
 lang: en
 post_id: "website-onderhoud"
+permalink: /blog/en/2025/07/website-laten-onderhouden-waarom-het-nodig-is-ook-als-er-niks-kapot-is-en/
+redirect_from:
+  - /blog/2025/07/website-laten-onderhouden-waarom-het-nodig-is-ook-als-er-niks-kapot-is-en/
 ---
 
 I've been building and maintaining websites for years. The conversation I have most often? "The site works fine, why would I pay for maintenance?" Hard to explain — until something breaks.

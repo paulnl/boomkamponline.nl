@@ -1,11 +1,14 @@
 ---
 layout: post
-title: "TYPO3 vs WordPress: ein ehrlicher Vergleich — welches System passt zu Ihrem Projekt?"
-description: "TYPO3 und WordPress sind beide ausgereifte CMS-Plattformen, aber sie unterscheiden sich grundlegend. Dieser Artikel vergleicht sie auf 10 Punkte, ehrlich und ohne Schnörkel."
+title: "TYPO3 vs WordPress: ein ehrlicher Vergleich"
+description: "TYPO3 und WordPress sind beide ausgereifte CMS, unterscheiden sich aber grundlegend. Ein ehrlicher Vergleich auf 10 Punkte, ohne Schnörkel."
 date: 2025-06-29
 category: "Webentwicklung"
 lang: de
 post_id: "typo3-vs-wordpress"
+permalink: /blog/de/2025/06/typo3-oder-wordpress/
+redirect_from:
+  - /blog/2025/06/typo3-oder-wordpress/
 ---
 
 Ich arbeite seit Jahren mit beiden Systemen. WordPress für einfache 

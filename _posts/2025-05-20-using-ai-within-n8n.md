@@ -1,11 +1,14 @@
 ---
 layout: post
-title: "Using AI within n8n: how to build smart workflows with artificial intelligence"
-description: "n8n has built-in support for AI models like OpenAI, Claude, and local LLMs. This article shows how to add AI to your automations — without writing a single line of code."
+title: "Using AI within n8n: how to build smart workflows"
+description: "n8n supports AI models like OpenAI, Claude and local LLMs. This article shows how to add AI to your automations — without writing code."
 date: 2025-05-20
 category: "Automation"
 lang: en
 post_id: "ai-in-n8n"
+permalink: /blog/en/2025/05/using-ai-within-n8n/
+redirect_from:
+  - /blog/2025/05/using-ai-within-n8n/
 ---
 
 n8n is already powerful when you connect forms, emails, and spreadsheets. 

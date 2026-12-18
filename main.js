@@ -7,14 +7,23 @@
   var WEBHOOK_URL = 'https://n8n.synapsisai.nl/webhook/beb1ca46-b6a4-4afd-afb7-75367472088f';
 
   // Service card icons — remain the same across languages
-  // (SERVICE_ICONS verwijderd - niet meer gebruikt)
+  var SERVICE_ICONS = [
+    // Website bouwen — monitor
+    '<svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>',
+    // SEO optimalisatie — cog
+    '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>',
+    // AI advies — pie / half-circle
+    '<svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 10 10h-10V2z"/><path d="M22 12A10 10 0 0 0 12 2v10h10z"/></svg>',
+    // ZZP verhuur — monitor (alt)
+    '<svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>'
+  ];
 
   // =====================================================================
   // INIT
   // =====================================================================
   async function init() {
     try {
-      var resp = await fetch('content.json');
+      var resp = await fetch('/content.json');
       if (!resp.ok) throw new Error('HTTP ' + resp.status);
       contentData = await resp.json();
       window.__contentData = contentData;
@@ -42,6 +51,12 @@
   // LANGUAGE DETECTION
   // =====================================================================
   function detectLanguage() {
+    var params = new URLSearchParams(window.location.search);
+    var urlLang = params.get('lang');
+    if (urlLang && contentData && contentData[urlLang]) {
+      localStorage.setItem(STORAGE_KEY, urlLang);
+      return urlLang;
+    }
     var stored = localStorage.getItem(STORAGE_KEY);
     if (stored && contentData && contentData[stored]) return stored;
     var browserLang = (navigator.language || navigator.userLanguage || '').substring(0, 2);
@@ -59,8 +74,14 @@
   }
 
   // =====================================================================
-  // RENDER SERVICES CARDS
+  // {YEAR}-TOKEN → huidig jaartal (footer.copyright e.d.)
   // =====================================================================
+  function replaceYearTokens(str) {
+    if (typeof str !== 'string') return str;
+    var year = new Date().getFullYear().toString();
+    return str.replace(/\{YEAR\}/g, year);
+  }
+
   // =====================================================================
   // RENDER PROOF STRIP
   // =====================================================================
@@ -285,6 +306,251 @@
   }
 
   // =====================================================================
+  // RENDER SERVICES CARDS
+  // =====================================================================
+  var ICON_MAP = {
+    monitor: '<polyline points="23 7 13 17 8 12 1 19"/><polyline points="16 7 23 7 23 14"/>',
+    search: '<circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>',
+    cpu: '<rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/>',
+    user: '<path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>',
+    code: '<polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/>',
+    server: '<rect x="2" y="2" width="20" height="8" rx="2" ry="2"/><rect x="2" y="14" width="20" height="8" rx="2" ry="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/>',
+    zap: '<polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>'
+  };
+  function renderServices() {
+    var grid = document.getElementById('diensten-grid');
+    if (!grid) return;
+    grid.innerHTML = '';
+    if (!contentData || !contentData[currentLang]) return;
+
+    var items = contentData[currentLang].diensten.items;
+    if (!items || !Array.isArray(items)) return;
+
+    items.forEach(function (item) {
+      var iconSvg = ICON_MAP[item.icon] || '';
+      var article = document.createElement('article');
+      article.className = 'dienst-card fade-up';
+
+      var priceHtml = item.price
+        ? '<span class="dienst-price">' + item.price + '</span>'
+        : '';
+      var linkLabel = contentData[currentLang].diensten.link_label || 'Meer info →';
+      var linkHtml = item.url
+        ? '<a class="dienst-link" href="' + item.url + '">' + linkLabel + '</a>'
+        : '';
+
+      article.innerHTML =
+        '<div class="dienst-icon"><svg viewBox="0 0 24 24">' + iconSvg + '</svg></div>' +
+        '<div class="dienst-title">' + item.title + '</div>' +
+        '<div class="dienst-desc">' + item.description + '</div>' +
+        '<div class="dienst-footer">' + priceHtml + linkHtml + '</div>';
+      grid.appendChild(article);
+      if (window.fadeObserver) {
+        window.fadeObserver.observe(article);
+      }
+    });
+  }
+
+  // =====================================================================
+  // RENDER WERK CARDS (homepage case studies)
+  // =====================================================================
+  function renderWerk() {
+    var grid = document.getElementById('werk-grid');
+    if (!grid) return;
+    grid.innerHTML = '';
+    if (!contentData || !contentData[currentLang]) return;
+
+    var items = contentData[currentLang].werk.items;
+    if (!items || !Array.isArray(items)) return;
+
+    items.forEach(function (item) {
+      var article = document.createElement('article');
+      article.className = 'werk-card fade-up';
+      var readLabel = contentData[currentLang].werk.read_label || 'Lees de case →';
+      article.innerHTML =
+        '<div class="werk-tag">' + (item.tag || '') + '</div>' +
+        '<h3 class="werk-title">' + item.title + '</h3>' +
+        '<p class="werk-summary">' + item.summary + '</p>' +
+        '<a class="werk-read" href="/work/?lang=' + currentLang + '">' + readLabel + '</a>';
+      grid.appendChild(article);
+      if (window.fadeObserver) {
+        window.fadeObserver.observe(article);
+      }
+    });
+  }
+
+  // =====================================================================
+  // RENDER WERKWIJZE STEPS
+  // =====================================================================
+  function renderWerkwijze() {
+    var container = document.getElementById('werkwijze-steps');
+    if (!container) return;
+    container.innerHTML = '';
+    if (!contentData || !contentData[currentLang]) return;
+
+    var steps = contentData[currentLang].werkwijze.steps;
+    if (!steps || !Array.isArray(steps)) return;
+
+    steps.forEach(function (step) {
+      var div = document.createElement('div');
+      div.className = 'werkwijze-step fade-up';
+      div.innerHTML =
+        '<div class="werkwijze-number">' + step.number + '</div>' +
+        '<div class="werkwijze-title">' + step.title + '</div>' +
+        '<div class="werkwijze-desc">' + step.description + '</div>';
+      container.appendChild(div);
+      if (window.fadeObserver) {
+        window.fadeObserver.observe(div);
+      }
+    });
+  }
+
+  // =====================================================================
+  // RENDER SELECT OPTIONS
+  // =====================================================================
+  function renderSelectOptions(selectId, optionsKey) {
+    var select = document.getElementById(selectId);
+    if (!select) return;
+    if (!contentData || !contentData[currentLang]) return;
+
+    var langData = contentData[currentLang];
+    var options = getNested(langData, 'contact.form.' + optionsKey);
+    if (!options || !Array.isArray(options)) return;
+
+    // Keep the first (placeholder) option, remove the rest
+    while (select.options.length > 1) {
+      select.remove(1);
+    }
+
+    options.forEach(function (text) {
+      var opt = document.createElement('option');
+      opt.value = text;
+      opt.textContent = text;
+      select.appendChild(opt);
+    });
+  }
+
+  // =====================================================================
+  // APPLY LANGUAGE
+  // =====================================================================
+  function applyLanguage(lang) {
+    if (!contentData || !contentData[lang]) lang = 'nl';
+    currentLang = lang;
+    localStorage.setItem(STORAGE_KEY, lang);
+
+    // Huidige taal op html zetten (vóór render functies, zodat CSS altijd klopt)
+    document.documentElement.setAttribute('data-current-lang', lang);
+
+    // Blog link updaten met taal parameter
+    document.querySelectorAll('.blog-link').forEach(function(el) {
+      el.href = '/blog/?lang=' + lang;
+    });
+
+    // Werk link updaten met taal parameter
+    document.querySelectorAll('.work-link').forEach(function(el) {
+      el.href = '/work/?lang=' + lang;
+    });
+
+    var t = contentData[lang];
+    if (!t) return;
+
+    // HTML lang attribute
+    document.documentElement.lang = lang;
+
+    // og:locale meta
+    var ogLocale = document.getElementById('og-locale');
+    if (ogLocale) {
+      ogLocale.content = t.og_locale || lang + '_' + lang.toUpperCase();
+    }
+
+    // ----- data-i18n → textContent -----
+    document.querySelectorAll('[data-i18n]').forEach(function (el) {
+      var key = el.getAttribute('data-i18n');
+      var text = getNested(t, key);
+      if (text === undefined) return;
+      text = replaceYearTokens(text);
+      if (el.tagName === 'META') {
+        el.setAttribute('content', text);
+      } else {
+        el.textContent = text;
+      }
+    });
+
+    // ----- data-i18n-html → innerHTML -----
+    document.querySelectorAll('[data-i18n-html]').forEach(function (el) {
+      var key = el.getAttribute('data-i18n-html');
+      var html = getNested(t, key);
+      if (html !== undefined) el.innerHTML = replaceYearTokens(html);
+    });
+
+    // ----- data-i18n-placeholder → placeholder attribute -----
+    document.querySelectorAll('[data-i18n-placeholder]').forEach(function (el) {
+      var key = el.getAttribute('data-i18n-placeholder');
+      var text = getNested(t, key);
+      if (text !== undefined) el.setAttribute('placeholder', replaceYearTokens(text));
+    });
+
+    // ----- data-i18n-attr → any attribute -----
+    // Format: data-i18n-attr="attributeName:dot.separated.key"
+    document.querySelectorAll('[data-i18n-attr]').forEach(function (el) {
+      var val = el.getAttribute('data-i18n-attr');
+      var colonPos = val.indexOf(':');
+      if (colonPos === -1) return;
+      var attr = val.substring(0, colonPos);
+      var key = val.substring(colonPos + 1);
+      var text = getNested(t, key);
+      if (text !== undefined) el.setAttribute(attr, replaceYearTokens(text));
+    });
+
+    // ----- Meta tags: alleen als de pagina geen eigen data-i18n-attr heeft -----
+    // Pagina's met een eigen meta-key (via data-i18n-attr) zijn hierboven al gezet.
+    [
+      ['meta[name="description"]', 'meta.description'],
+      ['meta[property="og:title"]', 'meta.ogtitle'],
+      ['meta[property="og:description"]', 'meta.ogdescription']
+    ].forEach(function (pair) {
+      var el = document.querySelector(pair[0]);
+      if (el && !el.hasAttribute('data-i18n-attr')) {
+        var v = getNested(t, pair[1]);
+        if (v !== undefined) el.setAttribute('content', v);
+      }
+    });
+
+    // Re-render dynamic content
+    renderProofStrip();
+    renderProblem();
+    renderAanpak();
+    renderPakket();
+    renderOokHulp();
+    renderAboutProof();
+    // Opties zijn statisch in HTML met data-i18n — worden vertaald door de handler hierboven
+
+    // Referenties slider opbouwen
+    var refItems = t.referenties ? t.referenties.items : null;
+    if (refItems) {
+      currentSlideRef = 0; // Reset bij taalwissel
+      buildSlider(refItems);
+    }
+
+    // data-current-lang is al aan het begin van deze functie gezet
+
+    // Hamburger aria-label
+    var hamburger = document.getElementById('hamburger');
+    if (hamburger) {
+      var isOpen = hamburger.getAttribute('aria-expanded') === 'true';
+      hamburger.setAttribute('aria-label',
+        isOpen ? getNested(t, 'hamburger.close') : getNested(t, 'hamburger.open')
+      );
+    }
+
+    // Nav aria-label
+    var nav = document.getElementById('main-nav');
+    if (nav) {
+      nav.setAttribute('aria-label', t.nav_label || '');
+    }
+  }
+
+  // =====================================================================
   // GLOBAL switchLang — called from inline onclick if needed
   // =====================================================================
   window.switchLang = function (lang) {
@@ -419,6 +685,22 @@
             });
           })
           .then(function () {
+            if (typeof gtag === 'function') {
+              gtag('event', 'qualify_lead', {
+                'form_name': 'contact_formulier',
+                'reden': document.getElementById('reden')?.value || 'onbekend',
+                'branche': document.getElementById('branche')?.value || 'onbekend'
+              });
+            } else {
+              console.warn('[BoomkampOnline] gtag niet geladen bij formulierverzending');
+            }
+            if (typeof umami !== 'undefined' && typeof umami.track === 'function') {
+              umami.track('qualify_lead', {
+                form_name: 'contact_formulier',
+                reden: document.getElementById('reden')?.value || 'onbekend',
+                branche: document.getElementById('branche')?.value || 'onbekend'
+              });
+            }
             statusEl.className = 'form-status success';
             statusEl.textContent = t ? getNested(t, 'contact.form.success') : 'Bedankt voor je bericht!';
             form.reset();
@@ -478,13 +760,21 @@
       '<span class="ref-logo-text" style="display:none">' + item.bedrijf + '</span>';
   }
 
+  var refEventsBound = false;
+
   function buildSlider(items) {
     var slider = document.getElementById('ref-slider');
     var dotsContainer = document.getElementById('ref-dots');
     var prevBtn = document.getElementById('ref-prev');
     var nextBtn = document.getElementById('ref-next');
+    var section = document.getElementById('referenties');
 
-    if (!slider || !items || items.length === 0) return;
+    // Lege/ontbrekende data → hele sectie verbergen (bugfix "lege referenties-sectie")
+    if (!slider || !items || items.length === 0) {
+      if (section) section.style.display = 'none';
+      return;
+    }
+    if (section) section.style.display = '';
 
     totalSlidesRef = items.length;
 
@@ -534,14 +824,19 @@
       if (prevBtn) prevBtn.classList.add('hidden');
       if (nextBtn) nextBtn.classList.add('hidden');
       if (dotsContainer) dotsContainer.style.display = 'none';
+    } else {
+      if (prevBtn) prevBtn.classList.remove('hidden');
+      if (nextBtn) nextBtn.classList.remove('hidden');
+      if (dotsContainer) dotsContainer.style.display = '';
     }
 
-    // Event listeners pijlen
-    if (prevBtn) prevBtn.addEventListener('click', function () { goToSlide(currentSlideRef - 1); });
-    if (nextBtn) nextBtn.addEventListener('click', function () { goToSlide(currentSlideRef + 1); });
+    // Event listeners pijlen — onclick property vervangt de vorige handler
+    // zodat er bij elke taalwissel GEEN dubbele listeners opstapelen.
+    if (prevBtn) prevBtn.onclick = function () { goToSlide(currentSlideRef - 1); };
+    if (nextBtn) nextBtn.onclick = function () { goToSlide(currentSlideRef + 1); };
 
-    // Touch/swipe support
-    (function () {
+    // Touch/swipe support — één keer binden (refEventsBound-flag)
+    if (!refEventsBound && slider) {
       var touchStartX = 0;
       slider.addEventListener('touchstart', function (e) {
         touchStartX = e.touches[0].clientX;
@@ -552,7 +847,8 @@
           goToSlide(diff > 0 ? currentSlideRef + 1 : currentSlideRef - 1);
         }
       }, { passive: true });
-    })();
+      refEventsBound = true;
+    }
   }
 
   function goToSlide(index) {

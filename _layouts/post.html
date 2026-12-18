@@ -1,8 +1,9 @@
 ---
 ---
 <!DOCTYPE html>
-<html lang="{{ page.lang | default: 'nl' }}">
+<html lang="{{ page.lang | default: 'nl' }}" data-current-lang="{{ page.lang | default: 'nl' }}">
 <head>
+  <script defer src="https://analytics.boomkamponline.nl/script.js" data-website-id="0dbbbbec-b1a8-48e4-a68e-ddc4e7b4895b"></script>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-KBK4QM8TES"></script>
   <script>
@@ -13,7 +14,7 @@
   </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{{ page.title }} — BoomkampOnline.NL</title>
+  <title>{% if page.title.size <= 40 %}{{ page.title }} — BoomkampOnline.NL{% else %}{{ page.title }}{% endif %}</title>
   <meta name="description" content="{{ page.description | default: page.excerpt | strip_html | truncatewords: 30 }}">
   <link rel="canonical" href="https://boomkamponline.nl{{ page.url }}">
 
@@ -22,16 +23,89 @@
   <meta property="og:description" content="{{ page.description | default: page.excerpt | strip_html | truncatewords: 30 }}">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://boomkamponline.nl{{ page.url }}">
-  <meta property="og:image" content="https://boomkamponline.nl/images/og-image.jpg">
+  <meta property="og:image" content="https://boomkamponline.nl{{ page.image | default: '/images/og-image.jpg' }}">
   <meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}">
   <meta property="article:author" content="Paul Boomkamp">
 
   <!-- Hreflang alternates -->
-  {% assign translations = site.posts | where: "post_id", page.post_id %}
+  {% assign translations = site.posts | where: "post_id", page.post_id | sort: "lang" %}
   {% for t in translations %}
   <link rel="alternate" hreflang="{{ t.lang }}" href="https://boomkamponline.nl{{ t.url }}">
   {% endfor %}
-  <link rel="alternate" hreflang="x-default" href="https://boomkamponline.nl{{ page.url }}">
+  {% assign default_translation = translations | where: "lang", "nl" | first %}
+  <link rel="alternate" hreflang="x-default" href="https://boomkamponline.nl{{ default_translation.url | default: page.url }}">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "@id": "https://boomkamponline.nl{{ page.url }}#article",
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://boomkamponline.nl{{ page.url }}"
+        },
+        "headline": {{ page.title | jsonify }},
+        "description": {{ page.description | default: page.excerpt | strip_html | truncatewords: 30 | jsonify }},
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://boomkamponline.nl{{ page.image | default: '/images/og-image.jpg' }}"
+        },
+        "datePublished": "{{ page.date | date_to_xmlschema }}",
+        "dateModified": "{{ page.last_modified_at | default: page.date | date_to_xmlschema }}",
+        "inLanguage": "{{ page.lang | default: 'nl' }}",
+        "wordCount": {{ page.content | strip_html | number_of_words }},
+        "articleSection": {{ page.category | default: 'Algemeen' | jsonify }},
+        "author": {
+          "@type": "Person",
+          "@id": "https://boomkamponline.nl/#person",
+          "name": "Paul Boomkamp",
+          "url": "https://boomkamponline.nl/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://boomkamponline.nl/#business",
+          "name": "BoomkampOnline.NL",
+          "url": "https://boomkamponline.nl/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://boomkamponline.nl/images/logo-full-dark.png"
+          }
+        },
+        "isPartOf": {
+          "@type": "Blog",
+          "@id": "https://boomkamponline.nl/blog/#blog",
+          "name": "BoomkampOnline.NL Blog",
+          "url": "https://boomkamponline.nl/blog/"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://boomkamponline.nl/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://boomkamponline.nl/blog/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": {{ page.title | jsonify }},
+            "item": "https://boomkamponline.nl{{ page.url }}"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -51,38 +125,213 @@
     a { color: #FF6B00; }
     a:hover { opacity: 0.8; }
 
-    /* Header */
+    /* Header (zelfde als homepage) */
     .header {
-      background: rgba(255,255,255,0.92);
-      backdrop-filter: blur(16px);
+      background: rgba(255,255,255,0.85);
+      backdrop-filter: blur(16px) saturate(180%);
+      -webkit-backdrop-filter: blur(16px) saturate(180%);
       border-bottom: 1px solid rgba(0,0,0,0.06);
+      transition: box-shadow 0.3s ease, background 0.3s ease;
       position: sticky;
       top: 0;
       z-index: 100;
+    }
+    .header.scrolled {
+      box-shadow: 0 1px 12px rgba(0,0,0,0.08);
+      background: rgba(255,255,255,0.92);
     }
     .header-inner {
       display: flex;
       align-items: center;
       justify-content: space-between;
       height: 68px;
+      gap: 16px;
       max-width: 1120px;
       margin: 0 auto;
       padding: 0 24px;
     }
-    .logo-link {
-      font-size: 1.0625rem;
-      font-weight: 700;
-      color: #1A1A2E;
+    .logo {
+      display: flex;
+      align-items: center;
+      flex-shrink: 0;
+      line-height: 1;
       text-decoration: none;
     }
-    .logo-link span { color: #FF6B00; }
-    .back-link {
+    .nav {
+      display: flex;
+      gap: 6px;
+      align-items: center;
+    }
+    .nav a {
+      position: relative;
       font-size: 0.9375rem;
       font-weight: 500;
-      color: #666;
+      color: #0f0f1a;
+      padding: 8px 14px;
+      border-radius: 8px;
+      transition: color 0.2s, background 0.2s;
+    }
+    .nav a::after {
+      content: '';
+      position: absolute;
+      bottom: 4px;
+      left: 50%;
+      transform: translateX(-50%) scaleX(0);
+      width: calc(100% - 28px);
+      height: 2px;
+      background: #FF6B00;
+      border-radius: 1px;
+      transition: transform 0.25s ease;
+    }
+    .nav a:hover {
+      color: #FF6B00;
+      background: rgba(255,107,0,0.06);
       text-decoration: none;
     }
-    .back-link:hover { color: #FF6B00; }
+    .nav a:hover::after { transform: translateX(-50%) scaleX(1); }
+    .nav-cta {
+      background: #FF6B00 !important;
+      color: #fff !important;
+      padding: 9px 20px !important;
+      border-radius: 8px;
+      font-weight: 600;
+      box-shadow: 0 2px 8px rgba(255,107,0,0.2);
+      transition: background 0.2s, box-shadow 0.2s, transform 0.2s !important;
+    }
+    .nav-cta::after { display: none !important; }
+    .nav-cta:hover {
+      background: #e05e00 !important;
+      box-shadow: 0 4px 16px rgba(255,107,0,0.35);
+      transform: translateY(-1px);
+      color: #fff !important;
+    }
+    .lang-switcher {
+      display: flex;
+      gap: 3px;
+      align-items: center;
+      flex-shrink: 0;
+      padding: 3px;
+      background: #f0f2f5;
+      border: 1px solid #e5e7eb;
+      border-radius: 8px;
+    }
+    .lang-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 36px;
+      height: 36px;
+      min-width: 44px;
+      min-height: 44px;
+      border: none;
+      border-radius: 6px;
+      background: transparent;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: #555;
+      cursor: pointer;
+      transition: all 0.25s;
+      font-family: 'Inter', sans-serif;
+      line-height: 1;
+    }
+    .lang-btn:hover { color: #1A1A2E; background: #fff; text-decoration: none; }
+    html[data-current-lang="nl"] .lang-btn[data-lang="nl"],
+    html[data-current-lang="en"] .lang-btn[data-lang="en"],
+    html[data-current-lang="de"] .lang-btn[data-lang="de"] {
+      background: #FF6B00;
+      color: #fff;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.15);
+    }
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      justify-content: center;
+      gap: 5px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 6px;
+      width: 36px;
+      height: 36px;
+      position: relative;
+      z-index: 101;
+    }
+    .hamburger span {
+      display: block;
+      width: 24px;
+      height: 2.5px;
+      background: #1A1A2E;
+      border-radius: 2px;
+      transition: all 0.3s ease;
+      transform-origin: center;
+    }
+    .hamburger.open span:nth-child(1) { transform: translateY(7.5px) rotate(45deg); }
+    .hamburger.open span:nth-child(2) { opacity: 0; transform: scaleX(0); }
+    .hamburger.open span:nth-child(3) { transform: translateY(-7.5px) rotate(-45deg); }
+    .lang-switcher--mobile { display: none; }
+    @media (max-width: 768px) {
+      .hamburger {
+        display: flex;
+        background: #f0f2f5;
+        border-radius: 10px;
+        padding: 8px;
+        width: 44px;
+        height: 44px;
+        margin-left: 4px;
+      }
+      .hamburger.open { background: #1A1A2E; }
+      .hamburger.open span { background: #fff; }
+      .nav {
+        position: fixed;
+        top: 68px;
+        left: 0;
+        right: 0;
+        background: rgba(255,255,255,0.98);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        flex-direction: column;
+        padding: 20px 24px;
+        gap: 4px;
+        border-bottom: 1px solid #eee;
+        transform: translateY(-110%);
+        opacity: 0;
+        pointer-events: none;
+        transition: all 0.35s cubic-bezier(0.4,0,0.2,1);
+        box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+      }
+      .nav.open {
+        transform: translateY(0);
+        opacity: 1;
+        pointer-events: auto;
+      }
+      .nav a {
+        width: 100%;
+        padding: 14px 16px;
+        font-size: 1.0625rem;
+        border-radius: 8px;
+      }
+      .nav a::after { display: none; }
+      .nav-cta {
+        text-align: center;
+        margin-top: 8px;
+        padding: 14px 20px !important;
+      }
+      .lang-switcher--mobile {
+        display: flex;
+        justify-content: center;
+        gap: 6px;
+        padding: 16px 0 4px;
+        margin-top: 12px;
+        border-top: 1px solid #eee;
+        width: 100%;
+        background: transparent;
+        border: none;
+        border-radius: 0;
+      }
+      .lang-switcher--mobile .lang-btn { width: 52px; font-size: 0.8125rem; }
+      .header .lang-switcher:not(.lang-switcher--mobile) { display: none; }
+    }
 
     /* Artikel */
     .article-wrap {
@@ -181,6 +430,11 @@
       border-radius: 10px;
       margin: 24px 0;
     }
+    .article-hero {
+      width: 100%;
+      border-radius: 12px;
+      margin: 0 0 40px;
+    }
     .article-content a { font-weight: 500; }
 
     /* Tabellen */
@@ -240,26 +494,26 @@
       }
     }
 
-    /* CTA onderaan */
-    .article-cta {
+    /* CTA-blok (include cta.html) */
+    .cta-blog {
       margin-top: 56px;
       padding: 36px;
       background: linear-gradient(135deg, #1A1A2E, #2a2a45);
       border-radius: 16px;
       text-align: center;
     }
-    .article-cta h3 {
+    .cta-blog-title {
       font-size: 1.25rem;
       font-weight: 700;
       color: #fff;
       margin-bottom: 10px;
     }
-    .article-cta p {
+    .cta-blog-text {
       color: rgba(255,255,255,0.65);
       font-size: 0.9375rem;
       margin-bottom: 20px;
     }
-    .article-cta a {
+    .cta-blog-btn {
       display: inline-block;
       background: #FF6B00;
       color: #fff;
@@ -269,7 +523,16 @@
       border-radius: 8px;
       text-decoration: none;
     }
-    .article-cta a:hover { opacity: 0.9; }
+    .cta-blog-btn:hover { opacity: 0.9; }
+    .cta-blog-service {
+      display: block;
+      margin-top: 16px;
+      color: rgba(255,255,255,0.75);
+      font-size: 0.875rem;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    .cta-blog-service:hover { color: #FF6B00; }
 
     /* Terug link */
     .back-to-blog {
@@ -431,6 +694,28 @@
       font-size: 0.875rem;
     }
     .footer a { color: #FF6B00; text-decoration: none; }
+    .footer-social {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 18px;
+      margin-top: 12px;
+    }
+    .footer-social a {
+      color: #999;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      transition: color 0.2s, background 0.2s;
+    }
+    .footer-social a:hover {
+      color: #FF6B00;
+      background: rgba(255,255,255,0.08);
+      text-decoration: none;
+    }
 
     @media (max-width: 768px) {
       .article-title { font-size: 1.625rem; }
@@ -440,17 +725,37 @@
 </head>
 <body>
 
-  <header class="header">
+  {% assign header_translations = site.posts | where: "post_id", page.post_id | sort: "lang" %}
+{% assign header_langs = "nl|en|de" | split: "|" %}
+
+  <header class="header" role="banner">
     <div class="header-inner">
-      <a href="/" class="logo-link">BoomkampOnline<span>.NL</span></a>
-      <a href="/blog/" class="back-link">← Blog</a>
+      <a href="/" class="logo" aria-label="BoomkampOnline home">
+        <img src="/images/logo-full-dark.png" alt="BoomkampOnline.NL logo" width="197" height="32" style="height:32px;width:auto;" loading="lazy">
+      </a>
+      <nav class="nav" id="main-nav" role="navigation" aria-label="Hoofdnavigatie">
+        <a href="/services/">Diensten</a>
+        <a href="/work/" class="work-link">Werk</a>
+        <a href="/over/">Over mij</a>
+        <a href="{% case page.lang %}{% when 'en' %}/blog/en/{% when 'de' %}/blog/de/{% else %}/blog/{% endcase %}" class="blog-link">Blog</a>
+        <a href="/contact/" class="nav-cta">Contact</a>
+        <div class="lang-switcher lang-switcher--mobile">
+          {% for code in header_langs %}{% assign header_href = "/blog/" %}{% if code == "en" %}{% assign header_href = "/blog/en/" %}{% elsif code == "de" %}{% assign header_href = "/blog/de/" %}{% endif %}{% for t in header_translations %}{% if t.lang == code %}{% assign header_href = t.url | relative_url %}{% endif %}{% endfor %}{% if page.lang == code %}<a class="lang-btn" data-lang="{{ code }}" href="{{ page.url | relative_url }}" aria-current="page">{{ code | upcase }}</a>{% else %}<a class="lang-btn" data-lang="{{ code }}" href="{{ header_href }}">{{ code | upcase }}</a>{% endif %}{% endfor %}
+        </div>
+      </nav>
+      <div class="lang-switcher">
+        {% for code in header_langs %}{% assign header_href = "/blog/" %}{% if code == "en" %}{% assign header_href = "/blog/en/" %}{% elsif code == "de" %}{% assign header_href = "/blog/de/" %}{% endif %}{% for t in header_translations %}{% if t.lang == code %}{% assign header_href = t.url | relative_url %}{% endif %}{% endfor %}{% if page.lang == code %}<a class="lang-btn" data-lang="{{ code }}" href="{{ page.url | relative_url }}" aria-current="page">{{ code | upcase }}</a>{% else %}<a class="lang-btn" data-lang="{{ code }}" href="{{ header_href }}">{{ code | upcase }}</a>{% endif %}{% endfor %}
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Menu openen" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
     </div>
   </header>
 
   <main>
     <div class="article-wrap">
 
-      <a href="/blog/" class="back-to-blog">← {% case page.lang %}{% when "nl" %}Alle artikelen{% when "en" %}All articles{% when "de" %}Alle Artikel{% endcase %}</a>
+      <a href="{% case page.lang %}{% when 'en' %}/blog/en/{% when 'de' %}/blog/de/{% else %}/blog/{% endcase %}" class="back-to-blog">← {% case page.lang %}{% when "nl" %}Alle artikelen{% when "en" %}All articles{% when "de" %}Alle Artikel{% endcase %}</a>
 
       {% if page.post_id %}
       {% assign translations = site.posts | where: "post_id", page.post_id | sort: "lang" %}
@@ -482,26 +787,15 @@
       <p class="article-description">{{ page.description }}</p>
       {% endif %}
 
+      {% if page.image %}
+      <img class="article-hero" src="{{ page.image }}" alt="{{ page.title }}" loading="eager">
+      {% endif %}
+
       <div class="article-content">
         {{ content }}
       </div>
 
-      <div class="article-cta">
-        {% case page.lang %}
-        {% when "nl" %}
-        <h3>Hulp nodig met een project?</h3>
-        <p>Neem contact op — ik denk graag met je mee.</p>
-        <a href="/#contact">Neem contact op</a>
-        {% when "en" %}
-        <h3>Need help with a project?</h3>
-        <p>Get in touch — I'll be happy to discuss it with you.</p>
-        <a href="/#contact">Get in touch</a>
-        {% when "de" %}
-        <h3>Hilfe bei einem Projekt?</h3>
-        <p>Kontaktieren Sie mich — ich denke gerne mit Ihnen.</p>
-        <a href="/#contact">Kontakt aufnehmen</a>
-        {% endcase %}
-      </div>
+      {% include cta.html %}
 
     </div>
   </main>
@@ -524,9 +818,9 @@
             <input type="text" class="newsletter-input" id="nieuwsbrief-naam"
                    placeholder="{% case page.lang %}{% when "nl" %}Jouw naam (optioneel){% when "en" %}Your name (optional){% when "de" %}Ihr Name (optional){% endcase %}" autocomplete="name">
             <select class="newsletter-select" id="nieuwsbrief-taal">
-              <option value="Nederlands" {% if page.lang == 'nl' %}selected{% endif %}>🇳🇱 Nederlands</option>
-              <option value="English" {% if page.lang == 'en' %}selected{% endif %}>🇬🇧 English</option>
-              <option value="Deutsch" {% if page.lang == 'de' %}selected{% endif %}>🇩🇪 Deutsch</option>
+              <option value="nl" {% if page.lang == 'nl' %}selected{% endif %}>🇳🇱 Nederlands</option>
+              <option value="en" {% if page.lang == 'en' %}selected{% endif %}>🇬🇧 English</option>
+              <option value="de" {% if page.lang == 'de' %}selected{% endif %}>🇩🇪 Deutsch</option>
             </select>
             <button type="submit" class="newsletter-btn" id="nieuwsbrief-submit">
               {% case page.lang %}{% when "nl" %}Inschrijven{% when "en" %}Subscribe{% when "de" %}Anmelden{% endcase %}
@@ -542,11 +836,22 @@
     <p>
       <a href="/">boomkamponline.nl</a>
       &nbsp;&middot;&nbsp;
-      <a href="/blog/">{% case page.lang %}{% when "nl" %}Blog{% when "en" %}Blog{% when "de" %}Blog{% endcase %}</a>
+      <a href="{% case page.lang %}{% when 'en' %}/blog/en/{% when 'de' %}/blog/de/{% else %}/blog/{% endcase %}">Blog</a>
       &nbsp;&middot;&nbsp;
       <a href="mailto:paul@boomkamponline.nl">paul@boomkamponline.nl</a>
     </p>
-    <p style="margin-top: 8px;">© 2026 Paul Boomkamp</p>
+    <p class="footer-social">
+      <a href="https://www.facebook.com/boomkamponline" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+        <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M18.77 7.46H14.5v-1.9c0-.9.6-1.1 1-1.1h3V.5h-4.33C10.24.5 9.5 3.44 9.5 5.32v2.15h-3v4h3v12h5v-12h3.85l.42-4z"/></svg>
+      </a>
+      <a href="https://www.instagram.com/boomkamponline.nl/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+      </a>
+      <a href="https://bsky.app/profile/boomkamponline.bsky.social" target="_blank" rel="noopener noreferrer" aria-label="Bluesky">
+        <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M12 10.8c-1.087-2.114-4.046-6.053-6.798-7.995C2.566.944 1.561 1.266.902 1.565.139 1.908 0 2.73 0 3.381c0 .654.377 5.497.594 6.287C.99 10.905 2.98 11.626 5.68 12 2.98 12.374.99 13.095.594 14.332.377 15.122 0 19.965 0 20.619c0 .651.139 1.473.902 1.816.659.299 1.664.621 4.3-1.24 2.752-1.942 5.711-5.881 6.798-7.995.793 1.535-.66 4.139-3.788 6.261 2.004.687 4.666 1.422 6.788 1.422 2.122 0 4.784-.735 6.788-1.422-3.128-2.122-4.581-4.726-3.788-6.261 1.087 2.114 4.046 6.053 6.798 7.995 2.636 1.861 3.641 1.539 4.3 1.24.763-.343.902-1.165.902-1.816 0-.654-.377-5.497-.594-6.287C21.01 13.095 19.02 12.374 16.32 12c2.7-.374 4.69-1.095 5.086-2.332.217-.79.594-5.633.594-6.287 0-.651-.139-1.473-.902-1.816C20.641.734 19.636.412 17 2.805 14.046 4.747 11.087 8.686 12 10.8z"/></svg>
+      </a>
+    </p>
+    <p style="margin-top: 8px;">© {{ site.time | date: '%Y' }} Paul Boomkamp</p>
   </footer>
 
   <script>
@@ -607,6 +912,36 @@
       });
     });
   })();
+  </script>
+
+  <script>
+    (function() {
+      var hamburger = document.getElementById('hamburger');
+      var nav = document.getElementById('main-nav');
+      function closeNav() {
+        nav.classList.remove('open');
+        hamburger.classList.remove('open');
+        hamburger.setAttribute('aria-expanded', 'false');
+        hamburger.setAttribute('aria-label', 'Menu openen');
+      }
+      if (hamburger && nav) {
+        hamburger.addEventListener('click', function() {
+          var open = nav.classList.toggle('open');
+          hamburger.classList.toggle('open', open);
+          hamburger.setAttribute('aria-expanded', open);
+          hamburger.setAttribute('aria-label', open ? 'Menu sluiten' : 'Menu openen');
+        });
+        nav.querySelectorAll('a').forEach(function(el) {
+          el.addEventListener('click', closeNav);
+        });
+      }
+      var header = document.querySelector('.header');
+      function updateShadow() {
+        if (header) header.classList.toggle('scrolled', window.scrollY > 10);
+      }
+      window.addEventListener('scroll', updateShadow, { passive: true });
+      updateShadow();
+    })();
   </script>
 
 </body>
