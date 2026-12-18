@@ -1,100 +1,193 @@
 {
   "nl": {
     "meta": {
-      "title": "Paul Boomkamp – Freelance Webontwikkelaar & AI-consultant | BoomkampOnline.NL",
-      "description": "Meer dan 25 jaar ervaring in webontwikkeling, SEO en AI-implementatie. Ik bouw websites die werken en help bedrijven slimmer te werken met AI. Beschikbaar als ZZP'er.",
-      "ogtitle": "Paul Boomkamp – Freelance Webontwikkelaar & AI-consultant",
-      "ogdescription": "Van een nieuwe website tot AI-automatisering — ik denk graag met je mee. Neem contact op en ontdek wat ik voor jouw bedrijf kan betekenen."
+      "title": "Geen aanvraag meer kwijt | Paul Boomkamp",
+      "description": "Ik koppel je website aan je klantenlijst en stuur je direct een melding op je telefoon. Vaste prijs, binnen een week klaar. BoomkampOnline.NL.",
+      "ogtitle": "Geen aanvraag meer kwijt | Paul Boomkamp",
+      "ogdescription": "Ik koppel je website aan je klantenlijst en stuur je direct een melding op je telefoon. Vaste prijs, binnen een week klaar."
     },
     "nav": {
-      "diensten": "Diensten",
+      "diensten": "Aanbod",
+      "aanpak": "Zo werkt het",
+      "resultaten": "Resultaten",
       "over": "Over mij",
       "blog": "Blog",
       "contact": "Contact"
     },
     "hero": {
-      "greeting": "Hallo, ik ben",
-      "name": "Paul Boomkamp",
-      "tagline": "Ik bouw websites die werken, zorg dat je gevonden wordt en help je slimmer werken met AI.",
-      "cta": "Laten we kennismaken",
-      "badge_number": "25+",
-      "badge_label": "jaar ervaring in webdevelopment",
-      "function": "Freelance Webontwikkelaar & AI-consultant"
+      "title": "Geen aanvraag meer kwijt.",
+      "subtitle": "Ik koppel je website aan je klantenlijst en stuur je direct een melding op je telefoon. Vaste prijs, binnen een week klaar.",
+      "cta_primary": "Stuur je probleem",
+      "cta_secondary": "Bekijk hoe het werkt"
     },
-    "diensten": {
-      "label": "Wat ik doe",
-      "title": "Praktische hulp, geen verkooppraatjes",
-      "subtitle": "Ik werk het liefst direct met de opdrachtgever. Geen tussenpersonen, geen standaard pakketten — maar een oplossing die bij jouw situatie past.",
+    "proof_strip": {
       "items": [
         {
-          "icon": "monitor",
-          "title": "Website bouwen",
-          "description": "Van een eenvoudige presentatiesite tot een complexe webapplicatie. Ik werk met WordPress, TYPO3 of bouw volledig op maat — afhankelijk van wat jij nodig hebt."
+          "value": "25+",
+          "label": "jaar ervaring"
         },
         {
-          "icon": "search",
-          "title": "SEO & vindbaarheid",
-          "description": "Gevonden worden in Google begint met een goed fundament. Ik kijk naar technische SEO, paginasnelheid, structuur en content — en geef je concrete stappen."
+          "value": "30+",
+          "label": "projecten afgerond"
         },
         {
-          "icon": "cpu",
-          "title": "AI advies & automatisering",
-          "description": "AI hoeft niet ingewikkeld te zijn. Ik help je begrijpen wat er mogelijk is en zet concrete tools op — van slimme workflows met n8n tot chatbots en AI-integraties."
+          "value": "3",
+          "label": "talen (NL/EN/DE)"
         },
         {
-          "icon": "user",
-          "title": "Beschikbaar als ZZP'er",
-          "description": "Behoefte aan een extra paar handen? Ik ben inzetbaar als programmeur, voor helpdesk-ondersteuning of voor het afhandelen van afspraken en klantcontact."
+          "value": "Wereldwijd",
+          "label": "beschikbaar"
         }
       ]
     },
-    "over": {
-      "label": "Over mij",
-      "title": "Wie is Paul Boomkamp?",
-      "subtitle": "Ruim 25 jaar ervaring in webdevelopment en systeembeheer",
-      "body_html": "<p>Ik ben Paul — zelfstandig webontwikkelaar en AI-consultant. Ik werk voor klanten in Nederland en daarbuiten. Websites bouwen, servers beheren en processen automatiseren: dat is waar ik elke dag mee bezig ben.</p><p>Mijn achtergrond ligt in PHP, Laravel, WordPress en TYPO3. De afgelopen jaren ben ik me steeds meer gaan specialiseren in AI-automatisering — van slimme workflows met n8n tot het bouwen van AI-agents voor praktische bedrijfstoepassingen.</p><p>Ik werk het liefst direct met de opdrachtgever. Geen tussenpersonen, geen vage offertes. Gewoon duidelijk afspreken wat er nodig is en het dan ook goed doen.</p>",
-      "experience_years": "25+",
-      "experience_label": "jaar ervaring"
+    "problem": {
+      "label": "Het probleem",
+      "title": "Herken je dit?",
+      "items": [
+        "Een aanvraag blijft liggen in je mailbox of tussen je notities.",
+        "De klant belt of mailt een ander, want die reageert sneller.",
+        "Je merkt het pas als de opdracht al weg is."
+      ]
     },
-    "werkwijze": {
-      "label": "Werkwijze",
-      "title": "Zo werk ik",
-      "subtitle": "Geen grote verhalen, gewoon doen.",
+    "aanpak": {
+      "label": "Zo werkt het",
+      "title": "In drie stappen geregeld",
+      "subtitle": "Geen groot traject. Gewoon werkend maken.",
       "steps": [
         {
           "number": "01",
-          "title": "Kennismaken",
-          "description": "We bespreken wat je nodig hebt, wat je al hebt en waar je naartoe wil. Dat duurt meestal 30 minuten."
+          "title": "Klant vult formulier in",
+          "description": "Een bezoeker laat een aanvraag achter op je website."
         },
         {
           "number": "02",
-          "title": "Plan van aanpak",
-          "description": "Ik maak een concreet voorstel — wat ik doe, hoe lang het duurt en wat het kost. Geen verrassingen achteraf."
+          "title": "Jij krijgt direct een melding",
+          "description": "Je krijgt meteen een seintje op je telefoon, zodat je snel kunt reageren."
         },
         {
           "number": "03",
-          "title": "Uitvoering",
-          "description": "Ik ga aan de slag. Je houdt zicht op de voortgang en we schakelen snel als er iets verandert."
-        },
-        {
-          "number": "04",
-          "title": "Oplevering & nazorg",
-          "description": "Na oplevering ben ik bereikbaar voor vragen. Ik verdwijn niet zodra het project klaar is."
+          "title": "Aanvraag staat in je klantenlijst",
+          "description": "De gegevens komen netjes binnen in je klantenlijst, zodat er niets kwijt raakt."
         }
       ],
-      "step_0_title": "Kennismaken",
-      "step_0_desc": "We bespreken wat je nodig hebt, wat je al hebt en waar je naartoe wil. Dat duurt meestal 30 minuten.",
-      "step_1_title": "Plan van aanpak",
-      "step_1_desc": "Ik maak een concreet voorstel — wat ik doe, hoe lang het duurt en wat het kost. Geen verrassingen achteraf.",
-      "step_2_title": "Uitvoering",
-      "step_2_desc": "Ik ga aan de slag. Je houdt zicht op de voortgang en we schakelen snel als er iets verandert.",
-      "step_3_title": "Oplevering & nazorg",
-      "step_3_desc": "Na oplevering ben ik bereikbaar voor vragen. Ik verdwijn niet zodra het project klaar is."
+      "video_placeholder": "Demo-video volgt binnenkort.",
+      "video_title": "Demo-video"
+    },
+    "pakket": {
+      "label": "Pakket en prijs",
+      "title": "Eén duidelijk pakket",
+      "subtitle": "Vaste prijs, binnen een week klaar.",
+      "name": "Website-koppeling + melding",
+      "price_setup": "[PRIJS INRICHTING]",
+      "price_setup_label": "eenmalig voor inrichting",
+      "price_monthly": "[PRIJS PER MAAND BEHEER]",
+      "price_monthly_label": "per maand voor beheer (optioneel)",
+      "includes_title": "Dit zit erin",
+      "includes": [
+        "Koppeling van je websiteformulier aan je klantenlijst",
+        "Directe melding op je telefoon bij een nieuwe aanvraag",
+        "Test en oplevering binnen een week",
+        "Korte uitleg zodat je ermee kunt werken"
+      ],
+      "cta": "Stuur je probleem",
+      "note": "Prijs op maat? Stuur je situatie door, dan geef ik eerlijk aan of dit past."
+    },
+    "ook_hulp_bij": {
+      "label": "Ook hulp bij",
+      "title": "Ook hulp bij",
+      "subtitle": "Geen pakketten, gewoon meedenken waar nodig.",
+      "items": [
+        "WordPress/TYPO3 onderhoud",
+        "PHP/Laravel",
+        "Linux/server",
+        "n8n automatisering"
+      ]
+    },
+    "referenties": {
+      "label": "Wat klanten zeggen",
+      "title": "Wat klanten zeggen",
+      "subtitle": "Een greep uit projecten waar ik aan heb meegewerkt.",
+      "items": [
+        {
+          "id": "kieskunstgras",
+          "bedrijf": "Kieskunstgras.nl",
+          "url": "https://kieskunstgras.nl",
+          "logo": "images/kieskunstgras_v1.png",
+          "sector": "Tuin & buitenruimte",
+          "diensten": [
+            "Website bouwen",
+            "SEO",
+            "Contactformulier"
+          ],
+          "quote": "Paul heeft onze website volledig opnieuw gebouwd. Het resultaat is snel, overzichtelijk en levert aantoonbaar meer leads op via het contactformulier.",
+          "naam": "Kieskunstgras.nl",
+          "resultaat": "Meer leadgeneratie via geautomatiseerd contactformulier"
+        },
+        {
+          "id": "schuco-varianto",
+          "bedrijf": "Schuco-Varianto.nl",
+          "url": "https://schuco-varianto.nl",
+          "logo": "images/logo_schuco.png",
+          "sector": "Verzamelen & nostalgie",
+          "diensten": [
+            "Website bouwen",
+            "TYPO3",
+            "Content & catalogus"
+          ],
+          "quote": "Schuco-Varianto.nl is een informatieve website over de blikken speelgoedauto's uit de Varianto-serie van Schuco — een geliefde collectie uit de jaren vijftig. De site is gebouwd op TYPO3 en biedt een overzichtelijke catalogus van alle mechanische en elektrische modellen, inclusief accessoires en historische achtergrond. Een project dat vraagt om aandacht voor detail en liefde voor het onderwerp.",
+          "naam": "Schuco-Varianto.nl",
+          "resultaat": "Volledige TYPO3 website met catalogus van mechanische en elektrische modellen"
+        },
+        {
+          "id": "sandrabedrukt",
+          "bedrijf": "SandraBedrukt.nl",
+          "url": "https://sandrabedrukt.nl",
+          "logo": "images/sandrabedruktLogo.png",
+          "sector": "Cadeaus & gepersonaliseerde producten",
+          "diensten": [
+            "Website bouwen",
+            "SEO",
+            "Snelle laadtijd"
+          ],
+          "quote": "Ik wilde een website die er verzorgd uitziet maar niet ingewikkeld is — snel, duidelijk en makkelijk te vinden via Google. Paul heeft precies dat geleverd. De site laadt razendsnel, is overzichtelijk ingedeeld en trekt bezoekers aan via zoekopdrachten als 'mok met naam' en 'kraamcadeau met opdruk'. Precies wat ik nodig had.",
+          "naam": "Sandra – SandraBedrukt.nl",
+          "resultaat": "Snelle, clean website die goed scoort op relevante zoekopdrachten"
+        },
+        {
+          "id": "gerben-deventer",
+          "bedrijf": "Gerben, Deventer",
+          "url": "",
+          "logo": "",
+          "sector": "Smart Home & IoT",
+          "diensten": [
+            "IoT integratie",
+            "Energiebeheer",
+            "Automatisering"
+          ],
+          "quote": "Mijn huis staat vol slimme apparaten, maar de stroomkosten liepen toch op. Paul heeft een systeem gebouwd dat mijn energieverbruik koppelt aan de actuele stroomprijs van mijn flexibele contract. Zware apparaten zoals de wasmachine en het laden van mijn auto starten nu automatisch op het goedkoopste moment van de dag. Het resultaat: mijn installatie is structureel rendabel geworden.",
+          "naam": "Gerben — Deventer",
+          "resultaat": "Structureel rendabele energiehuishouding via slim flexibel stroomcontract"
+        }
+      ]
+    },
+    "about": {
+      "label": "Over mij",
+      "title": "Over mij",
+      "subtitle": "Paul Boomkamp, freelance webontwikkelaar & AI-consultant",
+      "body_p1": "Ik ben Paul. Ik help ondernemers hun website en systemen slim te koppelen, zodat aanvragen niet meer weglekken.",
+      "body_p2": "Ik werk al meer dan 25 jaar met webdevelopment en systeembeheer. Mijn achtergrond ligt in PHP, Laravel, WordPress en TYPO3. De laatste jaren bouw ik vooral praktische automatiseringen met tools als n8n.",
+      "body_p3": "Ik werk het liefst direct met je samen. Geen tussenpersonen, geen vage afspraken. Je kunt me gewoon bereiken vanuit Nederland en daarbuiten.",
+      "proof_items": [
+        "25+ jaar ervaring",
+        "30+ projecten afgerond",
+        "NL / EN / DE",
+        "Wereldwijd beschikbaar"
+      ]
     },
     "contact": {
       "label": "Contact",
-      "title": "Neem contact op",
-      "subtitle": "Heb je een vraag of wil je een project bespreken? Stuur me een bericht — ik reageer binnen één werkdag.",
+      "title": "Stuur je probleem",
+      "subtitle": "Vertel kort wat er misgaat of wat je wilt koppelen. Ik reageer binnen 24 uur op werkdagen.",
       "info_title": "Contactgegevens",
       "info_email_label": "E-mail",
       "info_phone_label": "Telefoon",
@@ -102,8 +195,8 @@
       "info_discord_label": "Discord",
       "info_location_label": "Locatie",
       "info_location_value": "Wereldwijd beschikbaar",
-      "info_availability_title": "Beschikbaar voor",
-      "info_availability_body": "Projecten, detachering en freelance opdrachten",
+      "info_availability_title": "Reactietijd",
+      "info_availability_body": "Ik reageer binnen 24 uur op werkdagen.",
       "form": {
         "company": "Bedrijfsnaam",
         "company_placeholder": "Uw bedrijfsnaam",
@@ -119,31 +212,12 @@
         "city_placeholder": "Plaatsnaam",
         "sector": "Branche",
         "sector_placeholder": "Kies uw branche",
-        "sector_options": [
-          "Detailhandel",
-          "Zakelijke dienstverlening",
-          "Zorg & welzijn",
-          "Onderwijs",
-          "Technologie & IT",
-          "Bouw & vastgoed",
-          "Horeca & toerisme",
-          "Overheid & non-profit",
-          "Anders"
-        ],
         "reason": "Waarvoor belt u?",
         "reason_placeholder": "Kies een reden",
-        "reason_options": [
-          "Nieuwe website laten bouwen",
-          "Bestaande website verbeteren",
-          "SEO & vindbaarheid",
-          "AI advies of implementatie",
-          "ZZP / detachering",
-          "Iets anders"
-        ],
         "message": "Bericht",
-        "message_placeholder": "Vertel me kort wat je zoekt. Hoe meer context, hoe beter ik je kan helpen.",
-        "submit": "Bericht versturen",
-        "success": "Bedankt voor je bericht. Ik neem binnen één werkdag contact met je op.",
+        "message_placeholder": "Beschrijf kort je probleem of vraag. Wat loopt er nu mis of wat wil je geregeld hebben?",
+        "submit": "Stuur je probleem",
+        "success": "Bedankt voor je bericht. Ik reageer binnen 24 uur op werkdagen.",
         "error": "Er ging iets mis. Probeer het opnieuw of stuur een e-mail naar paul@boomkamponline.nl.",
         "loading": "Bezig met versturen...",
         "sector_opt_0": "Detailhandel",
@@ -163,199 +237,215 @@
         "reason_opt_5": "Iets anders"
       }
     },
-    "hamburger": {
-      "open": "Menu openen",
-      "close": "Menu sluiten"
-    },
-    "nav_label": "Hoofdnavigatie",
-    "og_locale": "nl_NL",
     "footer": {
       "copyright": "© 2025 Paul Boomkamp – BoomkampOnline.NL",
       "tagline": "Freelance webontwikkelaar & AI-consultant",
       "newsletter_label": "Blijf op de hoogte",
       "newsletter_name_placeholder": "Je naam",
-      "newsletter_btn": "Inschrijven"
+      "newsletter_btn": "Inschrijven",
+      "newsletter_email_placeholder": "jouw@email.nl",
+      "newsletter_success": "Gelukt! Je ontvangt binnenkort de eerste nieuwsbrief.",
+      "newsletter_error_invalid": "Voer een geldig e-mailadres in.",
+      "newsletter_error": "Er ging iets mis. Probeer het later opnieuw of mail naar paul@boomkamponline.nl.",
+      "newsletter_loading": "Bezig...",
+      "response_time": "Reactie binnen 24 uur op werkdagen"
     },
-    "about": {
-      "label": "Over mij",
-      "title": "Wie is Paul Boomkamp?",
-      "subtitle": "Ruim 25 jaar ervaring in webdevelopment en systeembeheer",
-      "body_html": "<p>Ik ben Paul — zelfstandig webontwikkelaar en AI-consultant. Ik werk voor klanten in Nederland en daarbuiten. Websites bouwen, servers beheren en processen automatiseren: dat is waar ik elke dag mee bezig ben.</p><p>Mijn achtergrond ligt in PHP, Laravel, WordPress en TYPO3. De afgelopen jaren ben ik me steeds meer gaan specialiseren in AI-automatisering — van slimme workflows met n8n tot het bouwen van AI-agents voor praktische bedrijfstoepassingen.</p><p>Ik werk het liefst direct met de opdrachtgever. Geen tussenpersonen, geen vage offertes. Gewoon duidelijk afspreken wat er nodig is en het dan ook goed doen.</p>",
-      "body_p1": "Ik ben Paul — zelfstandig webontwikkelaar en AI-consultant. Ik werk voor klanten in Nederland en daarbuiten. Websites bouwen, servers beheren en processen automatiseren: dat is waar ik elke dag mee bezig ben.",
-      "body_p2": "Mijn achtergrond ligt in PHP, Laravel, WordPress en TYPO3. De afgelopen jaren ben ik me steeds meer gaan specialiseren in AI-automatisering — van slimme workflows met n8n tot het bouwen van AI-agents voor praktische bedrijfstoepassingen.",
-      "body_p3": "Ik werk het liefst direct met de opdrachtgever. Geen tussenpersonen, geen vage offertes. Gewoon duidelijk afspreken wat er nodig is en het dan ook goed doen."
+    "hamburger": {
+      "open": "Menu openen",
+      "close": "Menu sluiten"
     },
-    "services": {
-      "label": "Diensten",
-      "title": "Wat ik voor je kan doen",
-      "subtitle": "Van het bouwen van een nieuwe website tot AI-advies — ik werk als freelance webontwikkelaar en denk graag met je mee.",
+    "nav_label": "Hoofdnavigatie",
+    "og_locale": "nl_NL"
+  },
+  "en": {
+    "meta": {
+      "title": "Never miss a lead again | Paul Boomkamp",
+      "description": "I connect your website to your customer list and send you an instant notification on your phone. Fixed price, ready within a week.",
+      "ogtitle": "Never miss a lead again | Paul Boomkamp",
+      "ogdescription": "I connect your website to your customer list and send you an instant notification on your phone. Fixed price, ready within a week."
+    },
+    "nav": {
+      "diensten": "Offer",
+      "aanpak": "How it works",
+      "resultaten": "Results",
+      "over": "About",
+      "blog": "Blog",
+      "contact": "Contact"
+    },
+    "hero": {
+      "title": "Never miss a lead again.",
+      "subtitle": "I connect your website to your customer list and send you an instant notification on your phone. Fixed price, ready within a week.",
+      "cta_primary": "Send your issue",
+      "cta_secondary": "See how it works"
+    },
+    "proof_strip": {
       "items": [
         {
-          "title": "Website bouwen",
-          "description": "Van scratch of via WordPress/TYPO3. Modern, snel en gebruiksvriendelijk — afgestemd op jouw doelgroep."
+          "value": "25+",
+          "label": "years of experience"
         },
         {
-          "title": "SEO optimalisatie",
-          "description": "Word beter vindbaar in Google. Van technische SEO tot content-optimalisatie en snelheidsoptimalisatie."
+          "value": "30+",
+          "label": "projects completed"
         },
         {
-          "title": "AI advies & implementatie",
-          "description": "Automatiseer processen met AI. Van chatbots tot slimme workflows met n8n, LLM's en maatwerk integraties."
+          "value": "3",
+          "label": "languages (NL/EN/DE)"
         },
         {
-          "title": "ZZP verhuur",
-          "description": "Tijdelijk beschikbaar als programmeur, helpdesk-medewerker of voor ondersteuning bij applicatiebeheer."
+          "value": "Worldwide",
+          "label": "available"
         }
       ]
     },
+    "problem": {
+      "label": "The problem",
+      "title": "Sound familiar?",
+      "items": [
+        "A request sits in your inbox or gets lost in your notes.",
+        "The customer calls someone else because they respond faster.",
+        "You only notice when the job is already gone."
+      ]
+    },
+    "aanpak": {
+      "label": "How it works",
+      "title": "Sorted in three steps",
+      "subtitle": "No big project. Just make it work.",
+      "steps": [
+        {
+          "number": "01",
+          "title": "Customer fills in the form",
+          "description": "A visitor leaves a request on your website."
+        },
+        {
+          "number": "02",
+          "title": "You get an instant notification",
+          "description": "You get a message on your phone right away, so you can respond quickly."
+        },
+        {
+          "number": "03",
+          "title": "The request lands in your customer list",
+          "description": "The details are stored neatly in your customer list, so nothing gets lost."
+        }
+      ],
+      "video_placeholder": "Demo video coming soon.",
+      "video_title": "Demo video"
+    },
+    "pakket": {
+      "label": "Package & price",
+      "title": "One clear package",
+      "subtitle": "Fixed price, ready within a week.",
+      "name": "Website connection + notification",
+      "price_setup": "[PRIJS INRICHTING]",
+      "price_setup_label": "one-time setup",
+      "price_monthly": "[PRIJS PER MAAND BEHEER]",
+      "price_monthly_label": "per month for management (optional)",
+      "includes_title": "What's included",
+      "includes": [
+        "Connection of your website form to your customer list",
+        "Instant phone notification for every new request",
+        "Testing and delivery within a week",
+        "Short handover so you know how to use it"
+      ],
+      "cta": "Send your issue",
+      "note": "Need something different? Send your situation and I'll tell you honestly if this fits."
+    },
+    "ook_hulp_bij": {
+      "label": "Also help with",
+      "title": "Also help with",
+      "subtitle": "No packages, just practical help where needed.",
+      "items": [
+        "WordPress/TYPO3 maintenance",
+        "PHP/Laravel",
+        "Linux/server",
+        "n8n automation"
+      ]
+    },
     "referenties": {
-      "label": "Referenties",
-      "title": "Wat klanten zeggen",
-      "subtitle": "Een greep uit de projecten waar ik aan heb meegewerkt.",
+      "label": "What clients say",
+      "title": "What clients say",
+      "subtitle": "A selection of projects I have worked on.",
       "items": [
         {
           "id": "kieskunstgras",
           "bedrijf": "Kieskunstgras.nl",
           "url": "https://kieskunstgras.nl",
           "logo": "images/kieskunstgras_v1.png",
-          "sector": "Tuin & buitenruimte",
-          "diensten": ["Website bouwen", "SEO", "Contactformulier"],
-          "quote": "Paul heeft onze website volledig opnieuw gebouwd. Het resultaat is snel, overzichtelijk en levert aantoonbaar meer leads op via het contactformulier.",
+          "sector": "Garden & outdoor",
+          "diensten": [
+            "Website development",
+            "SEO",
+            "Contact form"
+          ],
+          "quote": "Paul completely rebuilt our website. The result is fast, clear and demonstrably generates more leads through the contact form.",
           "naam": "Kieskunstgras.nl",
-          "resultaat": "Meer leadgeneratie via geautomatiseerd contactformulier"
-        }
-      ,{
-        "id": "schuco-varianto",
-        "bedrijf": "Schuco-Varianto.nl",
-        "url": "https://schuco-varianto.nl",
-        "logo": "images/logo_schuco.png",
-        "sector": "Verzamelen & nostalgie",
-        "diensten": ["Website bouwen", "TYPO3", "Content & catalogus"],
-        "quote": "Schuco-Varianto.nl is een informatieve website over de blikken speelgoedauto's uit de Varianto-serie van Schuco — een geliefde collectie uit de jaren vijftig. De site is gebouwd op TYPO3 en biedt een overzichtelijke catalogus van alle mechanische en elektrische modellen, inclusief accessoires en historische achtergrond. Een project dat vraagt om aandacht voor detail en liefde voor het onderwerp.",
-        "naam": "Schuco-Varianto.nl",
-        "resultaat": "Volledige TYPO3 website met catalogus van mechanische en elektrische modellen"
-      }
-      ,{
-        "id": "sandrabedrukt",
-        "bedrijf": "SandraBedrukt.nl",
-        "url": "https://sandrabedrukt.nl",
-        "logo": "images/sandrabedruktLogo.png",
-        "sector": "Cadeaus & gepersonaliseerde producten",
-        "diensten": ["Website bouwen", "SEO", "Snelle laadtijd"],
-        "quote": "Ik wilde een website die er verzorgd uitziet maar niet ingewikkeld is — snel, duidelijk en makkelijk te vinden via Google. Paul heeft precies dat geleverd. De site laadt razendsnel, is overzichtelijk ingedeeld en trekt bezoekers aan via zoekopdrachten als 'mok met naam' en 'kraamcadeau met opdruk'. Precies wat ik nodig had.",
-        "naam": "Sandra – SandraBedrukt.nl",
-        "resultaat": "Snelle, clean website die goed scoort op relevante zoekopdrachten"
-      }
-      ,{
-        "id": "gerben-deventer",
-        "bedrijf": "Gerben, Deventer",
-        "url": "",
-        "logo": "",
-        "sector": "Smart Home & IoT",
-        "diensten": ["IoT integratie", "Energiebeheer", "Automatisering"],
-        "quote": "Mijn huis staat vol slimme apparaten, maar de stroomkosten liepen toch op. Paul heeft een systeem gebouwd dat mijn energieverbruik koppelt aan de actuele stroomprijs van mijn flexibele contract. Zware apparaten zoals de wasmachine en het laden van mijn auto starten nu automatisch op het goedkoopste moment van de dag. Het resultaat: mijn installatie is structureel rendabel geworden.",
-        "naam": "Gerben — Deventer",
-        "resultaat": "Structureel rendabele energiehuishouding via slim flexibel stroomcontract"
-      }
-      ]
-    }
-  },
-  "en": {
-    "meta": {
-      "title": "Paul Boomkamp – Freelance Web Developer & AI Consultant | BoomkampOnline.NL",
-      "description": "Over 25 years of experience in web development, SEO and AI implementation. I build websites that work and help businesses operate smarter with AI. Available as a freelancer.",
-      "ogtitle": "Paul Boomkamp – Freelance Web Developer & AI Consultant",
-      "ogdescription": "From building a new website to AI automation — I like to think along with you. Get in touch and find out what I can do for your business."
-    },
-    "nav": {
-      "diensten": "Services",
-      "over": "About",
-      "blog": "Blog",
-      "contact": "Contact"
-    },
-    "hero": {
-      "greeting": "Hi, I'm",
-      "name": "Paul Boomkamp",
-      "tagline": "I build websites that work, make sure you get found, and help you work smarter with AI.",
-      "cta": "Let's talk",
-      "badge_number": "25+",
-      "badge_label": "years of web development experience",
-      "function": "Freelance Web Developer & AI Consultant"
-    },
-    "diensten": {
-      "label": "What I do",
-      "title": "Practical help, not sales talk",
-      "subtitle": "I prefer working directly with the client. No middlemen, no standard packages — just a solution that fits your situation.",
-      "items": [
-        {
-          "icon": "monitor",
-          "title": "Website development",
-          "description": "From a simple brochure site to a complex web application. I work with WordPress, TYPO3 or build fully custom — depending on what you actually need."
+          "resultaat": "More lead generation via automated contact form"
         },
         {
-          "icon": "search",
-          "title": "SEO & visibility",
-          "description": "Being found on Google starts with a solid foundation. I look at technical SEO, page speed, structure and content — and give you concrete steps forward."
+          "id": "schuco-varianto",
+          "bedrijf": "Schuco-Varianto.nl",
+          "url": "https://schuco-varianto.nl",
+          "logo": "images/logo_schuco.png",
+          "sector": "Collecting & nostalgia",
+          "diensten": [
+            "Website development",
+            "TYPO3",
+            "Content & catalogue"
+          ],
+          "quote": "Schuco-Varianto.nl is an informative website about the tin toy cars from Schuco's Varianto series — a beloved collection from the 1950s. The site is built on TYPO3 and offers a clear catalogue of all mechanical and electrical models, including accessories and historical background. A project that demands attention to detail and a passion for the subject.",
+          "naam": "Schuco-Varianto.nl",
+          "resultaat": "Complete TYPO3 website with catalogue of mechanical and electrical models"
         },
         {
-          "icon": "cpu",
-          "title": "AI advice & automation",
-          "description": "AI doesn't have to be complicated. I help you understand what's possible and set up concrete tools — from smart workflows with n8n to chatbots and AI integrations."
+          "id": "sandrabedrukt",
+          "bedrijf": "SandraBedrukt.nl",
+          "url": "https://sandrabedrukt.nl",
+          "logo": "images/sandrabedruktLogo.png",
+          "sector": "Gifts & personalised products",
+          "diensten": [
+            "Website development",
+            "SEO",
+            "Fast loading"
+          ],
+          "quote": "I wanted a website that looks clean but isn't complicated — fast, clear and easy to find on Google. Paul delivered exactly that. The site loads quickly, is well-organised and attracts visitors through searches like 'mug with name' and 'personalised baby gift'. Exactly what I needed.",
+          "naam": "Sandra – SandraBedrukt.nl",
+          "resultaat": "Fast, clean website that ranks well for relevant search queries"
         },
         {
-          "icon": "user",
-          "title": "Available as freelancer",
-          "description": "Need an extra pair of hands? I'm available as a programmer, for helpdesk support or for handling appointments and customer contact."
+          "id": "gerben-deventer",
+          "bedrijf": "Gerben, Deventer",
+          "url": "",
+          "logo": "",
+          "sector": "Smart Home & IoT",
+          "diensten": [
+            "IoT integration",
+            "Energy management",
+            "Automation"
+          ],
+          "quote": "My house is full of smart devices, but the electricity costs kept adding up. Paul built a system that links my energy consumption to the live price of my flexible electricity contract. Heavy appliances like the washing machine and car charging now start automatically at the cheapest time of day. The result: my setup has become structurally profitable.",
+          "naam": "Gerben — Deventer",
+          "resultaat": "Structurally profitable energy management via smart flexible electricity contract"
         }
       ]
     },
-    "over": {
+    "about": {
       "label": "About me",
-      "title": "Who is Paul Boomkamp?",
-      "subtitle": "Over 25 years of experience in web development and system administration",
-      "body_html": "<p>I'm Paul — an independent web developer and AI consultant working with clients in the Netherlands and beyond. Building websites, managing servers and automating processes is what I do every day.</p><p>My background is in PHP, Laravel, WordPress and TYPO3. Over the past few years I've increasingly specialised in AI automation — from smart workflows with n8n to building AI agents for practical business applications.</p><p>I prefer working directly with the client. No middlemen, no vague proposals. Just clear agreements about what's needed and then getting it done properly.</p>",
-      "experience_years": "25+",
-      "experience_label": "years of experience"
-    },
-    "werkwijze": {
-      "label": "How I work",
-      "title": "My approach",
-      "subtitle": "No big promises. Just getting things done.",
-      "steps": [
-        {
-          "number": "01",
-          "title": "Introduction",
-          "description": "We discuss what you need, what you already have and where you want to go. Usually takes about 30 minutes."
-        },
-        {
-          "number": "02",
-          "title": "Plan of action",
-          "description": "I draw up a concrete proposal — what I'll do, how long it takes and what it costs. No surprises later."
-        },
-        {
-          "number": "03",
-          "title": "Execution",
-          "description": "I get to work. You keep track of progress and we switch quickly if anything changes."
-        },
-        {
-          "number": "04",
-          "title": "Delivery & aftercare",
-          "description": "After delivery I remain available for questions. I don't disappear once the project is done."
-        }
-      ],
-      "step_0_title": "Introduction",
-      "step_0_desc": "We discuss what you need, what you already have and where you want to go. Usually takes about 30 minutes.",
-      "step_1_title": "Plan of action",
-      "step_1_desc": "I draw up a concrete proposal — what I'll do, how long it takes and what it costs. No surprises later.",
-      "step_2_title": "Execution",
-      "step_2_desc": "I get to work. You keep track of progress and we switch quickly if anything changes.",
-      "step_3_title": "Delivery & aftercare",
-      "step_3_desc": "After delivery I remain available for questions. I don't disappear once the project is done."
+      "title": "About me",
+      "subtitle": "Paul Boomkamp, freelance web developer & AI consultant",
+      "body_p1": "I'm Paul. I help business owners connect their website and systems so new leads don't slip through the cracks.",
+      "body_p2": "I've been working in web development and system administration for over 25 years. My background is in PHP, Laravel, WordPress and TYPO3. In recent years I've focused on practical automations with tools like n8n.",
+      "body_p3": "I prefer working directly with you. No middlemen, no vague agreements. You can reach me from the Netherlands and beyond.",
+      "proof_items": [
+        "25+ years of experience",
+        "30+ projects completed",
+        "NL / EN / DE",
+        "Available worldwide"
+      ]
     },
     "contact": {
       "label": "Contact",
-      "title": "Get in touch",
-      "subtitle": "Have a question or want to discuss a project? Send me a message — I'll respond within one business day.",
+      "title": "Send your issue",
+      "subtitle": "Briefly explain what's going wrong or what you want to connect. I'll respond within 24 hours on business days.",
       "info_title": "Contact details",
       "info_email_label": "Email",
       "info_phone_label": "Phone",
@@ -363,8 +453,8 @@
       "info_discord_label": "Discord",
       "info_location_label": "Location",
       "info_location_value": "Available worldwide",
-      "info_availability_title": "Available for",
-      "info_availability_body": "Projects, secondment and freelance assignments",
+      "info_availability_title": "Response time",
+      "info_availability_body": "I respond within 24 hours on business days.",
       "form": {
         "company": "Company name",
         "company_placeholder": "Your company name",
@@ -380,32 +470,13 @@
         "city_placeholder": "City name",
         "sector": "Sector",
         "sector_placeholder": "Choose your sector",
-        "sector_options": [
-          "Retail",
-          "Business services",
-          "Healthcare & wellbeing",
-          "Education",
-          "Technology & IT",
-          "Construction & real estate",
-          "Hospitality & tourism",
-          "Government & non-profit",
-          "Other"
-        ],
         "reason": "Reason for contact",
         "reason_placeholder": "Choose a reason",
-        "reason_options": [
-          "Build a new website",
-          "Improve existing website",
-          "SEO & visibility",
-          "AI advice or implementation",
-          "Freelance / secondment",
-          "Something else"
-        ],
         "message": "Message",
-        "message_placeholder": "Tell me briefly what you're looking for. The more context, the better I can help you.",
-        "submit": "Send message",
-        "success": "Thank you for your message. I'll get back to you within one business day.",
-        "error": "Something went wrong. Please try again or email paul@boomkamponline.nl.",
+        "message_placeholder": "Briefly describe your issue or question. What's going wrong now, or what do you want to get sorted?",
+        "submit": "Send your issue",
+        "success": "Thank you for your message. I'll respond within 24 hours on business days.",
+        "error": "Something went wrong. Please try again or send an email to paul@boomkamponline.nl.",
         "loading": "Sending...",
         "sector_opt_0": "Retail",
         "sector_opt_1": "Business services",
@@ -424,199 +495,215 @@
         "reason_opt_5": "Something else"
       }
     },
-    "hamburger": {
-      "open": "Open menu",
-      "close": "Close menu"
-    },
-    "nav_label": "Main navigation",
-    "og_locale": "en_GB",
     "footer": {
       "copyright": "© 2025 Paul Boomkamp – BoomkampOnline.NL",
       "tagline": "Freelance web developer & AI consultant",
       "newsletter_label": "Stay informed",
       "newsletter_name_placeholder": "Your name",
-      "newsletter_btn": "Subscribe"
+      "newsletter_btn": "Subscribe",
+      "newsletter_email_placeholder": "you@email.com",
+      "newsletter_success": "Done! You'll receive the first newsletter soon.",
+      "newsletter_error_invalid": "Please enter a valid email address.",
+      "newsletter_error": "Something went wrong. Please try again later or email paul@boomkamponline.nl.",
+      "newsletter_loading": "Sending...",
+      "response_time": "Response within 24 hours on business days"
     },
-    "about": {
-      "label": "About me",
-      "title": "Who is Paul Boomkamp?",
-      "subtitle": "Over 25 years of experience in web development and system administration",
-      "body_html": "<p>I'm Paul — an independent web developer and AI consultant working with clients in the Netherlands and beyond. Building websites, managing servers and automating processes is what I do every day.</p><p>My background is in PHP, Laravel, WordPress and TYPO3. Over the past few years I've increasingly specialised in AI automation — from smart workflows with n8n to building AI agents for practical business applications.</p><p>I prefer working directly with the client. No middlemen, no vague proposals. Just clear agreements about what's needed and then getting it done properly.</p>",
-      "body_p1": "I'm Paul — an independent web developer and AI consultant working with clients in the Netherlands and beyond. Building websites, managing servers and automating processes is what I do every day.",
-      "body_p2": "My background is in PHP, Laravel, WordPress and TYPO3. Over the past few years I've increasingly specialised in AI automation — from smart workflows with n8n to building AI agents for practical business applications.",
-      "body_p3": "I prefer working directly with the client. No middlemen, no vague proposals. Just clear agreements about what's needed and then getting it done properly."
+    "hamburger": {
+      "open": "Open menu",
+      "close": "Close menu"
     },
-    "services": {
-      "label": "Services",
-      "title": "What I can do for you",
-      "subtitle": "From building a new website to AI consulting — I work as a freelance web developer and I'm happy to help you think things through.",
+    "nav_label": "Main navigation",
+    "og_locale": "en_GB"
+  },
+  "de": {
+    "meta": {
+      "title": "Keine Anfrage mehr verpassen | Paul Boomkamp",
+      "description": "Ich verbinde Ihre Website mit Ihrer Kundenliste und sende Ihnen sofort eine Benachrichtigung auf Ihr Handy. Fester Preis, innerhalb einer Woche fertig.",
+      "ogtitle": "Keine Anfrage mehr verpassen | Paul Boomkamp",
+      "ogdescription": "Ich verbinde Ihre Website mit Ihrer Kundenliste und sende Ihnen sofort eine Benachrichtigung auf Ihr Handy. Fester Preis, innerhalb einer Woche fertig."
+    },
+    "nav": {
+      "diensten": "Angebot",
+      "aanpak": "So funktioniert's",
+      "resultaten": "Ergebnisse",
+      "over": "Über mich",
+      "blog": "Blog",
+      "contact": "Kontakt"
+    },
+    "hero": {
+      "title": "Keine Anfrage mehr verpassen.",
+      "subtitle": "Ich verbinde Ihre Website mit Ihrer Kundenliste und sende Ihnen sofort eine Benachrichtigung auf Ihr Handy. Fester Preis, innerhalb einer Woche fertig.",
+      "cta_primary": "Problem schicken",
+      "cta_secondary": "So funktioniert's"
+    },
+    "proof_strip": {
       "items": [
         {
-          "title": "Website building",
-          "description": "From scratch or via WordPress/TYPO3. Modern, fast and user-friendly — tailored to your target audience."
+          "value": "25+",
+          "label": "Jahre Erfahrung"
         },
         {
-          "title": "SEO optimization",
-          "description": "Get found better in Google. From technical SEO to content optimization and speed optimization."
+          "value": "30+",
+          "label": "abgeschlossene Projekte"
         },
         {
-          "title": "AI consulting & implementation",
-          "description": "Automate processes with AI. From chatbots to smart workflows with n8n, LLMs and custom integrations."
+          "value": "3",
+          "label": "Sprachen (NL/EN/DE)"
         },
         {
-          "title": "Freelance rental",
-          "description": "Temporarily available as a programmer, helpdesk employee or for support with application management."
+          "value": "Weltweit",
+          "label": "verfügbar"
         }
       ]
     },
+    "problem": {
+      "label": "Das Problem",
+      "title": "Kommt Ihnen das bekannt vor?",
+      "items": [
+        "Eine Anfrage bleibt im Posteingang oder in Notizen liegen.",
+        "Der Kunde ruft jemand anderen an, weil der schneller reagiert.",
+        "Sie merken es erst, wenn der Auftrag schon weg ist."
+      ]
+    },
+    "aanpak": {
+      "label": "So funktioniert's",
+      "title": "In drei Schritten erledigt",
+      "subtitle": "Kein großes Projekt. Einfach zum Laufen bringen.",
+      "steps": [
+        {
+          "number": "01",
+          "title": "Kunde füllt das Formular aus",
+          "description": "Ein Besucher hinterlässt eine Anfrage auf Ihrer Website."
+        },
+        {
+          "number": "02",
+          "title": "Sie erhalten sofort eine Meldung",
+          "description": "Sie bekommen direkt eine Nachricht auf Ihr Handy und können schnell reagieren."
+        },
+        {
+          "number": "03",
+          "title": "Die Anfrage landet in Ihrer Kundenliste",
+          "description": "Die Daten werden sauber in Ihrer Kundenliste gespeichert, damit nichts verloren geht."
+        }
+      ],
+      "video_placeholder": "Demo-Video folgt in Kürze.",
+      "video_title": "Demo-Video"
+    },
+    "pakket": {
+      "label": "Paket & Preis",
+      "title": "Ein klares Paket",
+      "subtitle": "Fester Preis, innerhalb einer Woche fertig.",
+      "name": "Website-Verknüpfung + Benachrichtigung",
+      "price_setup": "[PRIJS INRICHTING]",
+      "price_setup_label": "einmalig für die Einrichtung",
+      "price_monthly": "[PRIJS PER MAAND BEHEER]",
+      "price_monthly_label": "pro Monat für Betreuung (optional)",
+      "includes_title": "Das ist enthalten",
+      "includes": [
+        "Verknüpfung Ihres Website-Formulars mit Ihrer Kundenliste",
+        "Sofortige Benachrichtigung auf Ihr Handy bei jeder neuen Anfrage",
+        "Test und Übergabe innerhalb einer Woche",
+        "Kurze Einweisung, damit Sie damit arbeiten können"
+      ],
+      "cta": "Problem schicken",
+      "note": "Etwas anderes nötig? Schicken Sie Ihre Situation, dann sage ich ehrlich, ob das passt."
+    },
+    "ook_hulp_bij": {
+      "label": "Auch Hilfe bei",
+      "title": "Auch Hilfe bei",
+      "subtitle": "Keine Pakete, einfach praktisch mitdenken.",
+      "items": [
+        "WordPress/TYPO3-Wartung",
+        "PHP/Laravel",
+        "Linux/Server",
+        "n8n-Automatisierung"
+      ]
+    },
     "referenties": {
-      "label": "References",
-      "title": "What clients say",
-      "subtitle": "A selection of projects I have worked on.",
+      "label": "Was Kunden sagen",
+      "title": "Was Kunden sagen",
+      "subtitle": "Eine Auswahl von Projekten, an denen ich mitgewirkt habe.",
       "items": [
         {
           "id": "kieskunstgras",
           "bedrijf": "Kieskunstgras.nl",
           "url": "https://kieskunstgras.nl",
           "logo": "images/kieskunstgras_v1.png",
-          "sector": "Garden & outdoor",
-          "diensten": ["Website development", "SEO", "Contact form"],
-          "quote": "Paul completely rebuilt our website. The result is fast, clear and demonstrably generates more leads through the contact form.",
+          "sector": "Garten & Außenbereich",
+          "diensten": [
+            "Webentwicklung",
+            "SEO",
+            "Kontaktformular"
+          ],
+          "quote": "Paul hat unsere Website komplett neu aufgebaut. Das Ergebnis ist schnell, übersichtlich und generiert nachweislich mehr Leads über das Kontaktformular.",
           "naam": "Kieskunstgras.nl",
-          "resultaat": "More lead generation via automated contact form"
-        }
-      ,{
-        "id": "schuco-varianto",
-        "bedrijf": "Schuco-Varianto.nl",
-        "url": "https://schuco-varianto.nl",
-        "logo": "images/logo_schuco.png",
-        "sector": "Collecting & nostalgia",
-        "diensten": ["Website development", "TYPO3", "Content & catalogue"],
-        "quote": "Schuco-Varianto.nl is an informative website about the tin toy cars from Schuco's Varianto series — a beloved collection from the 1950s. The site is built on TYPO3 and offers a clear catalogue of all mechanical and electrical models, including accessories and historical background. A project that demands attention to detail and a passion for the subject.",
-        "naam": "Schuco-Varianto.nl",
-        "resultaat": "Complete TYPO3 website with catalogue of mechanical and electrical models"
-      }
-      ,{
-        "id": "sandrabedrukt",
-        "bedrijf": "SandraBedrukt.nl",
-        "url": "https://sandrabedrukt.nl",
-        "logo": "images/sandrabedruktLogo.png",
-        "sector": "Gifts & personalised products",
-        "diensten": ["Website development", "SEO", "Fast loading"],
-        "quote": "I wanted a website that looks clean but isn't complicated — fast, clear and easy to find on Google. Paul delivered exactly that. The site loads quickly, is well-organised and attracts visitors through searches like 'mug with name' and 'personalised baby gift'. Exactly what I needed.",
-        "naam": "Sandra – SandraBedrukt.nl",
-        "resultaat": "Fast, clean website that ranks well for relevant search queries"
-      }
-      ,{
-        "id": "gerben-deventer",
-        "bedrijf": "Gerben, Deventer",
-        "url": "",
-        "logo": "",
-        "sector": "Smart Home & IoT",
-        "diensten": ["IoT integration", "Energy management", "Automation"],
-        "quote": "My house is full of smart devices, but the electricity costs kept adding up. Paul built a system that links my energy consumption to the live price of my flexible electricity contract. Heavy appliances like the washing machine and car charging now start automatically at the cheapest time of day. The result: my setup has become structurally profitable.",
-        "naam": "Gerben — Deventer",
-        "resultaat": "Structurally profitable energy management via smart flexible electricity contract"
-      }
-      ]
-    }
-  },
-  "de": {
-    "meta": {
-      "title": "Paul Boomkamp – Freelance Webentwickler & KI-Berater | BoomkampOnline.NL",
-      "description": "Über 25 Jahre Erfahrung in Webentwicklung, SEO und KI-Implementierung. Ich baue Websites, die funktionieren, und helfe Unternehmen, intelligenter zu arbeiten. Verfügbar als Freiberufler.",
-      "ogtitle": "Paul Boomkamp – Freelance Webentwickler & KI-Berater",
-      "ogdescription": "Von einer neuen Website bis zur KI-Automatisierung — ich denke gerne mit Ihnen mit. Nehmen Sie Kontakt auf und erfahren Sie, was ich für Ihr Unternehmen tun kann."
-    },
-    "nav": {
-      "diensten": "Leistungen",
-      "over": "Über mich",
-      "blog": "Blog",
-      "contact": "Kontakt"
-    },
-    "hero": {
-      "greeting": "Hallo, ich bin",
-      "name": "Paul Boomkamp",
-      "tagline": "Ich entwickle funktionierende Websites, sorge für Ihre Auffindbarkeit und helfe Ihnen, intelligenter mit KI zu arbeiten.",
-      "cta": "Jetzt Kontakt aufnehmen",
-      "badge_number": "25+",
-      "badge_label": "Jahre Erfahrung in der Webentwicklung",
-      "function": "Freelance Webentwickler & KI-Berater"
-    },
-    "diensten": {
-      "label": "Meine Leistungen",
-      "title": "Praktische Hilfe statt Verkaufsgespräche",
-      "subtitle": "Ich arbeite am liebsten direkt mit dem Auftraggeber zusammen. Keine Zwischenhändler, keine Standardpakete — sondern eine Lösung, die zu Ihrer Situation passt.",
-      "items": [
-        {
-          "icon": "monitor",
-          "title": "Webentwicklung",
-          "description": "Von einer einfachen Präsentationsseite bis zur komplexen Webanwendung. Ich arbeite mit WordPress, TYPO3 oder entwickle vollständig individuell — je nach Bedarf."
+          "resultaat": "Mehr Lead-Generierung über automatisiertes Kontaktformular"
         },
         {
-          "icon": "search",
-          "title": "SEO & Sichtbarkeit",
-          "description": "Bei Google gefunden zu werden beginnt mit einem soliden Fundament. Ich analysiere technische SEO, Ladezeiten, Struktur und Inhalte — und gebe Ihnen konkrete Handlungsschritte."
+          "id": "schuco-varianto",
+          "bedrijf": "Schuco-Varianto.nl",
+          "url": "https://schuco-varianto.nl",
+          "logo": "images/logo_schuco.png",
+          "sector": "Sammeln & Nostalgie",
+          "diensten": [
+            "Webentwicklung",
+            "TYPO3",
+            "Inhalt & Katalog"
+          ],
+          "quote": "Schuco-Varianto.nl ist eine informative Website über die Blechspielzeugautos der Varianto-Serie von Schuco — eine beliebte Sammlung aus den 1950er Jahren. Die Website basiert auf TYPO3 und bietet einen übersichtlichen Katalog aller mechanischen und elektrischen Modelle, einschließlich Zubehör und historischem Hintergrund. Ein Projekt, das Liebe zum Detail und Begeisterung für das Thema erfordert.",
+          "naam": "Schuco-Varianto.nl",
+          "resultaat": "Vollständige TYPO3-Website mit Katalog mechanischer und elektrischer Modelle"
         },
         {
-          "icon": "cpu",
-          "title": "KI-Beratung & Automatisierung",
-          "description": "KI muss nicht kompliziert sein. Ich helfe Ihnen zu verstehen, was möglich ist, und setze konkrete Lösungen um — von intelligenten Workflows mit n8n bis zu Chatbots und KI-Integrationen."
+          "id": "sandrabedrukt",
+          "bedrijf": "SandraBedrukt.nl",
+          "url": "https://sandrabedrukt.nl",
+          "logo": "images/sandrabedruktLogo.png",
+          "sector": "Geschenke & personalisierte Produkte",
+          "diensten": [
+            "Webentwicklung",
+            "SEO",
+            "Schnelle Ladezeit"
+          ],
+          "quote": "Ich wollte eine Website, die gepflegt aussieht, aber unkompliziert ist — schnell, übersichtlich und leicht über Google auffindbar. Paul hat genau das geliefert. Die Website lädt sehr schnell, ist klar strukturiert und zieht Besucher über Suchanfragen wie 'Tasse mit Namen' und 'personalisiertes Babygeschenk' an. Genau das, was ich brauchte.",
+          "naam": "Sandra – SandraBedrukt.nl",
+          "resultaat": "Schnelle, saubere Website mit guter Platzierung für relevante Suchanfragen"
         },
         {
-          "icon": "user",
-          "title": "Verfügbar als Freiberufler",
-          "description": "Brauchen Sie zusätzliche Unterstützung? Ich bin als Programmierer, für Helpdesk-Support oder für die Bearbeitung von Terminen und Kundenkontakten einsetzbar."
+          "id": "gerben-deventer",
+          "bedrijf": "Gerben, Deventer",
+          "url": "",
+          "logo": "",
+          "sector": "Smart Home & IoT",
+          "diensten": [
+            "IoT-Integration",
+            "Energiemanagement",
+            "Automatisierung"
+          ],
+          "quote": "Mein Haus ist voll mit smarten Geräten, aber die Stromkosten stiegen trotzdem. Paul hat ein System entwickelt, das meinen Energieverbrauch mit dem aktuellen Preis meines flexiblen Stromvertrags verknüpft. Stromintensive Geräte wie Waschmaschine und Autoladen starten jetzt automatisch zum günstigsten Zeitpunkt des Tages. Das Ergebnis: meine Installation ist dauerhaft rentabel geworden.",
+          "naam": "Gerben — Deventer",
+          "resultaat": "Dauerhaft rentables Energiemanagement über smarten flexiblen Stromvertrag"
         }
       ]
     },
-    "over": {
+    "about": {
       "label": "Über mich",
-      "title": "Wer ist Paul Boomkamp?",
-      "subtitle": "Über 25 Jahre Erfahrung in Webentwicklung und Systemverwaltung",
-      "body_html": "<p>Ich bin Paul — selbstständiger Webentwickler und KI-Berater tätig für Kunden in den Niederlanden und darüber hinaus. Websites entwickeln, Server verwalten und Prozesse automatisieren — das ist mein Alltag.</p><p>Mein Hintergrund liegt in PHP, Laravel, WordPress und TYPO3. In den letzten Jahren habe ich mich zunehmend auf KI-Automatisierung spezialisiert — von intelligenten Workflows mit n8n bis hin zur Entwicklung von KI-Agenten für praktische Unternehmensanwendungen.</p><p>Ich arbeite am liebsten direkt mit dem Auftraggeber zusammen. Keine Zwischenhändler, keine unklaren Angebote. Klare Absprachen darüber, was gebraucht wird — und dann gute Arbeit leisten.</p>",
-      "experience_years": "25+",
-      "experience_label": "Jahre Erfahrung"
-    },
-    "werkwijze": {
-      "label": "Arbeitsweise",
-      "title": "So arbeite ich",
-      "subtitle": "Keine großen Versprechen. Einfach machen.",
-      "steps": [
-        {
-          "number": "01",
-          "title": "Kennenlernen",
-          "description": "Wir besprechen, was Sie brauchen, was Sie bereits haben und wohin Sie wollen. Das dauert in der Regel etwa 30 Minuten."
-        },
-        {
-          "number": "02",
-          "title": "Maßnahmenplan",
-          "description": "Ich erstelle einen konkreten Vorschlag — was ich tue, wie lange es dauert und was es kostet. Keine Überraschungen im Nachhinein."
-        },
-        {
-          "number": "03",
-          "title": "Umsetzung",
-          "description": "Ich lege los. Sie behalten den Überblick über den Fortschritt und wir reagieren schnell, wenn sich etwas ändert."
-        },
-        {
-          "number": "04",
-          "title": "Übergabe & Nachbetreuung",
-          "description": "Nach der Übergabe stehe ich für Fragen zur Verfügung. Ich verschwinde nicht, sobald das Projekt abgeschlossen ist."
-        }
-      ],
-      "step_0_title": "Kennenlernen",
-      "step_0_desc": "Wir besprechen, was Sie brauchen, was Sie bereits haben und wohin Sie wollen. Das dauert in der Regel etwa 30 Minuten.",
-      "step_1_title": "Maßnahmenplan",
-      "step_1_desc": "Ich erstelle einen konkreten Vorschlag — was ich tue, wie lange es dauert und was es kostet. Keine Überraschungen im Nachhinein.",
-      "step_2_title": "Umsetzung",
-      "step_2_desc": "Ich lege los. Sie behalten den Überblick über den Fortschritt und wir reagieren schnell, wenn sich etwas ändert.",
-      "step_3_title": "Übergabe & Nachbetreuung",
-      "step_3_desc": "Nach der Übergabe stehe ich für Fragen zur Verfügung. Ich verschwinde nicht, sobald das Projekt abgeschlossen ist."
+      "title": "Über mich",
+      "subtitle": "Paul Boomkamp, freiberuflicher Webentwickler & KI-Berater",
+      "body_p1": "Ich bin Paul. Ich helfe Unternehmern, ihre Website und Systeme sinnvoll zu verbinden, damit Anfragen nicht mehr verloren gehen.",
+      "body_p2": "Ich arbeite seit mehr als 25 Jahren in Webentwicklung und Systemverwaltung. Mein Hintergrund liegt in PHP, Laravel, WordPress und TYPO3. In den letzten Jahren baue ich vor allem praktische Automatisierungen mit Tools wie n8n.",
+      "body_p3": "Ich arbeite am liebsten direkt mit Ihnen zusammen. Keine Zwischenhändler, keine vagen Absprachen. Sie können mich aus den Niederlanden und darüber hinaus erreichen.",
+      "proof_items": [
+        "25+ Jahre Erfahrung",
+        "30+ abgeschlossene Projekte",
+        "NL / EN / DE",
+        "Weltweit verfügbar"
+      ]
     },
     "contact": {
       "label": "Kontakt",
-      "title": "Kontakt aufnehmen",
-      "subtitle": "Haben Sie eine Frage oder möchten Sie ein Projekt besprechen? Schreiben Sie mir — ich antworte innerhalb eines Werktages.",
+      "title": "Problem schicken",
+      "subtitle": "Beschreiben Sie kurz, was nicht funktioniert oder was Sie verbinden möchten. Ich antworte innerhalb von 24 Stunden an Werktagen.",
       "info_title": "Kontaktdaten",
       "info_email_label": "E-Mail",
       "info_phone_label": "Telefon",
@@ -624,8 +711,8 @@
       "info_discord_label": "Discord",
       "info_location_label": "Standort",
       "info_location_value": "Weltweit verfügbar",
-      "info_availability_title": "Verfügbar für",
-      "info_availability_body": "Projekte, Arbeitnehmerüberlassung und freiberufliche Aufträge",
+      "info_availability_title": "Reaktionszeit",
+      "info_availability_body": "Ich antworte innerhalb von 24 Stunden an Werktagen.",
       "form": {
         "company": "Unternehmensname",
         "company_placeholder": "Ihr Unternehmen",
@@ -641,31 +728,12 @@
         "city_placeholder": "Stadt",
         "sector": "Branche",
         "sector_placeholder": "Branche wählen",
-        "sector_options": [
-          "Einzelhandel",
-          "Unternehmensdienstleistungen",
-          "Gesundheit & Soziales",
-          "Bildung",
-          "Technologie & IT",
-          "Bau & Immobilien",
-          "Gastgewerbe & Tourismus",
-          "Öffentlicher Sektor & Non-Profit",
-          "Sonstiges"
-        ],
         "reason": "Grund der Anfrage",
         "reason_placeholder": "Grund auswählen",
-        "reason_options": [
-          "Neue Website erstellen lassen",
-          "Bestehende Website verbessern",
-          "SEO & Sichtbarkeit",
-          "KI-Beratung oder -Implementierung",
-          "Freiberufler / Arbeitnehmerüberlassung",
-          "Sonstiges"
-        ],
         "message": "Nachricht",
-        "message_placeholder": "Beschreiben Sie kurz, was Sie suchen. Je mehr Kontext Sie geben, desto besser kann ich Ihnen helfen.",
-        "submit": "Nachricht senden",
-        "success": "Vielen Dank für Ihre Nachricht. Ich melde mich innerhalb eines Werktages bei Ihnen.",
+        "message_placeholder": "Beschreiben Sie kurz Ihr Problem oder Ihre Frage. Was läuft gerade schief oder was soll geregelt werden?",
+        "submit": "Problem schicken",
+        "success": "Vielen Dank für Ihre Nachricht. Ich antworte innerhalb von 24 Stunden an Werktagen.",
         "error": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut oder senden Sie eine E-Mail an paul@boomkamponline.nl.",
         "loading": "Wird gesendet...",
         "sector_opt_0": "Einzelhandel",
@@ -685,101 +753,24 @@
         "reason_opt_5": "Sonstiges"
       }
     },
-    "hamburger": {
-      "open": "Menü öffnen",
-      "close": "Menü schließen"
-    },
-    "nav_label": "Hauptnavigation",
-    "og_locale": "de_DE",
     "footer": {
       "copyright": "© 2025 Paul Boomkamp – BoomkampOnline.NL",
       "tagline": "Freiberuflicher Webentwickler & KI-Berater",
       "newsletter_label": "Bleiben Sie informiert",
       "newsletter_name_placeholder": "Ihr Name",
-      "newsletter_btn": "Anmelden"
+      "newsletter_btn": "Anmelden",
+      "newsletter_email_placeholder": "ihre@email.de",
+      "newsletter_success": "Geschafft! Sie erhalten bald den ersten Newsletter.",
+      "newsletter_error_invalid": "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
+      "newsletter_error": "Etwas ist schiefgelaufen. Bitte versuchen Sie es später erneut oder schreiben Sie an paul@boomkamponline.nl.",
+      "newsletter_loading": "Wird gesendet...",
+      "response_time": "Antwort innerhalb von 24 Stunden an Werktagen"
     },
-    "about": {
-      "label": "Über mich",
-      "title": "Wer ist Paul Boomkamp?",
-      "subtitle": "Über 25 Jahre Erfahrung in Webentwicklung und Systemverwaltung",
-      "body_html": "<p>Ich bin Paul — selbstständiger Webentwickler und KI-Berater tätig für Kunden in den Niederlanden und darüber hinaus. Websites entwickeln, Server verwalten und Prozesse automatisieren — das ist mein Alltag.</p><p>Mein Hintergrund liegt in PHP, Laravel, WordPress und TYPO3. In den letzten Jahren habe ich mich zunehmend auf KI-Automatisierung spezialisiert — von intelligenten Workflows mit n8n bis hin zur Entwicklung von KI-Agenten für praktische Unternehmensanwendungen.</p><p>Ich arbeite am liebsten direkt mit dem Auftraggeber zusammen. Keine Zwischenhändler, keine unklaren Angebote. Klare Absprachen darüber, was gebraucht wird — und dann gute Arbeit leisten.</p>",
-      "body_p1": "Ich bin Paul — selbstständiger Webentwickler und KI-Berater tätig für Kunden in den Niederlanden und darüber hinaus. Websites entwickeln, Server verwalten und Prozesse automatisieren — das ist mein Alltag.",
-      "body_p2": "Mein Hintergrund liegt in PHP, Laravel, WordPress und TYPO3. In den letzten Jahren habe ich mich zunehmend auf KI-Automatisierung spezialisiert — von intelligenten Workflows mit n8n bis hin zur Entwicklung von KI-Agenten für praktische Unternehmensanwendungen.",
-      "body_p3": "Ich arbeite am liebsten direkt mit dem Auftraggeber zusammen. Keine Zwischenhändler, keine unklaren Angebote. Klare Absprachen darüber, was gebraucht wird — und dann gute Arbeit leisten."
+    "hamburger": {
+      "open": "Menü öffnen",
+      "close": "Menü schließen"
     },
-    "services": {
-      "label": "Leistungen",
-      "title": "Was ich für Sie tun kann",
-      "subtitle": "Vom Bau einer neuen Website bis zur KI-Beratung — ich arbeite als freiberuflicher Webentwickler und denke gerne mit Ihnen mit.",
-      "items": [
-        {
-          "title": "Website-Entwicklung",
-          "description": "Von Grund auf oder via WordPress/TYPO3. Modern, schnell und benutzerfreundlich — zugeschnitten auf Ihre Zielgruppe."
-        },
-        {
-          "title": "SEO-Optimierung",
-          "description": "Werden Sie besser in Google gefunden. Von technischer SEO bis zur Inhaltsoptimierung und Geschwindigkeitsoptimierung."
-        },
-        {
-          "title": "KI-Beratung & Implementierung",
-          "description": "Automatisieren Sie Prozesse mit KI. Von Chatbots bis zu intelligenten Workflows mit n8n, LLMs und maßgeschneiderten Integrationen."
-        },
-        {
-          "title": "Freelancer-Verleih",
-          "description": "Vorübergehend verfügbar als Programmierer, Helpdesk-Mitarbeiter oder zur Unterstützung bei der Anwendungsverwaltung."
-        }
-      ]
-    },
-    "referenties": {
-      "label": "Referenzen",
-      "title": "Was Kunden sagen",
-      "subtitle": "Eine Auswahl der Projekte, an denen ich mitgewirkt habe.",
-      "items": [
-        {
-          "id": "kieskunstgras",
-          "bedrijf": "Kieskunstgras.nl",
-          "url": "https://kieskunstgras.nl",
-          "logo": "images/kieskunstgras_v1.png",
-          "sector": "Garten & Außenbereich",
-          "diensten": ["Webentwicklung", "SEO", "Kontaktformular"],
-          "quote": "Paul hat unsere Website komplett neu aufgebaut. Das Ergebnis ist schnell, übersichtlich und generiert nachweislich mehr Leads über das Kontaktformular.",
-          "naam": "Kieskunstgras.nl",
-          "resultaat": "Mehr Lead-Generierung über automatisiertes Kontaktformular"
-        }
-      ,{
-        "id": "schuco-varianto",
-        "bedrijf": "Schuco-Varianto.nl",
-        "url": "https://schuco-varianto.nl",
-        "logo": "images/logo_schuco.png",
-        "sector": "Sammeln & Nostalgie",
-        "diensten": ["Webentwicklung", "TYPO3", "Inhalt & Katalog"],
-        "quote": "Schuco-Varianto.nl ist eine informative Website über die Blechspielzeugautos der Varianto-Serie von Schuco — eine beliebte Sammlung aus den 1950er Jahren. Die Website basiert auf TYPO3 und bietet einen übersichtlichen Katalog aller mechanischen und elektrischen Modelle, einschließlich Zubehör und historischem Hintergrund. Ein Projekt, das Liebe zum Detail und Begeisterung für das Thema erfordert.",
-        "naam": "Schuco-Varianto.nl",
-        "resultaat": "Vollständige TYPO3-Website mit Katalog mechanischer und elektrischer Modelle"
-      }
-      ,{
-        "id": "sandrabedrukt",
-        "bedrijf": "SandraBedrukt.nl",
-        "url": "https://sandrabedrukt.nl",
-        "logo": "images/sandrabedruktLogo.png",
-        "sector": "Geschenke & personalisierte Produkte",
-        "diensten": ["Webentwicklung", "SEO", "Schnelle Ladezeit"],
-        "quote": "Ich wollte eine Website, die gepflegt aussieht, aber unkompliziert ist — schnell, übersichtlich und leicht über Google auffindbar. Paul hat genau das geliefert. Die Website lädt sehr schnell, ist klar strukturiert und zieht Besucher über Suchanfragen wie 'Tasse mit Namen' und 'personalisiertes Babygeschenk' an. Genau das, was ich brauchte.",
-        "naam": "Sandra – SandraBedrukt.nl",
-        "resultaat": "Schnelle, saubere Website mit guter Platzierung für relevante Suchanfragen"
-      }
-      ,{
-        "id": "gerben-deventer",
-        "bedrijf": "Gerben, Deventer",
-        "url": "",
-        "logo": "",
-        "sector": "Smart Home & IoT",
-        "diensten": ["IoT-Integration", "Energiemanagement", "Automatisierung"],
-        "quote": "Mein Haus ist voll mit smarten Geräten, aber die Stromkosten stiegen trotzdem. Paul hat ein System entwickelt, das meinen Energieverbrauch mit dem aktuellen Preis meines flexiblen Stromvertrags verknüpft. Stromintensive Geräte wie Waschmaschine und Autoladen starten jetzt automatisch zum günstigsten Zeitpunkt des Tages. Das Ergebnis: meine Installation ist dauerhaft rentabel geworden.",
-        "naam": "Gerben — Deventer",
-        "resultaat": "Dauerhaft rentables Energiemanagement über smarten flexiblen Stromvertrag"
-      }
-      ]
-    }
+    "nav_label": "Hauptnavigation",
+    "og_locale": "de_DE"
   }
 }
