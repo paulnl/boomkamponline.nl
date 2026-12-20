@@ -503,7 +503,7 @@
     "services_page": {
       "label": "Diensten",
       "title": "Wat ik voor je kan doen",
-      "intro": "Remote ondersteuning per project of per uur — zonder langlopende contracten. Richtprijzen staan per dienst, een exacte offerte krijg je binnen één werkdag.",
+      "intro": "Remote ondersteuning per project of per uur — zonder langlopende contracten. Prijs op maat, na een kort gesprek.",
       "phpLaravel": {
         "title": "PHP & Laravel ontwikkeling",
         "subtitle": "Ontwikkeling, onderhoud en reparaties voor websites en webapplicaties.",
@@ -516,30 +516,11 @@
           "Code-review en performance-verbeteringen",
           "Integraties met API's, betalingen en externe systemen"
         ],
-        "price_title": "Richtprijzen",
-        "prices": [
-          {
-            "label": "Kleine fix of bug",
-            "price": "$25–100"
-          },
-          {
-            "label": "Feature of module",
-            "price": "$100–300"
-          },
-          {
-            "label": "Groter project of maatwerk",
-            "price": "$300–400+"
-          },
-          {
-            "label": "Maandelijks onderhoud",
-            "price": "$75–300 / maand"
-          }
-        ],
-        "price_note": "Alle prijzen zijn richtprijzen. Je ontvangt altijd eerst een concrete offerte — akkoord vooraf, geen verrassingen achteraf.",
+        "price_note": "Prijs op maat. Je krijgt eerst een voorstel, zodat je weet waar je aan toe bent.",
         "cta": "Heb je een PHP- of Laravel-probleem?",
-        "cta_sub": "Beschrijf kort wat er speelt en je krijgt binnen één werkdag een concreet voorstel.",
+        "cta_sub": "Beschrijf kort wat er speelt en je krijgt binnen 24 uur op werkdagen een concreet voorstel.",
         "cta_button": "Vraag een voorstel aan",
-        "meta_description": "PHP en Laravel ontwikkeling en onderhoud: bugs, nieuwe modules, upgrades en integraties. Richtprijzen vanaf $25, remote.",
+        "meta_description": "PHP en Laravel ontwikkeling en onderhoud: bugs, nieuwe modules, upgrades en integraties. Prijs op maat na een kort gesprek.",
         "body_p1": "Een bug in je PHP- of Laravel-applicatie, een kapotte feature, of een API die niet meer werkt? Ik onderzoek het probleem, leg in duidelijke taal uit wat er mis is, en los het op — met 20+ jaar PHP-ervaring en hands-on Laravel- en TYPO3-werk.",
         "body_p2": "Wat ik oppak: bugfixes, foutafhandeling, database-issues, API-koppelingen, formulierproblemen, performance-issues en kleine nieuwe features op bestaande code.",
         "price_table": {
@@ -588,26 +569,11 @@
           "Docker-containers opzetten en beheren",
           "Back-ups en monitoring inrichten"
         ],
-        "price_title": "Richtprijzen",
-        "prices": [
-          {
-            "label": "Losse check of fix",
-            "price": "$30–150"
-          },
-          {
-            "label": "Migratie of herinrichting",
-            "price": "$150–400"
-          },
-          {
-            "label": "Maandelijks beheer",
-            "price": "$75–300 / maand"
-          }
-        ],
-        "price_note": "Alle prijzen zijn richtprijzen. Je ontvangt altijd eerst een concrete offerte — akkoord vooraf, geen verrassingen achteraf.",
+        "price_note": "Prijs op maat. Je krijgt eerst een voorstel, zodat je weet waar je aan toe bent.",
         "cta": "Loopt je server vast of is hij onveilig?",
-        "cta_sub": "Stuur me een korte beschrijving en je krijgt binnen één werkdag een plan van aanpak.",
+        "cta_sub": "Stuur me een korte beschrijving en je krijgt binnen 24 uur op werkdagen een plan van aanpak.",
         "cta_button": "Vraag een voorstel aan",
-        "meta_description": "Linux serverbeheer, migraties, security-hardening en Docker. Stabiele en veilige servers, remote beheerd. Vanaf $30.",
+        "meta_description": "Linux serverbeheer, migraties, security-hardening en Docker. Stabiele en veilige servers, remote beheerd. Prijs op maat na een kort gesprek.",
         "body_p1": "Server die vastloopt? SSL dat niet werkt, site plat, een Docker-container die zich misdraagt, of DNS verkeerd geconfigureerd? Ik diagnosticeer en fix Linux-serverproblemen op afstand — van snelle troubleshooting tot volledige migraties.",
         "body_p2": "Wat ik oppak: Apache/Nginx-configuratie, SSL/DNS-issues, Docker-troubleshooting, back-ups, security hardening en site-migraties.",
         "price_table": {
@@ -656,26 +622,11 @@
           "Bestaande workflows debuggen en verbeteren",
           "Documentatie en overdracht aan je eigen team"
         ],
-        "price_title": "Richtprijzen",
-        "prices": [
-          {
-            "label": "Simpele workflow",
-            "price": "$50–150"
-          },
-          {
-            "label": "Complexe workflow of integratie",
-            "price": "$150–250"
-          },
-          {
-            "label": "Maandelijks beheer en uitbreiding",
-            "price": "$75–300 / maand"
-          }
-        ],
-        "price_note": "Alle prijzen zijn richtprijzen. Je ontvangt altijd eerst een concrete offerte — akkoord vooraf, geen verrassingen achteraf.",
+        "price_note": "Prijs op maat. Je krijgt eerst een voorstel, zodat je weet waar je aan toe bent.",
         "cta": "Doe je werk handmatig in meerdere systemen?",
-        "cta_sub": "Vertel me welke handmatige stappen je doet en ik bouw er een workflow omheen.",
+        "cta_sub": "Vertel me welke handmatige stappen je doet en ik bouw er een workflow omheen. Reactie binnen 24 uur op werkdagen.",
         "cta_button": "Vraag een voorstel aan",
-        "meta_description": "n8n workflows en automatisering: formulieren, e-mail, databases en AI koppelen. Richtprijzen vanaf $50, remote.",
+        "meta_description": "n8n workflows en automatisering: formulieren, e-mail, databases en AI koppelen. Prijs op maat na een kort gesprek.",
         "body_p1": "Stop met handmatig data overtypen tussen je formulier, CRM, e-mail en spreadsheets. Ik bouw n8n-automatiseringen die je tools aan elkaar koppelen, zodat elke lead, order of taak automatisch doorstroomt — met meldingen zodat niets wordt gemist.",
         "body_p2": "Voorbeeld: \"Ik automatiseer je leadformulier zodat elke nieuwe lead automatisch wordt opgeslagen, gemeld en opgevolgd.\"",
         "price_table": {
@@ -710,7 +661,10 @@
               ]
             }
           ]
-        }
+        },
+        "pakket_label": "Meest gevraagd:",
+        "pakket_text": "Geen aanvraag meer kwijt. Website-koppeling + melding, vanaf € 499.",
+        "pakket_cta": "Bekijk het pakket"
       },
       "items": [
         {
@@ -1396,7 +1350,7 @@
     "services_page": {
       "label": "Services",
       "title": "What I can do for you",
-      "intro": "Remote support per project or per hour — without long-term contracts. Indicative prices per service; an exact quote within one business day.",
+      "intro": "Remote support per project or per hour — without long-term contracts. Custom pricing, after a short call.",
       "phpLaravel": {
         "title": "PHP & Laravel development",
         "subtitle": "Development, maintenance and repairs for websites and web applications.",
@@ -1409,30 +1363,11 @@
           "Code review and performance improvements",
           "Integrations with APIs, payments and external systems"
         ],
-        "price_title": "Indicative prices",
-        "prices": [
-          {
-            "label": "Small fix or bug",
-            "price": "$25–100"
-          },
-          {
-            "label": "Feature or module",
-            "price": "$100–300"
-          },
-          {
-            "label": "Larger project or custom work",
-            "price": "$300–400+"
-          },
-          {
-            "label": "Monthly maintenance",
-            "price": "$75–300 / month"
-          }
-        ],
-        "price_note": "All prices are indicative. You always receive a concrete quote first — approval upfront, no surprises afterwards.",
+        "price_note": "Custom pricing. You'll get a proposal first, so you know what to expect.",
         "cta": "Stuck on a PHP or Laravel problem?",
-        "cta_sub": "Briefly describe the issue and get a concrete proposal within one business day.",
+        "cta_sub": "Briefly describe the issue and get a concrete proposal within 24 hours on business days.",
         "cta_button": "Request a proposal",
-        "meta_description": "PHP and Laravel development and maintenance: bugs, new modules, upgrades and integrations. Indicative prices from $25, remote.",
+        "meta_description": "PHP and Laravel development and maintenance: bugs, new modules, upgrades and integrations. Custom price after a short call.",
         "body_p1": "Got a PHP or Laravel application with a bug, a broken feature, or an API that stopped working? I investigate the issue, explain what's wrong in plain terms, and fix it — with 20+ years of PHP experience and hands-on Laravel and TYPO3 work.",
         "body_p2": "What I handle: bug fixes, error debugging, database issues, API integrations, form fixes, performance issues, and small new features on existing codebases.",
         "price_table": {
@@ -1481,26 +1416,11 @@
           "Setting up and managing Docker containers",
           "Setting up backups and monitoring"
         ],
-        "price_title": "Indicative prices",
-        "prices": [
-          {
-            "label": "Single check or fix",
-            "price": "$30–150"
-          },
-          {
-            "label": "Migration or reorganisation",
-            "price": "$150–400"
-          },
-          {
-            "label": "Monthly administration",
-            "price": "$75–300 / month"
-          }
-        ],
-        "price_note": "All prices are indicative. You always receive a concrete quote first — approval upfront, no surprises afterwards.",
+        "price_note": "Custom pricing. You'll get a proposal first, so you know what to expect.",
         "cta": "Is your server stuck or insecure?",
-        "cta_sub": "Send me a short description and get a plan of action within one business day.",
+        "cta_sub": "Send me a short description and get a plan of action within 24 hours on business days.",
         "cta_button": "Request a proposal",
-        "meta_description": "Linux server administration, migrations, security hardening and Docker. Stable, secure servers managed remotely. From $30.",
+        "meta_description": "Linux server administration, migrations, security hardening and Docker. Stable, secure servers managed remotely. Custom price after a short call.",
         "body_p1": "Server acting up? SSL not working, site down, Docker container misbehaving, or DNS misconfigured? I remotely diagnose and fix Linux server issues — from quick troubleshooting to full migrations.",
         "body_p2": "What I handle: Apache/Nginx configuration, SSL/DNS issues, Docker troubleshooting, backups, security hardening, and site migrations.",
         "price_table": {
@@ -1549,26 +1469,11 @@
           "Debugging and improving existing workflows",
           "Documentation and handover to your own team"
         ],
-        "price_title": "Indicative prices",
-        "prices": [
-          {
-            "label": "Simple workflow",
-            "price": "$50–150"
-          },
-          {
-            "label": "Complex workflow or integration",
-            "price": "$150–250"
-          },
-          {
-            "label": "Monthly management and extension",
-            "price": "$75–300 / month"
-          }
-        ],
-        "price_note": "All prices are indicative. You always receive a concrete quote first — approval upfront, no surprises afterwards.",
+        "price_note": "Custom pricing. You'll get a proposal first, so you know what to expect.",
         "cta": "Doing manual work across multiple systems?",
-        "cta_sub": "Tell me which manual steps you do and I'll build a workflow around them.",
+        "cta_sub": "Tell me which manual steps you do and I'll build a workflow around them. Response within 24 hours on business days.",
         "cta_button": "Request a proposal",
-        "meta_description": "n8n workflows and automation: connect forms, email, databases and AI. Indicative prices from $50, remote.",
+        "meta_description": "n8n workflows and automation: connect forms, email, databases and AI. Custom price after a short call.",
         "body_p1": "Stop copying data by hand between your form, CRM, email and spreadsheets. I build n8n automations that connect your tools so every lead, order or task flows through automatically — with notifications so nothing gets missed.",
         "body_p2": "Example: \"I will automate your lead form so every new lead is automatically stored, notified and followed up.\"",
         "price_table": {
@@ -1603,7 +1508,10 @@
               ]
             }
           ]
-        }
+        },
+        "pakket_label": "Most requested:",
+        "pakket_text": "Never miss a lead again. Website connection + notification, from € 499.",
+        "pakket_cta": "View the package"
       },
       "items": [
         {
@@ -2289,7 +2197,7 @@
     "services_page": {
       "label": "Leistungen",
       "title": "Was ich für Sie tun kann",
-      "intro": "Remote-Unterstützung pro Projekt oder pro Stunde — ohne langfristige Verträge. Richtpreise pro Leistung; ein konkretes Angebot innerhalb eines Werktags.",
+      "intro": "Remote-Unterstützung pro Projekt oder pro Stunde — ohne langfristige Verträge. Preis auf Anfrage, nach einem kurzen Gespräch.",
       "phpLaravel": {
         "title": "PHP- & Laravel-Entwicklung",
         "subtitle": "Entwicklung, Wartung und Reparaturen für Websites und Webanwendungen.",
@@ -2302,30 +2210,11 @@
           "Code-Review und Performance-Verbesserungen",
           "Integrationen mit APIs, Zahlungen und externen Systemen"
         ],
-        "price_title": "Richtpreise",
-        "prices": [
-          {
-            "label": "Kleiner Fix oder Fehler",
-            "price": "$25–100"
-          },
-          {
-            "label": "Feature oder Modul",
-            "price": "$100–300"
-          },
-          {
-            "label": "Größeres Projekt oder Sonderanfertigung",
-            "price": "$300–400+"
-          },
-          {
-            "label": "Monatliche Wartung",
-            "price": "$75–300 / Monat"
-          }
-        ],
-        "price_note": "Alle Preise sind Richtpreise. Sie erhalten immer zuerst ein konkretes Angebot — Freigabe im Voraus, keine Überraschungen im Nachhinein.",
+        "price_note": "Preis auf Anfrage. Sie erhalten zuerst einen Vorschlag, damit Sie wissen, woran Sie sind.",
         "cta": "Hängen Sie bei einem PHP- oder Laravel-Problem fest?",
-        "cta_sub": "Beschreiben Sie kurz das Problem und Sie erhalten innerhalb eines Werktags einen konkreten Vorschlag.",
+        "cta_sub": "Beschreiben Sie kurz das Problem und Sie erhalten innerhalb von 24 Stunden an Werktagen einen konkreten Vorschlag.",
         "cta_button": "Angebot anfordern",
-        "meta_description": "PHP- und Laravel-Entwicklung und Wartung: Fehler, neue Module, Upgrades und Integrationen. Richtpreise ab $25, remote.",
+        "meta_description": "PHP- und Laravel-Entwicklung und Wartung: Fehler, neue Module, Upgrades und Integrationen. Preis auf Anfrage nach einem kurzen Gespräch.",
         "body_p1": "Ein Fehler in Ihrer PHP- oder Laravel-Anwendung, eine kaputte Funktion oder eine API, die nicht mehr funktioniert? Ich untersuche das Problem, erkläre in verständlicher Sprache, was falsch läuft, und löse es — mit über 20 Jahren PHP-Erfahrung und praktischer Arbeit mit Laravel und TYPO3.",
         "body_p2": "Was ich übernehme: Bugfixes, Fehlerbehandlung, Datenbankprobleme, API-Anbindungen, Formularprobleme, Performance-Probleme und kleine neue Features auf bestehendem Code.",
         "price_table": {
@@ -2374,26 +2263,11 @@
           "Docker-Container einrichten und verwalten",
           "Backups und Monitoring einrichten"
         ],
-        "price_title": "Richtpreise",
-        "prices": [
-          {
-            "label": "Einzelner Check oder Fix",
-            "price": "$30–150"
-          },
-          {
-            "label": "Migration oder Neuordnung",
-            "price": "$150–400"
-          },
-          {
-            "label": "Monatliche Verwaltung",
-            "price": "$75–300 / Monat"
-          }
-        ],
-        "price_note": "Alle Preise sind Richtpreise. Sie erhalten immer zuerst ein konkretes Angebot — Freigabe im Voraus, keine Überraschungen im Nachhinein.",
+        "price_note": "Preis auf Anfrage. Sie erhalten zuerst einen Vorschlag, damit Sie wissen, woran Sie sind.",
         "cta": "Ist Ihr Server festgefahren oder unsicher?",
-        "cta_sub": "Senden Sie mir eine kurze Beschreibung und Sie erhalten innerhalb eines Werktags einen Aktionsplan.",
+        "cta_sub": "Senden Sie mir eine kurze Beschreibung und Sie erhalten innerhalb von 24 Stunden an Werktagen einen Aktionsplan.",
         "cta_button": "Angebot anfordern",
-        "meta_description": "Linux-Serververwaltung, Migrationen, Security-Härtung und Docker. Stabile und sichere Server, remote verwaltet. Ab $30.",
+        "meta_description": "Linux-Serververwaltung, Migrationen, Security-Härtung und Docker. Stabile, sichere Server, remote verwaltet. Preis auf Anfrage nach einem kurzen Gespräch.",
         "body_p1": "Server hängt? SSL funktioniert nicht, Website ist down, ein Docker-Container benimmt sich daneben oder DNS ist falsch konfiguriert? Ich diagnostiziere und behebe Linux-Serverprobleme remote — von schnellem Troubleshooting bis zu vollständigen Migrationen.",
         "body_p2": "Was ich übernehme: Apache/Nginx-Konfiguration, SSL/DNS-Probleme, Docker-Troubleshooting, Backups, Security-Härtung und Website-Migrationen.",
         "price_table": {
@@ -2442,26 +2316,11 @@
           "Bestehende Workflows debuggen und verbessern",
           "Dokumentation und Übergabe an Ihr Team"
         ],
-        "price_title": "Richtpreise",
-        "prices": [
-          {
-            "label": "Einfacher Workflow",
-            "price": "$50–150"
-          },
-          {
-            "label": "Komplexer Workflow oder Integration",
-            "price": "$150–250"
-          },
-          {
-            "label": "Monatliche Verwaltung und Erweiterung",
-            "price": "$75–300 / Monat"
-          }
-        ],
-        "price_note": "Alle Preise sind Richtpreise. Sie erhalten immer zuerst ein konkretes Angebot — Freigabe im Voraus, keine Überraschungen im Nachhinein.",
+        "price_note": "Preis auf Anfrage. Sie erhalten zuerst einen Vorschlag, damit Sie wissen, woran Sie sind.",
         "cta": "Erledigen Sie manuelle Arbeit in mehreren Systemen?",
-        "cta_sub": "Erzählen Sie mir, welche manuellen Schritte Sie tun, und ich baue einen Workflow darum.",
+        "cta_sub": "Erzählen Sie mir, welche manuellen Schritte Sie tun, und ich baue einen Workflow darum. Antwort innerhalb von 24 Stunden an Werktagen.",
         "cta_button": "Angebot anfordern",
-        "meta_description": "n8n-Workflows und Automatisierung: Formulare, E-Mail, Datenbanken und KI verbinden. Richtpreise ab $50, remote.",
+        "meta_description": "n8n-Workflows und Automatisierung: Formulare, E-Mail, Datenbanken und KI verbinden. Preis auf Anfrage nach einem kurzen Gespräch.",
         "body_p1": "Schluss mit dem manuellen Übertragen von Daten zwischen Formular, CRM, E-Mail und Tabellenkalkulationen. Ich baue n8n-Automatisierungen, die Ihre Tools miteinander verbinden, sodass jeder Lead, jede Bestellung und jede Aufgabe automatisch durchläuft — mit Benachrichtigungen, damit nichts übersehen wird.",
         "body_p2": "Beispiel: \"Ich automatisiere Ihr Lead-Formular, sodass jeder neue Lead automatisch gespeichert, gemeldet und nachverfolgt wird.\"",
         "price_table": {
@@ -2496,7 +2355,10 @@
               ]
             }
           ]
-        }
+        },
+        "pakket_label": "Am häufigsten gefragt:",
+        "pakket_text": "Keine Anfrage mehr verpassen. Website-Verknüpfung + Benachrichtigung, ab 499 €.",
+        "pakket_cta": "Paket ansehen"
       },
       "items": [
         {

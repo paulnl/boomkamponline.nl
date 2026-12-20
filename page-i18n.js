@@ -257,7 +257,7 @@
 
   async function init() {
     try {
-      var resp = await fetch('/content.json?v=6');
+      var resp = await fetch('/content.json?v=7');
       if (!resp.ok) throw new Error('HTTP ' + resp.status);
       contentData = await resp.json();
       applyLanguage(detectLanguage());
