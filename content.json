@@ -2,9 +2,9 @@
   "nl": {
     "meta": {
       "title": "Geen aanvraag meer kwijt | Paul Boomkamp",
-      "description": "Ik koppel je website aan je klantenlijst en stuur je direct een melding op je telefoon. Vaste prijs, binnen een week klaar. BoomkampOnline.NL.",
+      "description": "Ik koppel je website aan je klantenlijst en stuur je direct een melding op je telefoon. Vast tarief na een kort gesprek, binnen een week klaar. BoomkampOnline.NL.",
       "ogtitle": "Geen aanvraag meer kwijt | Paul Boomkamp",
-      "ogdescription": "Ik koppel je website aan je klantenlijst en stuur je direct een melding op je telefoon. Vaste prijs, binnen een week klaar."
+      "ogdescription": "Ik koppel je website aan je klantenlijst en stuur je direct een melding op je telefoon. Vast tarief na een kort gesprek, binnen een week klaar."
     },
     "nav": {
       "diensten": "Diensten",
@@ -25,7 +25,7 @@
       "function": "Remote PHP, Laravel, Linux & Automation Support",
       "cta_button": "Technisch probleem? Vraag een gratis eerste beoordeling aan",
       "title": "Geen aanvraag meer kwijt.",
-      "subtitle": "Ik koppel je website aan je klantenlijst en stuur je direct een melding op je telefoon. Vaste prijs, binnen een week klaar.",
+      "subtitle": "Ik koppel je website aan je klantenlijst en stuur je direct een melding op je telefoon. Vast tarief na een kort gesprek, binnen een week klaar.",
       "cta_primary": "Stuur je probleem",
       "cta_secondary": "Bekijk hoe het werkt",
       "other_help_prefix": "Iets anders nodig?",
@@ -411,7 +411,8 @@
           "client": "MKB-bedrijf in de dienstverlening",
           "probleem": "Offertes en leadgegevens kwamen binnen via gemailde PDF's en handmatige invoer in Excel. Gegevens gingen verloren en de opvolging was traag.",
           "aanpak": "Ik bouwde een n8n-workflow achter het bestaande webformulier, beveiligd via Cloudflare. Elke inzending wordt gevalideerd, opgeslagen in een database en gekoppeld aan een bevestigingsmail en een follow-up-taak voor de verkoper.",
-          "resultaat": "Geen verloren leads meer. De opvolgtijd ging van gemiddeld twee dagen naar enkele uren, zonder extra softwarekosten."
+          "resultaat": "Geen verloren leads meer. De opvolgtijd ging van gemiddeld twee dagen naar enkele uren, zonder extra softwarekosten.",
+          "group": "klantwerk"
         },
         {
           "id": "laravel-shop",
@@ -419,7 +420,8 @@
           "client": "Online dienstverlener",
           "probleem": "Een Laravel-applicatie draaide op een verouderde versie met beveiligingsrisico's. Nieuwe wensen stapelden zich op, maar niemand durfde de code aan te raken.",
           "aanpak": "Ik heb de applicatie stap voor stap geüpdatet (met tests en back-ups per stap), de deployments gestandaardiseerd en daarna een nieuwe module opgeleverd voor de meest gevraagde functionaliteit.",
-          "resultaat": "Een actuele, veilige codebase en een werkende uitbreiding — zonder downtime en zonder dat het bedrijf op slot zat."
+          "resultaat": "Een actuele, veilige codebase en een werkende uitbreiding — zonder downtime en zonder dat het bedrijf op slot zat.",
+          "group": "klantwerk"
         },
         {
           "id": "linux-docker",
@@ -427,7 +429,8 @@
           "client": "Klein IT-bedrijf",
           "probleem": "Een oude server draaide meerdere diensten direct op het systeem: onoverzichtelijk, geen back-ups en bekende kwetsbaarheden open.",
           "aanpak": "Ik heb alle diensten omgezet naar Docker-containers met duidelijke configuratie, automatische back-ups ingericht, SSH-hardening toegepast en monitoring opgezet voor schijfruimte en uptime.",
-          "resultaat": "Een overzichtelijke en herbouwbare server, automatische back-ups die ook getest worden, en meldingen voordat iets uitvalt."
+          "resultaat": "Een overzichtelijke en herbouwbare server, automatische back-ups die ook getest worden, en meldingen voordat iets uitvalt.",
+          "group": "klantwerk"
         },
         {
           "id": "webform-demo",
@@ -435,7 +438,8 @@
           "client": "Proof-of-concept voor een klant",
           "probleem": "Klanten wilden zien hoe een webformulier zonder handmatig werk de rest van het proces kon starten: opslaan, bevestigen en opvolgen.",
           "aanpak": "Ik bouwde een complete demo-omgeving: statisch formulier als front-end, n8n als werkflow-motor, een database voor de inzendingen en e-mailstappen voor bevestiging en interne melding.",
-          "resultaat": "Een werkende referentie-omgeving in één dag, die later ook daadwerkelijk als basis voor de productie-workflow is gebruikt."
+          "resultaat": "Een werkende referentie-omgeving in één dag, die later ook daadwerkelijk als basis voor de productie-workflow is gebruikt.",
+          "group": "klantwerk"
         },
         {
           "id": "kunstgras-landing",
@@ -443,7 +447,8 @@
           "client": "Kieskunstgras.nl",
           "probleem": "De bestaande website was te zwaar en laadde te langzaam. Leads uit het contactformulier moesten bovendien handmatig worden overgenomen.",
           "aanpak": "Een lichte, volledig HTML/CSS-landingspagina gebouwd, geoptimaliseerd voor snelle laadtijd — geen zware frameworks. De formulieren leveren automatisch een e-mail af en worden gelogd in Notion.",
-          "resultaat": "Een razendsnelle landingspagina met een doorzoekbaar overzicht van elke lead in Notion — zonder handwerk."
+          "resultaat": "Een razendsnelle landingspagina met een doorzoekbaar overzicht van elke lead in Notion — zonder handwerk.",
+          "group": "klantwerk"
         },
         {
           "id": "schuco-varianto",
@@ -451,23 +456,26 @@
           "client": "Schuco-Varianto.nl",
           "probleem": "Een niche-verzamelaarsgemeenschap had een centrale plek nodig voor geschiedenis, identificatiegidsen en een groeiende modelcatalogus.",
           "aanpak": "Een complete TYPO3-website gebouwd met gestructureerd contentbeheer, zodat de klant de catalogus zelfstandig kan uitbreiden.",
-          "resultaat": "Een beheersbare community-site die de klant zelf actueel houdt — zonder tussenkomst van een ontwikkelaar."
+          "resultaat": "Een beheersbare community-site die de klant zelf actueel houdt — zonder tussenkomst van een ontwikkelaar.",
+          "group": "klantwerk"
         },
         {
           "id": "nexum-netwerk",
           "title": "Nexum netwerk register",
-          "client": "Eigen project — prijsklasse geeft aan wat vergelijkbaar klantwerk zou kosten.",
+          "client": "Eigen project",
           "probleem": "Netwerkdocumentatie verspreid over meerdere spreadsheets: hardware, netwerken, VLAN's en onderlinge verbindingen stonden niet op één plek.",
           "aanpak": "Een webtool ontworpen en gebouwd voor het bijhouden van hardware, netwerken, VLAN's en verbindingen — multi-tenant, met een duidelijk dashboard en API-toegang.",
-          "resultaat": "Alle netwerkdocumentatie op één plek, doorzoekbaar en via API ontsloten — geen verspreide spreadsheets meer."
+          "resultaat": "Alle netwerkdocumentatie op één plek, doorzoekbaar en via API ontsloten — geen verspreide spreadsheets meer.",
+          "group": "eigen"
         },
         {
           "id": "switchboard",
           "title": "Switchboard multitool",
-          "client": "Eigen project — prijsklasse geeft aan wat vergelijkbaar klantwerk zou kosten.",
+          "client": "Eigen project",
           "probleem": "AI-agents, MCP-servers, Kanban-workflows en geautomatiseerde taken draaiden verspreid over losse omgevingen, zonder centraal beheer.",
           "aanpak": "Een multitool gebouwd voor het beheren van AI-agents, MCP-servers, Kanban-workflows en geautomatiseerde taken — alles vanuit één Docker-container.",
-          "resultaat": "End-to-end automatiseringsdenken in de praktijk: van infrastructuur tot workflow-orchestratie vanuit één beheeromgeving."
+          "resultaat": "End-to-end automatiseringsdenken in de praktijk: van infrastructuur tot workflow-orchestratie vanuit één beheeromgeving.",
+          "group": "eigen"
         },
         {
           "id": "papertrader",
@@ -475,7 +483,8 @@
           "client": "PaperTrader",
           "probleem": "Leren beleggen zonder risico is lastig: oefenen met echt geld is kostbaar, en simulaties zonder live data zijn weinig realistisch.",
           "aanpak": "Een risicovrije aandelensimulator gebouwd met echte, live marktdata maar virtueel geld — met zowel een handmatige als een geautomatiseerde 'agent'-modus.",
-          "resultaat": "Gebruikers kunnen hun eigen beslissingen naast een geautomatiseerde strategie leggen — veilig leren, zonder risico."
+          "resultaat": "Gebruikers kunnen hun eigen beslissingen naast een geautomatiseerde strategie leggen — veilig leren, zonder risico.",
+          "group": "klantwerk"
         },
         {
           "id": "wizzo-wereld",
@@ -483,15 +492,17 @@
           "client": "Wizzo Wereld",
           "probleem": "Een leerplatform voor jonge kinderen dat speels is én privacyvriendelijk: geen accounts, geen persoonsgegevens.",
           "aanpak": "Een speels, retro-stijl leerplatform gebouwd: klokkijken, optellen/aftrekken, tafels en aardrijkskunde via korte interactieve spelletjes. Privacy als kernvereiste — een kind kiest alleen een naam, wachtwoord en lievelingsdier, meer wordt niet opgeslagen.",
-          "resultaat": "Een veilige, speelse leeromgeving waarin geen persoonsgegevens worden opgeslagen."
+          "resultaat": "Een veilige, speelse leeromgeving waarin geen persoonsgegevens worden opgeslagen.",
+          "group": "klantwerk"
         },
         {
           "id": "n8n-monitoring-agent",
           "title": "N8N AI Agent for Automated Server Monitoring",
-          "client": "Eigen project — prijsklasse geeft aan wat vergelijkbaar klantwerk zou kosten.",
+          "client": "Eigen project",
           "probleem": "Website-storingen werden pas laat ontdekt en elke storing moest handmatig worden onderzocht op de server.",
           "aanpak": "Een autonome n8n-agent gebouwd die website-uptime bewaakt. Bij een storing logt de agent via SSH in op de server, onderzoekt host en Docker-containers en stuurt een Telegram-melding met de bevindingen — met een menselijke goedkeuringsstap voordat een fix automatisch wordt toegepast.",
-          "resultaat": "Storingen worden snel ontdekt én onderzocht; fixes worden alleen toegepast na menselijke goedkeuring."
+          "resultaat": "Storingen worden snel ontdekt én onderzocht; fixes worden alleen toegepast na menselijke goedkeuring.",
+          "group": "eigen"
         }
       ],
       "labels": {
@@ -499,7 +510,11 @@
         "aanpak": "Aanpak",
         "resultaat": "Resultaat"
       },
-      "meta_description": "Case studies: websites, servers en automatisering opgelost — n8n, Laravel, Linux/Docker. Elke case in probleem, aanpak en resultaat."
+      "meta_description": "Case studies: websites, servers en automatisering opgelost — n8n, Laravel, Linux/Docker. Elke case in probleem, aanpak en resultaat.",
+      "group_titles": {
+        "klantwerk": "Klantwerk",
+        "eigen": "Eigen projecten"
+      }
     },
     "services_page": {
       "label": "Diensten",
@@ -846,9 +861,9 @@
   "en": {
     "meta": {
       "title": "Never miss a lead again | Paul Boomkamp",
-      "description": "I connect your website to your customer list and send you an instant notification on your phone. Fixed price, ready within a week.",
+      "description": "I connect your website to your customer list and send you an instant notification on your phone. Fixed rate after a short call, ready within a week.",
       "ogtitle": "Never miss a lead again | Paul Boomkamp",
-      "ogdescription": "I connect your website to your customer list and send you an instant notification on your phone. Fixed price, ready within a week."
+      "ogdescription": "I connect your website to your customer list and send you an instant notification on your phone. Fixed rate after a short call, ready within a week."
     },
     "nav": {
       "diensten": "Services",
@@ -869,7 +884,7 @@
       "function": "Remote PHP, Laravel, Linux & Automation Support",
       "cta_button": "Got a technical problem? Get a free initial assessment",
       "title": "Never miss a lead again.",
-      "subtitle": "I connect your website to your customer list and send you an instant notification on your phone. Fixed price, ready within a week.",
+      "subtitle": "I connect your website to your customer list and send you an instant notification on your phone. Fixed rate after a short call, ready within a week.",
       "cta_primary": "Send your issue",
       "cta_secondary": "See how it works",
       "other_help_prefix": "Need something else?",
@@ -1255,7 +1270,8 @@
           "client": "SME in business services",
           "probleem": "Quotes and lead data arrived via emailed PDFs and manual entry into Excel. Data got lost and follow-up was slow.",
           "aanpak": "I built an n8n workflow behind the existing web form, secured via Cloudflare. Every submission is validated, stored in a database and linked to a confirmation email and a follow-up task for the salesperson.",
-          "resultaat": "No more lost leads. Follow-up time dropped from two days on average to a few hours, without extra software costs."
+          "resultaat": "No more lost leads. Follow-up time dropped from two days on average to a few hours, without extra software costs.",
+          "group": "klantwerk"
         },
         {
           "id": "laravel-shop",
@@ -1263,7 +1279,8 @@
           "client": "Online service provider",
           "probleem": "A Laravel application ran on an outdated version with security risks. New requests piled up, but nobody dared touch the code.",
           "aanpak": "I updated the application step by step (with tests and backups at every step), standardised deployments, and then delivered a new module for the most requested functionality.",
-          "resultaat": "An up-to-date, secure codebase and a working extension — without downtime and without blocking the business."
+          "resultaat": "An up-to-date, secure codebase and a working extension — without downtime and without blocking the business.",
+          "group": "klantwerk"
         },
         {
           "id": "linux-docker",
@@ -1271,7 +1288,8 @@
           "client": "Small IT company",
           "probleem": "An old server ran multiple services directly on the system: unclear, no backups and known vulnerabilities left open.",
           "aanpak": "I converted all services to Docker containers with clear configuration, set up automated backups, applied SSH hardening and added monitoring for disk space and uptime.",
-          "resultaat": "A clear, rebuildable server, automated backups that are also tested, and alerts before something goes down."
+          "resultaat": "A clear, rebuildable server, automated backups that are also tested, and alerts before something goes down.",
+          "group": "klantwerk"
         },
         {
           "id": "webform-demo",
@@ -1279,7 +1297,8 @@
           "client": "Proof of concept for a client",
           "probleem": "Clients wanted to see how a web form could start the rest of the process without manual work: storing, confirming and following up.",
           "aanpak": "I built a complete demo environment: a static form as front end, n8n as workflow engine, a database for submissions and email steps for confirmation and internal notification.",
-          "resultaat": "A working reference environment in one day, which was later actually used as the basis for the production workflow."
+          "resultaat": "A working reference environment in one day, which was later actually used as the basis for the production workflow.",
+          "group": "klantwerk"
         },
         {
           "id": "kunstgras-landing",
@@ -1287,7 +1306,8 @@
           "client": "Kieskunstgras.nl",
           "probleem": "The existing website was too heavy and loaded too slowly. Leads from the contact form also had to be copied over manually.",
           "aanpak": "Built a lightweight, pure HTML/CSS landing page optimised for fast loading — no heavy frameworks. Forms are automatically delivered by email and logged in Notion.",
-          "resultaat": "A fast-loading landing page with a searchable overview of every lead in Notion — no manual work."
+          "resultaat": "A fast-loading landing page with a searchable overview of every lead in Notion — no manual work.",
+          "group": "klantwerk"
         },
         {
           "id": "schuco-varianto",
@@ -1295,23 +1315,26 @@
           "client": "Schuco-Varianto.nl",
           "probleem": "A niche collector community needed one central place for history, identification guides and a growing model catalogue.",
           "aanpak": "Built a complete TYPO3 website with structured content management, so the client can expand the catalogue themselves.",
-          "resultaat": "A manageable community site that the client keeps up to date independently — without involving a developer."
+          "resultaat": "A manageable community site that the client keeps up to date independently — without involving a developer.",
+          "group": "klantwerk"
         },
         {
           "id": "nexum-netwerk",
           "title": "Nexum — Self-Built Network Documentation Tool",
-          "client": "Own project — the price range indicates what comparable client work would cost.",
+          "client": "Own project",
           "probleem": "Network documentation scattered across multiple spreadsheets: hardware, networks, VLANs and connections were not in one place.",
           "aanpak": "Designed and built a web tool for tracking hardware, networks, VLANs and connections — multi-tenant, with a clear dashboard and API access.",
-          "resultaat": "All network documentation in one place, searchable and accessible via API — no more scattered spreadsheets."
+          "resultaat": "All network documentation in one place, searchable and accessible via API — no more scattered spreadsheets.",
+          "group": "eigen"
         },
         {
           "id": "switchboard",
           "title": "Switchboard — Docker Automation & Ops Dashboard",
-          "client": "Own project — the price range indicates what comparable client work would cost.",
+          "client": "Own project",
           "probleem": "AI agents, MCP servers, Kanban workflows and automated tasks ran scattered across separate environments, with no central management.",
           "aanpak": "Built a multi-tool for managing AI agents, MCP servers, Kanban workflows and automated tasks — all from a single Docker container.",
-          "resultaat": "End-to-end automation thinking in practice: from infrastructure to workflow orchestration from one management environment."
+          "resultaat": "End-to-end automation thinking in practice: from infrastructure to workflow orchestration from one management environment.",
+          "group": "eigen"
         },
         {
           "id": "papertrader",
@@ -1319,7 +1342,8 @@
           "client": "PaperTrader",
           "probleem": "Learning to trade without risk is hard: practising with real money is expensive, and simulations without live data are unrealistic.",
           "aanpak": "Built a risk-free stock simulator with real, live market data but virtual money — with both a manual and an automated 'agent' mode.",
-          "resultaat": "Users can compare their own decisions against an automated strategy — safe learning, without risk."
+          "resultaat": "Users can compare their own decisions against an automated strategy — safe learning, without risk.",
+          "group": "klantwerk"
         },
         {
           "id": "wizzo-wereld",
@@ -1327,15 +1351,17 @@
           "client": "Wizzo Wereld",
           "probleem": "A learning platform for young children that is playful and privacy-friendly: no accounts, no personal data.",
           "aanpak": "Built a playful, retro-style learning platform: telling time, adding/subtracting, multiplication tables and geography through short interactive games. Privacy as a core requirement — a child only picks a name, password and favourite animal; nothing else is stored.",
-          "resultaat": "A safe, playful learning environment that stores no personal data."
+          "resultaat": "A safe, playful learning environment that stores no personal data.",
+          "group": "klantwerk"
         },
         {
           "id": "n8n-monitoring-agent",
           "title": "N8N AI Agent for Automated Server Monitoring",
-          "client": "Own project — the price range indicates what comparable client work would cost.",
+          "client": "Own project",
           "probleem": "Website outages were discovered late, and every incident had to be investigated manually on the server.",
           "aanpak": "Built an autonomous n8n agent that monitors website uptime. When a site goes down, the agent logs into the server via SSH, investigates host and Docker containers, and sends a Telegram notification with findings — with a human approval step before a fix is applied automatically.",
-          "resultaat": "Outages are detected and investigated quickly; fixes are only applied after human approval."
+          "resultaat": "Outages are detected and investigated quickly; fixes are only applied after human approval.",
+          "group": "eigen"
         }
       ],
       "labels": {
@@ -1343,7 +1369,11 @@
         "aanpak": "Approach",
         "resultaat": "Result"
       },
-      "meta_description": "Case studies: websites, servers and automation solved — n8n, Laravel, Linux/Docker. Each case in problem, approach and result."
+      "meta_description": "Case studies: websites, servers and automation solved — n8n, Laravel, Linux/Docker. Each case in problem, approach and result.",
+      "group_titles": {
+        "klantwerk": "Client work",
+        "eigen": "Own projects"
+      }
     },
     "services_page": {
       "label": "Services",
@@ -1690,9 +1720,9 @@
   "de": {
     "meta": {
       "title": "Keine Anfrage mehr verpassen | Paul Boomkamp",
-      "description": "Ich verbinde Ihre Website mit Ihrer Kundenliste und sende Ihnen sofort eine Benachrichtigung auf Ihr Handy. Fester Preis, innerhalb einer Woche fertig.",
+      "description": "Ich verbinde Ihre Website mit Ihrer Kundenliste und sende Ihnen sofort eine Benachrichtigung auf Ihr Handy. Fester Tarif nach einem kurzen Gespräch, innerhalb einer Woche fertig.",
       "ogtitle": "Keine Anfrage mehr verpassen | Paul Boomkamp",
-      "ogdescription": "Ich verbinde Ihre Website mit Ihrer Kundenliste und sende Ihnen sofort eine Benachrichtigung auf Ihr Handy. Fester Preis, innerhalb einer Woche fertig."
+      "ogdescription": "Ich verbinde Ihre Website mit Ihrer Kundenliste und sende Ihnen sofort eine Benachrichtigung auf Ihr Handy. Fester Tarif nach einem kurzen Gespräch, innerhalb einer Woche fertig."
     },
     "nav": {
       "diensten": "Leistungen",
@@ -1713,7 +1743,7 @@
       "function": "Remote PHP-, Laravel-, Linux- & Automatisierungs-Support",
       "cta_button": "Technisches Problem? Kostenlose Ersteinschätzung anfordern",
       "title": "Keine Anfrage mehr verpassen.",
-      "subtitle": "Ich verbinde Ihre Website mit Ihrer Kundenliste und sende Ihnen sofort eine Benachrichtigung auf Ihr Handy. Fester Preis, innerhalb einer Woche fertig.",
+      "subtitle": "Ich verbinde Ihre Website mit Ihrer Kundenliste und sende Ihnen sofort eine Benachrichtigung auf Ihr Handy. Fester Tarif nach einem kurzen Gespräch, innerhalb einer Woche fertig.",
       "cta_primary": "Problem schicken",
       "cta_secondary": "So funktioniert's",
       "other_help_prefix": "Brauchen Sie etwas anderes?",
@@ -2099,7 +2129,8 @@
           "client": "KMU im Dienstleistungsbereich",
           "probleem": "Angebote und Lead-Daten kamen per E-Mail-PDF und manueller Eingabe in Excel. Daten gingen verloren und die Nachverfolgung war langsam.",
           "aanpak": "Ich habe einen n8n-Workflow hinter dem bestehenden Webformular gebaut, abgesichert über Cloudflare. Jede Einreichung wird validiert, in einer Datenbank gespeichert und mit einer Bestätigungsmail und einer Folgeaufgabe für den Verkäufer verknüpft.",
-          "resultaat": "Keine verlorenen Leads mehr. Die Reaktionszeit sank von durchschnittlich zwei Tagen auf wenige Stunden — ohne zusätzliche Softwarekosten."
+          "resultaat": "Keine verlorenen Leads mehr. Die Reaktionszeit sank von durchschnittlich zwei Tagen auf wenige Stunden — ohne zusätzliche Softwarekosten.",
+          "group": "klantwerk"
         },
         {
           "id": "laravel-shop",
@@ -2107,7 +2138,8 @@
           "client": "Online-Dienstleister",
           "probleem": "Eine Laravel-Anwendung lief auf einer veralteten Version mit Sicherheitsrisiken. Neue Wünsche stapelten sich, aber niemand traute sich an den Code.",
           "aanpak": "Ich habe die Anwendung Schritt für Schritt aktualisiert (mit Tests und Backups pro Schritt), die Deployments standardisiert und anschließend ein neues Modul für die meistgefragte Funktion geliefert.",
-          "resultaat": "Eine aktuelle, sichere Codebasis und eine funktionierende Erweiterung — ohne Ausfallzeit und ohne den Betrieb zu blockieren."
+          "resultaat": "Eine aktuelle, sichere Codebasis und eine funktionierende Erweiterung — ohne Ausfallzeit und ohne den Betrieb zu blockieren.",
+          "group": "klantwerk"
         },
         {
           "id": "linux-docker",
@@ -2115,7 +2147,8 @@
           "client": "Kleines IT-Unternehmen",
           "probleem": "Ein alter Server lief mit mehreren Diensten direkt im System: unübersichtlich, keine Backups und bekannte Schwachstellen offen.",
           "aanpak": "Ich habe alle Dienste in Docker-Container mit klarer Konfiguration überführt, automatische Backups eingerichtet, SSH-Härtung angewendet und Monitoring für Speicherplatz und Uptime aufgebaut.",
-          "resultaat": "Ein übersichtlicher, wiederaufbaubarer Server, automatische und getestete Backups und Warnungen vor Ausfällen."
+          "resultaat": "Ein übersichtlicher, wiederaufbaubarer Server, automatische und getestete Backups und Warnungen vor Ausfällen.",
+          "group": "klantwerk"
         },
         {
           "id": "webform-demo",
@@ -2123,7 +2156,8 @@
           "client": "Proof of Concept für einen Kunden",
           "probleem": "Kunden wollten sehen, wie ein Webformular ohne manuelle Arbeit den restlichen Prozess starten kann: Speichern, Bestätigen und Nachverfolgen.",
           "aanpak": "Ich habe eine komplette Demo-Umgebung gebaut: statisches Formular als Frontend, n8n als Workflow-Engine, eine Datenbank für Einreichungen und E-Mail-Schritte für Bestätigung und interne Meldung.",
-          "resultaat": "Eine funktionierende Referenzumgebung in einem Tag, die später tatsächlich als Basis für den Produktions-Workflow verwendet wurde."
+          "resultaat": "Eine funktionierende Referenzumgebung in einem Tag, die später tatsächlich als Basis für den Produktions-Workflow verwendet wurde.",
+          "group": "klantwerk"
         },
         {
           "id": "kunstgras-landing",
@@ -2131,7 +2165,8 @@
           "client": "Kieskunstgras.nl",
           "probleem": "Die bestehende Website war zu schwer und lud zu langsam. Leads aus dem Kontaktformular mussten zudem manuell übernommen werden.",
           "aanpak": "Eine leichte, komplett HTML/CSS-basierte Landingpage gebaut, optimiert für schnelle Ladezeiten — keine schweren Frameworks. Die Formulare werden automatisch per E-Mail zugestellt und in Notion protokolliert.",
-          "resultaat": "Eine schnelle Landingpage mit durchsuchbarer Übersicht jedes Leads in Notion — ganz ohne Handarbeit."
+          "resultaat": "Eine schnelle Landingpage mit durchsuchbarer Übersicht jedes Leads in Notion — ganz ohne Handarbeit.",
+          "group": "klantwerk"
         },
         {
           "id": "schuco-varianto",
@@ -2139,23 +2174,26 @@
           "client": "Schuco-Varianto.nl",
           "probleem": "Eine Nischen-Sammler-Community brauchte einen zentralen Ort für Geschichte, Bestimmungsguides und einen wachsenden Modellkatalog.",
           "aanpak": "Eine komplette TYPO3-Website mit strukturiertem Content-Management gebaut, damit der Kunde den Katalog selbst erweitern kann.",
-          "resultaat": "Eine pflegbare Community-Seite, die der Kunde eigenständig aktuell hält — ohne Entwickler."
+          "resultaat": "Eine pflegbare Community-Seite, die der Kunde eigenständig aktuell hält — ohne Entwickler.",
+          "group": "klantwerk"
         },
         {
           "id": "nexum-netwerk",
           "title": "Nexum — selbst gebautes Netzwerk-Dokumentationstool",
-          "client": "Eigenprojekt — die Preisspanne zeigt, was vergelijkbare Kundenarbeit kosten würde.",
+          "client": "Eigenprojekt",
           "probleem": "Netzwerkdokumentation verteilt auf mehrere Tabellenkalkulationen: Hardware, Netzwerke, VLANs und Verbindungen waren nicht an einem Ort.",
           "aanpak": "Ein Webtool entworfen und gebaut zur Pflege von Hardware, Netzwerken, VLANs und Verbindungen — multi-tenant, mit übersichtlichem Dashboard und API-Zugriff.",
-          "resultaat": "Die gesamte Netzwerkdokumentation an einem Ort, durchsuchbar und per API zugänglich — keine verstreuten Tabellen mehr."
+          "resultaat": "Die gesamte Netzwerkdokumentation an einem Ort, durchsuchbar und per API zugänglich — keine verstreuten Tabellen mehr.",
+          "group": "eigen"
         },
         {
           "id": "switchboard",
           "title": "Switchboard — Docker-Automatisierung & Ops-Dashboard",
-          "client": "Eigenprojekt — die Preisspanne zeigt, was vergelijkbare Kundenarbeit kosten würde.",
+          "client": "Eigenprojekt",
           "probleem": "KI-Agenten, MCP-Server, Kanban-Workflows und automatisierte Aufgaben liefen verstreut über separate Umgebungen — ohne zentrale Verwaltung.",
           "aanpak": "Ein Multitool gebaut zur Verwaltung von KI-Agenten, MCP-Servern, Kanban-Workflows und automatisierten Aufgaben — alles aus einem Docker-Container.",
-          "resultaat": "End-to-end-Automatisierung in der Praxis: von der Infrastruktur bis zur Workflow-Orchestrierung aus einer Verwaltungsumgebung."
+          "resultaat": "End-to-end-Automatisierung in der Praxis: von der Infrastruktur bis zur Workflow-Orchestrierung aus einer Verwaltungsumgebung.",
+          "group": "eigen"
         },
         {
           "id": "papertrader",
@@ -2163,7 +2201,8 @@
           "client": "PaperTrader",
           "probleem": "Risikofrei das Investieren zu lernen ist schwierig: Üben mit echtem Geld ist teuer, und Simulationen ohne Live-Daten sind unrealistisch.",
           "aanpak": "Eine risikofreie Aktiensimulation mit echten Live-Marktdaten, aber virtuellem Geld gebaut — mit manuellem und automatisiertem 'Agent'-Modus.",
-          "resultaat": "Nutzer können eigene Entscheidungen mit einer automatisierten Strategie vergleichen — sicheres Lernen ohne Risiko."
+          "resultaat": "Nutzer können eigene Entscheidungen mit einer automatisierten Strategie vergleichen — sicheres Lernen ohne Risiko.",
+          "group": "klantwerk"
         },
         {
           "id": "wizzo-wereld",
@@ -2171,15 +2210,17 @@
           "client": "Wizzo Wereld",
           "probleem": "Eine Lernplattform für junge Kinder, die spielerisch und datenschutzfreundlich ist: keine Konten, keine personenbezogenen Daten.",
           "aanpak": "Eine verspielte Lernplattform im Retro-Stil gebaut: Uhrzeit lesen, Addieren/Subtrahieren, Einmaleins und Geografie über kurze interaktive Spiele. Datenschutz als Kernanforderung — ein Kind wählt nur Name, Passwort und Lieblingstier; mehr wird nicht gespeichert.",
-          "resultaat": "Eine sichere, spielerische Lernumgebung, die keine personenbezogenen Daten speichert."
+          "resultaat": "Eine sichere, spielerische Lernumgebung, die keine personenbezogenen Daten speichert.",
+          "group": "klantwerk"
         },
         {
           "id": "n8n-monitoring-agent",
           "title": "N8N-KI-Agent für automatisiertes Server-Monitoring",
-          "client": "Eigenprojekt — die Preisspanne zeigt, was vergelijkbare Kundenarbeit kosten würde.",
+          "client": "Eigenprojekt",
           "probleem": "Website-Ausfälle wurden erst spät erkannt und jeder Vorfall musste manuell auf dem Server untersucht werden.",
           "aanpak": "Ein autonomer n8n-Agent gebaut, der die Website-Verfügbarkeit überwacht. Bei einem Ausfall loggt sich der Agent per SSH auf dem Server ein, untersucht Host und Docker-Container und sendet eine Telegram-Benachrichtigung mit den Ergebnissen — mit einem menschlichen Freigabeschritt, bevor ein Fix automatisch angewendet wird.",
-          "resultaat": "Ausfälle werden schnell erkannt und untersucht; Fixes werden nur nach menschlicher Freigabe angewendet."
+          "resultaat": "Ausfälle werden schnell erkannt und untersucht; Fixes werden nur nach menschlicher Freigabe angewendet.",
+          "group": "eigen"
         }
       ],
       "labels": {
@@ -2187,7 +2228,11 @@
         "aanpak": "Vorgehen",
         "resultaat": "Ergebnis"
       },
-      "meta_description": "Fallbeispiele: Websites, Server und Automatisierung gelöst — n8n, Laravel, Linux/Docker. Jeder Fall in Problem, Vorgehen und Ergebnis."
+      "meta_description": "Fallbeispiele: Websites, Server und Automatisierung gelöst — n8n, Laravel, Linux/Docker. Jeder Fall in Problem, Vorgehen und Ergebnis.",
+      "group_titles": {
+        "klantwerk": "Kundenprojekte",
+        "eigen": "Eigene Projekte"
+      }
     },
     "services_page": {
       "label": "Leistungen",

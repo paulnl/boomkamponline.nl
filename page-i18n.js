@@ -74,8 +74,10 @@
       var cases = getNested(t, key);
       if (!cases || !Array.isArray(cases)) return;
       var labels = getNested(t, 'work_page.labels') || {};
+      var groupTitles = getNested(t, 'work_page.group_titles') || { klantwerk: 'Klantwerk', eigen: 'Eigen projecten' };
       var werkItems = (t.werk && t.werk.items) || [];
-      el.innerHTML = cases.map(function (c) {
+
+      function renderCase(c) {
         var tagMatch = werkItems.filter(function (w) { return w.id === c.id; });
         var tag = tagMatch.length ? tagMatch[0].tag : '';
         return '<article class="case-card">' +
@@ -86,6 +88,25 @@
           '<div class="case-block"><h3>' + labels.aanpak + '</h3><p>' + c.aanpak + '</p></div>' +
           '<div class="case-block case-result"><h3>' + labels.resultaat + '</h3><p>' + c.resultaat + '</p></div>' +
           '</article>';
+      }
+
+      var hasGroups = cases.some(function (c) { return c.group; });
+      if (!hasGroups) {
+        el.innerHTML = cases.map(renderCase).join('');
+        return;
+      }
+
+      var groups = [
+        { key: 'klantwerk', title: groupTitles.klantwerk },
+        { key: 'eigen', title: groupTitles.eigen }
+      ];
+      el.innerHTML = groups.map(function (g) {
+        var items = cases.filter(function (c) { return (c.group || 'klantwerk') === g.key; });
+        if (!items.length) return '';
+        return '<section class="work-group" aria-labelledby="work-group-' + g.key + '">' +
+          '<h2 class="work-group-title" id="work-group-' + g.key + '">' + g.title + '</h2>' +
+          items.map(renderCase).join('') +
+          '</section>';
       }).join('');
     });
 
@@ -257,7 +278,7 @@
 
   async function init() {
     try {
-      var resp = await fetch('/content.json?v=8');
+      var resp = await fetch('/content.json?v=9');
       if (!resp.ok) throw new Error('HTTP ' + resp.status);
       contentData = await resp.json();
       applyLanguage(detectLanguage());

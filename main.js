@@ -23,7 +23,7 @@
   // =====================================================================
   async function init() {
     try {
-      var resp = await fetch('/content.json?v=8');
+      var resp = await fetch('/content.json?v=9');
       if (!resp.ok) throw new Error('HTTP ' + resp.status);
       contentData = await resp.json();
       window.__contentData = contentData;
