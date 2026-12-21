@@ -1,3 +1,8 @@
+---
+layout: null
+lang: nl
+permalink: /work/
+---
 <!DOCTYPE html>
 <html lang="nl" data-current-lang="nl">
 <head>
@@ -84,6 +89,7 @@
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
+    section[id], [id="contact"], [id="diensten"], [id="aanpak"], [id="referenties"], [id="over-mij"] { scroll-margin-top: 88px; }
     body {
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
       background: #fff;
@@ -237,43 +243,64 @@
     .cta-btn:hover { background: #e05e00; color: #fff; text-decoration: none; }
 
     /* Footer (compact) */
-    .footer {
-      border-top: 1px solid #eee;
-      padding: 32px 0;
-      text-align: center;
-      color: #999;
-      font-size: 0.875rem;
-    }
-    .footer .tagline { color: #666; margin-bottom: 4px; }
+    .hamburger { display: none; flex-direction: column; justify-content: center; align-items: center; gap: 5px; width: 44px; height: 44px; background: #fff; border: 2px solid #1A1A2E; border-radius: 10px; cursor: pointer; padding: 10px; z-index: 1001; margin-left: 16px; transition: background 0.2s, border-color 0.2s, transform 0.2s; }
+    .hamburger span { display: block; width: 20px; height: 2px; background: #1A1A2E; border-radius: 2px; transition: all 0.3s ease; transform-origin: center; }
+    .hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .hamburger.open span:nth-child(2) { opacity: 0; transform: scaleX(0); }
+    .hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+    .lang-switcher--mobile { display: none; }
+
+    .footer { background: #F5F5F5; padding: 48px 0 32px; border-top: 1px solid #e5e5e5; }
+    .footer-inner { display: flex; flex-direction: column; gap: 28px; }
+    .footer-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 32px; flex-wrap: wrap; }
+    .footer-brand { flex-shrink: 0; }
+    .footer-tagline { font-size: 0.875rem; color: #666; line-height: 1.6; margin-top: 4px; }
+    .footer-links { display: flex; gap: 20px; flex-wrap: wrap; align-items: center; }
+    .footer-links a { font-size: 0.875rem; font-weight: 500; color: #555; transition: color 0.2s; }
+    .footer-links a:hover { color: #FF6B00; }
+    .footer-links a.blog-link { color: #FF6B00; font-weight: 600; }
+    .footer-nieuwsbrief { flex-shrink: 0; min-width: 280px; }
+    .footer-nieuwsbrief-label { display: block; font-size: 0.8125rem; font-weight: 600; color: #1A1A2E; margin-bottom: 10px; }
+    .footer-nieuwsbrief-form { display: flex; flex-direction: column; gap: 8px; }
+    .footer-nieuwsbrief-row { display: flex; gap: 8px; }
+    .footer-nieuwsbrief-input { flex: 1; min-width: 0; padding: 10px 14px; border: 1.5px solid #D0D0D0; border-radius: 8px; font-size: 0.875rem; background: #fff; color: #1A1A2E; outline: none; transition: border-color 0.2s; }
+    .footer-nieuwsbrief-input:focus { border-color: #FF6B00; }
+    .footer-nieuwsbrief-btn { flex-shrink: 0; padding: 10px 16px; border: none; border-radius: 8px; background: #1A1A2E; color: #fff; font-size: 0.875rem; font-weight: 600; cursor: pointer; transition: background 0.2s; white-space: nowrap; }
+    .footer-nieuwsbrief-btn:hover { background: #FF6B00; }
+    .footer-nieuwsbrief-msg { font-size: 0.8125rem; min-height: 1.2em; }
+    .footer-nieuwsbrief-msg.success { color: #2E7D32; }
+    .footer-nieuwsbrief-msg.error { color: #C62828; }
+    .footer-bottom { display: flex; align-items: center; gap: 8px; font-size: 0.8125rem; color: #999; border-top: 1px solid #e0e0e0; padding-top: 20px; flex-wrap: wrap; }
+    .footer-bottom a { color: #999; transition: color 0.2s; }
+    .footer-bottom a:hover { color: #FF6B00; }
+    .footer-sep { color: #ccc; }
+    .footer-social { display: flex; gap: 16px; align-items: center; }
+    .footer-social a { display: flex; align-items: center; gap: 6px; font-size: 0.8125rem; color: #999; transition: color 0.2s; }
+    .footer-social a:hover { color: #FF6B00; }
+    .footer-social svg { flex-shrink: 0; }
+    .footer-social-name { font-size: 0.8125rem; }
 
     @media (max-width: 768px) {
-      .nav { display: none; }
+      .hamburger { display: flex; order: 3; flex-shrink: 0; }
+      .nav { display: none; position: fixed; top: 68px; left: 0; right: 0; width: 100%; background: #fff; flex-direction: column; align-items: flex-start; padding: 16px 24px 24px; gap: 0; border-bottom: 2px solid #1A1A2E; box-shadow: 0 8px 24px rgba(0,0,0,0.08); z-index: 200; }
+      .nav.open { display: flex; }
+      .nav a { font-size: 1rem; padding: 14px 0; width: 100%; border-bottom: 1px solid #f0f0f0; }
+      .nav a:last-of-type { border-bottom: none; }
+      .nav-cta { margin-left: 0; margin-top: 12px; width: 100%; text-align: center; padding: 14px 20px !important; border-bottom: none !important; }
+      .nav a::after { display: none !important; }
+      .lang-switcher { display: none; }
+      .lang-switcher--mobile { display: flex; padding: 12px 0 0; border-top: 1px solid #f0f0f0; margin-top: 4px; width: 100%; }
       .page-title { font-size: 1.875rem; }
       .cta-box { padding: 36px 24px; }
       .case-card { padding: 26px 20px; }
+      .footer-top { flex-direction: column; gap: 24px; }
+      .footer-nieuwsbrief { min-width: unset; width: 100%; }
+      .footer-links { gap: 12px 20px; }
     }
   </style>
 </head>
 <body>
-  <header class="header" role="banner">
-    <div class="header-inner">
-      <a href="/" class="logo" aria-label="BoomkampOnline home">
-        <img src="/images/logo-full-dark.png" alt="BoomkampOnline.NL logo" width="197" height="32" style="height:32px; width:auto;" loading="lazy">
-      </a>
-      <nav class="nav" role="navigation" aria-label="Hoofdnavigatie">
-        <a href="/services/" data-i18n="nav.diensten">Diensten</a>
-        <a href="/work/" class="work-link" data-i18n="nav.werk">Werk</a>
-        <a href="/over/" data-i18n="nav.over">Over mij</a>
-        <a href="/blog/" class="blog-link" data-i18n="nav.blog">Blog</a>
-        <a href="/contact/" class="nav-cta" data-i18n="nav.contact">Contact</a>
-      </nav>
-      <div class="lang-switcher">
-        <button class="lang-btn" data-lang="nl" aria-label="Nederlands" title="Nederlands" onclick="switchLang('nl')">NL</button>
-        <button class="lang-btn" data-lang="en" aria-label="English" title="English" onclick="switchLang('en')">EN</button>
-        <button class="lang-btn" data-lang="de" aria-label="Deutsch" title="Deutsch" onclick="switchLang('de')">DE</button>
-      </div>
-    </div>
-  </header>
+  {% include header.html lang="nl" prefix="/" logo_href="/" lang_mode="buttons" %}
 
   <main role="main">
     <div class="container">
@@ -286,16 +313,42 @@
       <section class="cta-box" aria-label="Contact">
         <h2 data-i18n="work_page.cta">Wil je iets vergelijkbaars laten bouwen?</h2>
         <p data-i18n="work_page.cta_sub">Beschrijf je situatie en je krijgt binnen &eacute;&eacute;n werkdag een concreet voorstel.</p>
-        <a href="/contact/" class="cta-btn" data-i18n="work_page.cta_button">Neem contact op</a>
+        <a href="/#contact" class="cta-btn" data-i18n="work_page.cta_button">Neem contact op</a>
       </section>
     </div>
   </main>
 
-  <footer class="footer" role="contentinfo">
-    <div class="tagline" data-i18n="footer.tagline">Freelance webontwikkelaar &amp; AI-consultant</div>
-    <span data-i18n="footer.copyright">&copy; 2026 Paul Boomkamp &ndash; BoomkampOnline.NL</span>
-  </footer>
+  {% include footer.html lang="nl" prefix="/" %}
 
   <script src="/page-i18n.js"></script>
+  <script>
+    (function() {
+      var hamburger = document.getElementById('hamburger');
+      var nav = document.getElementById('main-nav');
+      function closeNav() {
+        nav.classList.remove('open');
+        hamburger.classList.remove('open');
+        hamburger.setAttribute('aria-expanded', 'false');
+        hamburger.setAttribute('aria-label', 'Menu openen');
+      }
+      if (hamburger && nav) {
+        hamburger.addEventListener('click', function() {
+          var open = nav.classList.toggle('open');
+          hamburger.classList.toggle('open', open);
+          hamburger.setAttribute('aria-expanded', open);
+          hamburger.setAttribute('aria-label', open ? 'Menu sluiten' : 'Menu openen');
+        });
+        nav.querySelectorAll('a').forEach(function(el) {
+          el.addEventListener('click', closeNav);
+        });
+      }
+      var header = document.querySelector('.header');
+      function updateShadow() {
+        if (header) header.classList.toggle('scrolled', window.scrollY > 10);
+      }
+      window.addEventListener('scroll', updateShadow, { passive: true });
+      updateShadow();
+    })();
+  </script>
 </body>
 </html>

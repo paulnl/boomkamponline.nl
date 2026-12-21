@@ -98,7 +98,7 @@ Wenn du das noch nicht getan hast, mach drei Dinge:
 
 Der Rest folgt. Du musst es nicht auf einmal perfekt haben, aber du musst wissen, wo du stehst.
 
-Willst du, dass ich mir deine Website oder deinen Server ansehe? Auf [meiner Leistungsseite](/services/) siehst du, was ich mache. Über das [Kontaktformular](/#contact) schickst du mir deine Frage. Ich schaue kostenlos mit dir drüber.
+Willst du, dass ich mir deine Website oder deinen Server ansehe? Auf [meiner Leistungsseite](/#diensten) siehst du, was ich mache. Über das [Kontaktformular](/#contact) schickst du mir deine Frage. Ich schaue kostenlos mit dir drüber.
 
 Quellen:
 

@@ -1,0 +1,60 @@
+nl:
+  - key: diensten
+    label: Diensten
+    anchor: "#diensten"
+  - key: aanpak
+    label: Zo werkt het
+    anchor: "#aanpak"
+  - key: resultaten
+    label: Resultaten
+    anchor: "#referenties"
+  - key: over
+    label: Over mij
+    anchor: "#over-mij"
+  - key: blog
+    label: Blog
+    href: "/blog/"
+  - key: contact
+    label: Contact
+    anchor: "#contact"
+    cta: true
+en:
+  - key: diensten
+    label: Services
+    anchor: "#diensten"
+  - key: aanpak
+    label: How it works
+    anchor: "#aanpak"
+  - key: resultaten
+    label: Results
+    anchor: "#referenties"
+  - key: over
+    label: About
+    anchor: "#over-mij"
+  - key: blog
+    label: Blog
+    href: "/blog/"
+  - key: contact
+    label: Contact
+    anchor: "#contact"
+    cta: true
+de:
+  - key: diensten
+    label: Leistungen
+    anchor: "#diensten"
+  - key: aanpak
+    label: "So funktioniert's"
+    anchor: "#aanpak"
+  - key: resultaten
+    label: Ergebnisse
+    anchor: "#referenties"
+  - key: over
+    label: Über mich
+    anchor: "#over-mij"
+  - key: blog
+    label: Blog
+    href: "/blog/"
+  - key: contact
+    label: Kontakt
+    anchor: "#contact"
+    cta: true

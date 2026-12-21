@@ -95,7 +95,7 @@ Als je dit nog niet hebt gedaan, doe dan drie dingen:
 
 De rest volgt. Je hoeft het niet in één keer goed te hebben, maar je moet wel weten waar je staat.
 
-Wil je dat ik met je meekijk naar je website of server? Op [mijn dienstenpagina](/services/) zie je wat ik doe. Via het [contactformulier](/#contact) stuur je me je vraag. Ik kijk gratis met je mee.
+Wil je dat ik met je meekijk naar je website of server? Op [mijn dienstenpagina](/#diensten) zie je wat ik doe. Via het [contactformulier](/#contact) stuur je me je vraag. Ik kijk gratis met je mee.
 
 Bronnen:
 

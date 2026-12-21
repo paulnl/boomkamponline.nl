@@ -23,7 +23,7 @@
   // =====================================================================
   async function init() {
     try {
-      var resp = await fetch('/content.json?v=7');
+      var resp = await fetch('/content.json?v=8');
       if (!resp.ok) throw new Error('HTTP ' + resp.status);
       contentData = await resp.json();
       window.__contentData = contentData;
@@ -180,7 +180,6 @@
       if (!title) return;
       var description = (typeof item.description === 'string') ? item.description : '';
       var iconSvg = ICON_MAP[item.icon] || '';
-      var url = (typeof item.url === 'string') ? item.url : '';
 
       var li = document.createElement('li');
       li.className = 'dienst-card fade-up';
@@ -188,9 +187,6 @@
         '<div class="dienst-icon"><svg viewBox="0 0 24 24" aria-hidden="true">' + iconSvg + '</svg></div>' +
         '<div class="dienst-title">' + title + '</div>' +
         '<div class="dienst-desc">' + description + '</div>';
-      if (url) {
-        html += '<a class="dienst-link" href="' + url + '" aria-label="' + title + '">&#8594;</a>';
-      }
       li.innerHTML = html;
       container.appendChild(li);
       if (window.fadeObserver) window.fadeObserver.observe(li);
@@ -645,7 +641,7 @@
 
         // Null-veilige uitlezing. Velden die op de homepage niet (meer)
         // zichtbaar zijn, gaan als lege string mee zodat de n8n-workflow
-        // niet breekt. Op /contact/ zijn ze wél aanwezig en worden ze
+        // niet breekt. Op een aparte contactpagina zijn ze wél aanwezig en worden ze
         // gewoon uitgelezen.
         function fieldValue(id) {
           var el = document.getElementById(id);

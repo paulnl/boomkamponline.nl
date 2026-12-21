@@ -98,7 +98,7 @@ If you have not done these yet, do three things:
 
 The rest follows. You do not have to get it right all at once, but you do need to know where you stand.
 
-Want me to take a look at your website or server? On [my services page](/services/) you can see what I do. Send me your question through the [contact form](/#contact). I will take a look for free.
+Want me to take a look at your website or server? On [my services page](/#diensten) you can see what I do. Send me your question through the [contact form](/#contact). I will take a look for free.
 
 Sources:
 

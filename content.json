@@ -42,21 +42,21 @@
           "title": "PHP & Laravel",
           "description": "Ontwikkeling, onderhoud en reparaties voor websites en webapplicaties op PHP en Laravel — van kleine fixes tot complete features.",
           "price": "vanaf $25",
-          "url": "/services/php-laravel/"
+          "url": "/#diensten"
         },
         {
           "icon": "server",
           "title": "Linux & servers",
           "description": "Serverbeheer, hardening, migraties en Docker. Ik zorg dat je servers stabiel, snel en veilig draaien.",
           "price": "vanaf $30",
-          "url": "/services/linux-server/"
+          "url": "/#diensten"
         },
         {
           "icon": "zap",
           "title": "n8n & automatisering",
           "description": "Slimme workflows die herhaalwerk automatiseren: leads, notificaties, integraties tussen apps en AI.",
           "price": "vanaf $50",
-          "url": "/services/n8n-automation/"
+          "url": "/#diensten"
         }
       ],
       "link_label": "Meer info →"
@@ -302,7 +302,8 @@
           "naam": "Gerben — Deventer",
           "resultaat": "Structureel rendabele energiehuishouding via slim flexibel stroomcontract"
         }
-      ]
+      ],
+      "view_all_cases": "Bekijk alle cases"
     },
     "instap": {
       "label": "Snelle hulp",
@@ -668,19 +669,19 @@
       },
       "items": [
         {
-          "url": "/services/php-laravel/",
+          "url": "/#diensten",
           "name": "PHP & Laravel ontwikkeling",
           "price": "$25–400+",
           "desc": "Ontwikkeling, onderhoud en reparaties voor websites en webapplicaties op PHP, Laravel, WordPress en TYPO3."
         },
         {
-          "url": "/services/linux-server/",
+          "url": "/#diensten",
           "name": "Linux & serverbeheer",
           "price": "$30–150",
           "desc": "Serverstoringen oplossen, migraties, security-hardening en Docker — remote beheerd."
         },
         {
-          "url": "/services/n8n-automation/",
+          "url": "/#diensten",
           "name": "n8n & automatisering",
           "price": "$50–250",
           "desc": "Slimme workflows die systemen verbinden en herhaalwerk automatiseren: formulieren, e-mail, databases en AI."
@@ -822,26 +823,22 @@
         {
           "title": "WordPress/TYPO3 onderhoud",
           "description": "Updates, beveiliging, snelheid en kleine aanpassingen. Ook migraties naar een nieuwe versie of server.",
-          "icon": "monitor",
-          "url": ""
+          "icon": "monitor"
         },
         {
           "title": "PHP/Laravel",
           "description": "Maatwerk, koppelingen en reparaties aan bestaande applicaties.",
-          "icon": "code",
-          "url": "/services/php-laravel/"
+          "icon": "code"
         },
         {
           "title": "Linux/server",
           "description": "Inrichting, beveiliging en migratie van servers en hosting.",
-          "icon": "server",
-          "url": "/services/linux-server/"
+          "icon": "server"
         },
         {
           "title": "n8n automatisering",
           "description": "Workflows die formulieren, klantenlijst, e-mail en meldingen aan elkaar koppelen.",
-          "icon": "zap",
-          "url": "/services/n8n-automation/"
+          "icon": "zap"
         }
       ]
     }
@@ -889,21 +886,21 @@
           "title": "PHP & Laravel",
           "description": "Development, maintenance and fixes for websites and web apps built on PHP and Laravel — from small hotfixes to complete features.",
           "price": "from $25",
-          "url": "/services/php-laravel/"
+          "url": "/#diensten"
         },
         {
           "icon": "server",
           "title": "Linux & servers",
           "description": "Server administration, hardening, migrations and Docker. I keep your servers stable, fast and secure.",
           "price": "from $30",
-          "url": "/services/linux-server/"
+          "url": "/#diensten"
         },
         {
           "icon": "zap",
           "title": "n8n & automation",
           "description": "Smart workflows that take over repetitive work: leads, notifications, integrations between apps and AI.",
           "price": "from $50",
-          "url": "/services/n8n-automation/"
+          "url": "/#diensten"
         }
       ],
       "link_label": "More info →"
@@ -1149,7 +1146,8 @@
           "naam": "Gerben — Deventer",
           "resultaat": "Structurally profitable energy management via smart flexible electricity contract"
         }
-      ]
+      ],
+      "view_all_cases": "View all cases"
     },
     "instap": {
       "label": "Fast help",
@@ -1515,19 +1513,19 @@
       },
       "items": [
         {
-          "url": "/services/php-laravel/",
+          "url": "/#diensten",
           "name": "PHP & Laravel development",
           "price": "$25–400+",
           "desc": "Development, maintenance and fixes for websites and web apps on PHP, Laravel, WordPress and TYPO3."
         },
         {
-          "url": "/services/linux-server/",
+          "url": "/#diensten",
           "name": "Linux & server administration",
           "price": "$30–150",
           "desc": "Fixing server outages, migrations, security hardening and Docker — managed remotely."
         },
         {
-          "url": "/services/n8n-automation/",
+          "url": "/#diensten",
           "name": "n8n & automation",
           "price": "$50–250",
           "desc": "Smart workflows connecting systems and automating repetitive work: forms, email, databases and AI."
@@ -1669,26 +1667,22 @@
         {
           "title": "WordPress/TYPO3 maintenance",
           "description": "Updates, security, speed and small adjustments. Also migrations to a new version or server.",
-          "icon": "monitor",
-          "url": ""
+          "icon": "monitor"
         },
         {
           "title": "PHP/Laravel",
           "description": "Custom features, integrations and fixes to existing applications.",
-          "icon": "code",
-          "url": "/services/php-laravel/"
+          "icon": "code"
         },
         {
           "title": "Linux/server",
           "description": "Server and hosting setup, security and migration.",
-          "icon": "server",
-          "url": "/services/linux-server/"
+          "icon": "server"
         },
         {
           "title": "n8n automation",
           "description": "Workflows that connect forms, customer list, email and notifications.",
-          "icon": "zap",
-          "url": "/services/n8n-automation/"
+          "icon": "zap"
         }
       ]
     }
@@ -1736,21 +1730,21 @@
           "title": "PHP & Laravel",
           "description": "Entwicklung, Wartung und Reparaturen für Websites und Webanwendungen auf PHP und Laravel — von kleinen Fixes bis zu kompletten Features.",
           "price": "ab $25",
-          "url": "/services/php-laravel/"
+          "url": "/#diensten"
         },
         {
           "icon": "server",
           "title": "Linux & Server",
           "description": "Serververwaltung, Härtung, Migrationen und Docker. Ich sorge dafür, dass Ihre Server stabil, schnell und sicher laufen.",
           "price": "ab $30",
-          "url": "/services/linux-server/"
+          "url": "/#diensten"
         },
         {
           "icon": "zap",
           "title": "n8n & Automatisierung",
           "description": "Intelligente Workflows, die wiederkehrende Arbeit übernehmen: Leads, Benachrichtigungen, Integrationen zwischen Apps und KI.",
           "price": "ab $50",
-          "url": "/services/n8n-automation/"
+          "url": "/#diensten"
         }
       ],
       "link_label": "Mehr Infos →"
@@ -1996,7 +1990,8 @@
           "naam": "Gerben — Deventer",
           "resultaat": "Dauerhaft rentables Energiemanagement über smarten flexiblen Stromvertrag"
         }
-      ]
+      ],
+      "view_all_cases": "Alle Cases ansehen"
     },
     "instap": {
       "label": "Schnelle Hilfe",
@@ -2362,19 +2357,19 @@
       },
       "items": [
         {
-          "url": "/services/php-laravel/",
+          "url": "/#diensten",
           "name": "PHP- & Laravel-Entwicklung",
           "price": "$25–400+",
           "desc": "Entwicklung, Wartung und Reparaturen für Websites und Webanwendungen auf PHP, Laravel, WordPress und TYPO3."
         },
         {
-          "url": "/services/linux-server/",
+          "url": "/#diensten",
           "name": "Linux- & Serververwaltung",
           "price": "$30–150",
           "desc": "Serverausfälle beheben, Migrationen, Security-Härtung und Docker — remote verwaltet."
         },
         {
-          "url": "/services/n8n-automation/",
+          "url": "/#diensten",
           "name": "n8n & Automatisierung",
           "price": "$50–250",
           "desc": "Intelligente Workflows, die Systeme verbinden und wiederkehrende Arbeit automatisieren: Formulare, E-Mail, Datenbanken und KI."
@@ -2516,26 +2511,22 @@
         {
           "title": "WordPress/TYPO3-Wartung",
           "description": "Updates, Sicherheit, Geschwindigkeit und kleine Anpassungen. Auch Migrationen auf eine neue Version oder einen neuen Server.",
-          "icon": "monitor",
-          "url": ""
+          "icon": "monitor"
         },
         {
           "title": "PHP/Laravel",
           "description": "Individuelle Funktionen, Schnittstellen und Reparaturen bestehender Anwendungen.",
-          "icon": "code",
-          "url": "/services/php-laravel/"
+          "icon": "code"
         },
         {
           "title": "Linux/Server",
           "description": "Einrichtung, Sicherheit und Migration von Servern und Hosting.",
-          "icon": "server",
-          "url": "/services/linux-server/"
+          "icon": "server"
         },
         {
           "title": "n8n-Automatisierung",
           "description": "Workflows, die Formulare, Kundenliste, E-Mail und Benachrichtigungen verbinden.",
-          "icon": "zap",
-          "url": "/services/n8n-automation/"
+          "icon": "zap"
         }
       ]
     }

@@ -1,5 +1,9 @@
+---
+layout: null
+lang: nl
+---
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" data-current-lang="nl">
 <head>
   <script defer src="https://analytics.boomkamponline.nl/script.js" data-website-id="0dbbbbec-b1a8-48e4-a68e-ddc4e7b4895b"></script>
   <!-- Google tag (gtag.js) -->
@@ -150,6 +154,7 @@
     /* ===== RESET & BASE ===== */
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
+    section[id], [id="diensten"], [id="aanpak"], [id="referenties"], [id="over-mij"], [id="contact"], [id="ook-hulp-bij"] { scroll-margin-top: 88px; }
     /* Tekst zichtbaar tijdens font laden */
     @font-face {
       font-family: 'Inter';
@@ -1556,39 +1561,12 @@
       .proof-item { min-width: 40%; }
     }
   </style>
-  <script src="main.js?v=7" defer></script>
+  <script src="main.js?v=8" defer></script>
 </head>
 <body>
 
   <!-- ===== HEADER ===== -->
-  <header class="header" role="banner">
-    <div class="container header-inner">
-      <a href="#" class="logo" aria-label="BoomkampOnline home">
-        <img src="images/logo-full-dark.png" alt="BoomkampOnline.NL logo" width="197" height="32" style="height:32px; width:auto;" loading="eager" fetchpriority="high" decoding="async">
-      </a>
-      <nav class="nav" id="main-nav" role="navigation" aria-label="Hoofdnavigatie">
-        <a href="#ook-hulp-bij" data-i18n="nav.diensten">Diensten</a>
-        <a href="#aanpak" data-i18n="nav.aanpak">Zo werkt het</a>
-        <a href="#referenties" data-i18n="nav.resultaten">Resultaten</a>
-        <a href="#over-mij" data-i18n="nav.over">Over mij</a>
-        <a href="/blog/" class="blog-link" data-i18n="nav.blog">Blog</a>
-        <a href="#contact" class="nav-cta" data-i18n="nav.contact">Contact</a>
-        <div class="lang-switcher lang-switcher--mobile">
-          <button class="lang-btn" data-lang="nl" aria-label="Nederlands" title="Nederlands">NL</button>
-          <button class="lang-btn" data-lang="en" aria-label="English" title="English">EN</button>
-          <button class="lang-btn" data-lang="de" aria-label="Deutsch" title="Deutsch">DE</button>
-        </div>
-      </nav>
-      <div class="lang-switcher">
-        <button class="lang-btn" data-lang="nl" aria-label="Nederlands" title="Nederlands" onclick="switchLang('nl')">NL</button>
-        <button class="lang-btn" data-lang="en" aria-label="English" title="English" onclick="switchLang('en')">EN</button>
-        <button class="lang-btn" data-lang="de" aria-label="Deutsch" title="Deutsch" onclick="switchLang('de')">DE</button>
-      </div>
-      <button class="hamburger" id="hamburger" aria-label="Menu openen" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </header>
+  {% include header.html lang="nl" prefix="" logo_href="#" lang_mode="buttons" %}
 
   <main id="main-content" role="main">
 
@@ -1669,6 +1647,9 @@
         </button>
       </div>
       <div class="ref-dots" id="ref-dots"></div>
+      <div class="fade-up" style="text-align:center; margin-top:28px;">
+        <a href="/work/" class="service-cta" style="display:inline-flex;"><span data-i18n="referenties.view_all_cases">Bekijk alle cases</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+      </div>
     </div>
   </section>
 
@@ -1700,10 +1681,11 @@
   </section>
 
   <!-- ===== DIENSTEN ===== -->
-  <section class="section diensten-section" id="ook-hulp-bij" aria-label="Diensten">
+  <section class="section diensten-section" id="diensten" aria-label="Diensten">
+    <span id="ook-hulp-bij" aria-hidden="true"></span>
     <div class="container">
-      <span class="section-label fade-up" data-i18n="ook_hulp_bij.label">Diensten</span>
-      <h2 class="section-title fade-up" data-i18n="ook_hulp_bij.title">Ook voor andere klussen</h2>
+      <h2 class="section-title fade-up" data-i18n="ook_hulp_bij.label">Diensten</h2>
+      <p class="section-subtitle fade-up" style="margin-top:-4px; margin-bottom:8px; font-weight:600; color:#1A1A2E;" data-i18n="ook_hulp_bij.title">Ook voor andere klussen</p>
       <p class="section-subtitle fade-up" data-i18n="ook_hulp_bij.subtitle">Repareren of bouwen tegen een vaste prijs, na een kort gesprek.</p>
       <ul class="service-grid fade-up" id="ook-hulp-list">
         <!-- Dynamisch gevuld door main.js -->
@@ -1812,53 +1794,7 @@
   </main>
 
   <!-- ===== FOOTER ===== -->
-  <footer class="footer" role="contentinfo">
-    <div class="container footer-inner">
-      <div class="footer-top">
-        <div class="footer-brand">
-          <p class="footer-tagline" data-i18n="footer.tagline">Freelance webontwikkelaar &amp; AI-consultant</p>
-          <p style="margin-top:8px; font-size:0.875rem; color:#888;" data-i18n="footer.response_time">Reactie binnen 24 uur op werkdagen</p>
-        </div>
-        <div class="footer-links">
-          <a href="#aanpak" data-i18n="nav.aanpak">Zo werkt het</a>
-          <a href="#referenties" data-i18n="nav.resultaten">Resultaten</a>
-          <a href="#over-mij" data-i18n="nav.over">Over mij</a>
-          <a href="/blog/" class="blog-link" data-i18n="nav.blog">Blog</a>
-          <a href="#contact" data-i18n="nav.contact">Contact</a>
-        </div>
-        <div class="footer-nieuwsbrief">
-          <span class="footer-nieuwsbrief-label" data-i18n="footer.newsletter_label">Blijf op de hoogte</span>
-          <form class="footer-nieuwsbrief-form" id="footer-nieuwsbrief-form">
-            <input type="text" class="footer-nieuwsbrief-input footer-nieuwsbrief-input-full" id="footer-nieuwsbrief-naam" placeholder="Je naam" autocomplete="name" data-i18n-placeholder="footer.newsletter_name_placeholder">
-            <div class="footer-nieuwsbrief-row">
-              <input type="email" class="footer-nieuwsbrief-input" id="footer-nieuwsbrief-email" placeholder="jouw@email.nl" required autocomplete="email" data-i18n-placeholder="footer.newsletter_email_placeholder">
-              <button type="submit" class="footer-nieuwsbrief-btn" id="footer-nieuwsbrief-submit" data-i18n="footer.newsletter_btn">Inschrijven</button>
-            </div>
-            <div class="footer-nieuwsbrief-msg" id="footer-nieuwsbrief-msg" role="status" aria-live="polite"></div>
-          </form>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <span data-i18n="footer.copyright">&copy; 2026 Paul Boomkamp – BoomkampOnline.NL</span>
-        <span class="footer-sep">&middot;</span>
-        <a href="mailto:paul@boomkamponline.nl">paul@boomkamponline.nl</a>
-      </div>
-      <div class="footer-social">
-        <a href="https://www.facebook.com/boomkamponline" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
-          <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M18.77 7.46H14.5v-1.9c0-.9.6-1.1 1-1.1h3V.5h-4.33C10.24.5 9.5 3.44 9.5 5.32v2.15h-3v4h3v12h5v-12h3.85l.42-4z"/></svg>
-          <span class="footer-social-name">Facebook</span>
-        </a>
-        <a href="https://www.instagram.com/boomkamponline.nl/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
-          <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-          <span class="footer-social-name">Instagram</span>
-        </a>
-        <a href="https://bsky.app/profile/boomkamponline.bsky.social" target="_blank" rel="noopener noreferrer" aria-label="Bluesky">
-          <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 10.8c-1.087-2.114-4.046-6.053-6.798-7.995C2.566.944 1.561 1.266.902 1.565.139 1.908 0 2.73 0 3.381c0 .654.377 5.497.594 6.287C.99 10.905 2.98 11.626 5.68 12 2.98 12.374.99 13.095.594 14.332.377 15.122 0 19.965 0 20.619c0 .651.139 1.473.902 1.816.659.299 1.664.621 4.3-1.24 2.752-1.942 5.711-5.881 6.798-7.995.793 1.535-.66 4.139-3.788 6.261 2.004.687 4.666 1.422 6.788 1.422 2.122 0 4.784-.735 6.788-1.422-3.128-2.122-4.581-4.726-3.788-6.261 1.087 2.114 4.046 6.053 6.798 7.995 2.636 1.861 3.641 1.539 4.3 1.24.763-.343.902-1.165.902-1.816 0-.654-.377-5.497-.594-6.287C21.01 13.095 19.02 12.374 16.32 12c2.7-.374 4.69-1.095 5.086-2.332.217-.79.594-5.633.594-6.287 0-.651-.139-1.473-.902-1.816C20.641.734 19.636.412 17 2.805 14.046 4.747 11.087 8.686 12 10.8z"/></svg>
-          <span class="footer-social-name">Bluesky</span>
-        </a>
-      </div>
-    </div>
-  </footer>
+  {% include footer.html lang="nl" prefix="" %}
 
   <script>
   // Footer nieuwsbrief formulier (i18n via content.json, geen hardcoded NL statusmeldingen)

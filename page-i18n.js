@@ -3,7 +3,7 @@
 
   // =====================================================================
   // PAGE-SPECIFIEKE I18N-LOADER
-  // Gebruikt door /services/* en /work/* (statische pagina's met content.json)
+  // Gebruikt door /work/ (statische pagina met content.json)
   // Deelt localStorage-key met de homepage: 'boomkamponline-lang'
   // =====================================================================
 
@@ -222,7 +222,7 @@
           (d.price_title ? '<h4 class="price-block-title">' + replaceYearTokens(d.price_title) + '</h4>' : '') +
           priceTableHtml +
           (d.price_note ? '<p class="price-note">' + replaceYearTokens(d.price_note) + '</p>' : '') +
-          (sp.more_label ? '<p class="price-note"><a href="/services/' + key.replace(/([A-Z])/g, '-$1').toLowerCase().replace(/^-/, '') + '/?lang=' + lang + '">' + sp.more_label + ' →</a></p>' : '') +
+          '' +
         '</div>';
     });
 
@@ -257,7 +257,7 @@
 
   async function init() {
     try {
-      var resp = await fetch('/content.json?v=7');
+      var resp = await fetch('/content.json?v=8');
       if (!resp.ok) throw new Error('HTTP ' + resp.status);
       contentData = await resp.json();
       applyLanguage(detectLanguage());

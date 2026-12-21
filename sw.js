@@ -5,13 +5,13 @@
 // Reden v4: nieuwe hero-regel, nav-item en subtitle — verse cache na deploy.
 // Reden v5: diensten-sectie omgebouwd naar kaarten, nieuwe subtitle en CTA — verse cache na deploy.
 // Reden v6: versiequery op main.js/content.json + diensten-kaarten met iconen — geen oude edge-cache meer.
-const CACHE_NAME = 'boomkamp-v7';
+const CACHE_NAME = 'boomkamp-v8';
 const CORE_ASSETS = [
   '/',
   '/index.html',
-  '/main.js?v=7',
+  '/main.js?v=8',
   '/page-i18n.js',
-  '/content.json?v=7',
+  '/content.json?v=8',
   '/llms.txt',
   '/images/banner-top01.webp',
   '/images/banner-top01-mobile.webp',
