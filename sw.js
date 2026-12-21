@@ -1,4 +1,4 @@
-// Service Worker v9 — network-first voor documenten/content, cache-first voor afbeeldingen
+// Service Worker v10 — network-first voor documenten/content, cache-first voor afbeeldingen
 // Reden v3: v2 was cache-first voor alles en serveerde daardoor verouderde content.json
 // en pagina's na deploys. V3 haalt altijd de verse versie op en gebruikt de cache alleen
 // als fallback (offline) of voor statische afbeeldingen.
@@ -6,13 +6,14 @@
 // Reden v5: diensten-sectie omgebouwd naar kaarten, nieuwe subtitle en CTA — verse cache na deploy.
 // Reden v6: versiequery op main.js/content.json + diensten-kaarten met iconen — geen oude edge-cache meer.
 // Reden v9: content-polish (hero-belofte, /work/ groepering) — verse cache na deploy.
-const CACHE_NAME = 'boomkamp-v9';
+// Reden v10: versie-bump na bevestiging /work/ indeling — verse cache na deploy.
+const CACHE_NAME = 'boomkamp-v10';
 const CORE_ASSETS = [
   '/',
   '/index.html',
-  '/main.js?v=9',
-  '/page-i18n.js?v=9',
-  '/content.json?v=9',
+  '/main.js?v=10',
+  '/page-i18n.js?v=10',
+  '/content.json?v=10',
   '/llms.txt',
   '/images/banner-top01.webp',
   '/images/banner-top01-mobile.webp',
