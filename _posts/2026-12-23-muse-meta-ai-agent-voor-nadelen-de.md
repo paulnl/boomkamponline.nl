@@ -82,14 +82,14 @@ Meta fügt schnell Dinge hinzu, wie das Erstellen von Bildern und Videos sowie M
 1. Schalte zuerst das KI-Training aus.
 2. Verbinde nur das Nötigste, und lieber keine geschäftliche E-Mail oder Bankverbindung.
 3. Lies jede Zustimmungsfrage genau, bevor du zustimmst.
-4. Nutzt du Muse nicht mehr, trenne die Verbindungen.
+4. Nutzt du Muse nicht mehr, trenne die Verbindungen. Hinweis: Trennen löscht nicht unbedingt die bereits gesammelten Daten.
 5. Denk an die Menschen in deinen E-Mails und deinem Kalender: deren Daten gehen mit.
 
 ## Fazit
 
 Muse zeigt, wohin KI geht: vom Antwortgeben zum Tun. Das kann Zeit sparen. Aber der Preis ist Zugriff auf einen großen Teil deines digitalen Lebens – und das der Menschen um dich herum. Mein Rat: wart noch etwas, gerade geschäftlich. Willst du es trotzdem probieren, halt den Schlüsselbund klein.
 
-Willst du wissen, wie du KI sicher in deinem Unternehmen einsetzt? [Nehmt gerne Kontakt auf](https://boomkamponline.nl).
+Willst du wissen, wie du KI sicher in deinem Unternehmen einsetzt? [Nehmt gerne Kontakt auf](https://boomkamponline.nl/#contact).
 
 ## Quellen
 
@@ -98,5 +98,6 @@ Willst du wissen, wie du KI sicher in deinem Unternehmen einsetzt? [Nehmt gerne 
 - [Anadolu: Niederländische Aufseher warnen vor Datenschutzrisiken](https://www.aa.com.tr/en/europe/dutch-watchdogs-warn-of-privacy-risks-posed-by-meta-s-new-ai-assistant/4166894)
 - [Meta: Datenschutz, Sicherheit und Schutz bei Muse](https://www.meta.com/nl-nl/help/superintelligence/1047255454427887/)
 - [TechCrunch: Meta führt Muse KI-Agent ein](https://techcrunch.com/2026/09/08/meta-debuts-its-muse-ai-agent-will-consumers-trust-it/)
+- [Test Aankoop: Meta Muse](https://www.test-aankoop.be/hightech/artificiele-intelligentie/nieuws/meta-muse)
 
 *Dieser Artikel ist informativ und keine Rechtsberatung. Stand: 23. Dezember 2026.*

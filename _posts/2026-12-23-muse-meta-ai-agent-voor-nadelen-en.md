@@ -82,14 +82,14 @@ Meta is quickly adding things, like generating images and videos, and Muse Netwo
 1. Turn off AI training first.
 2. Connect only what's truly necessary, and preferably no business email or bank account.
 3. Read every permission prompt carefully before agreeing.
-4. If you stop using Muse, break the connections.
+4. If you stop using Muse, break the connections. Note: disconnecting does not necessarily delete data already collected.
 5. Think about the people in your email and calendar: their data goes along.
 
 ## Conclusion
 
 Muse shows where AI is heading: from giving answers to doing things. That can save time. But the price is access to a large part of your digital life, and that of the people around you. My advice: wait a bit longer, especially for business use. If you do want to try it, keep the keychain small.
 
-Want to know how to use AI safely in your business? [Get in touch](https://boomkamponline.nl).
+Want to know how to use AI safely in your business? [Get in touch](https://boomkamponline.nl/#contact).
 
 ## Sources
 
@@ -98,5 +98,6 @@ Want to know how to use AI safely in your business? [Get in touch](https://boomk
 - [Anadolu: Dutch watchdogs warn of privacy risks](https://www.aa.com.tr/en/europe/dutch-watchdogs-warn-of-privacy-risks-posed-by-meta-s-new-ai-assistant/4166894)
 - [Meta: privacy, safety and security with Muse](https://www.meta.com/nl-nl/help/superintelligence/1047255454427887/)
 - [TechCrunch: Meta debuts its Muse AI agent](https://techcrunch.com/2026/09/08/meta-debuts-its-muse-ai-agent-will-consumers-trust-it/)
+- [Test Aankoop: Meta Muse](https://www.test-aankoop.be/hightech/artificiele-intelligentie/nieuws/meta-muse)
 
 *This article is informational and not legal advice. Status: December 23, 2026.*

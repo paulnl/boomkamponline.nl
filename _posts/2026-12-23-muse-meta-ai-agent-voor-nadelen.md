@@ -79,14 +79,14 @@ Meta voegt snel dingen toe, zoals het maken van afbeeldingen en video's en Muse 
 1. Zet eerst de AI-training uit.
 2. Koppel alleen wat echt nodig is, en liever geen zakelijke mail of bankrekening.
 3. Lees elke vraag om toestemming goed voordat je akkoord geeft.
-4. Gebruik je Muse niet meer, verbreek dan de koppelingen.
+4. Gebruik je Muse niet meer, verbreek dan de koppelingen. Let op: ontkoppelen wist niet per se de gegevens die al verzameld zijn.
 5. Denk aan de mensen in je mail en agenda: hun gegevens gaan mee.
 
 ## Conclusie
 
 Muse laat zien waar AI naartoe gaat: van antwoorden geven naar dingen doen. Dat kan tijd schelen. Maar de prijs is toegang tot een groot deel van je digitale leven, en dat van de mensen om je heen. Mijn advies: wacht nog even, zeker zakelijk. Wil je het toch proberen, houd de sleutelbos dan klein.
 
-Wil je weten hoe je AI veilig inzet in je bedrijf? [Neem gerust contact op](https://boomkamponline.nl).
+Wil je weten hoe je AI veilig inzet in je bedrijf? [Neem gerust contact op](https://boomkamponline.nl/#contact).
 
 ## Bronnen
 
@@ -95,5 +95,6 @@ Wil je weten hoe je AI veilig inzet in je bedrijf? [Neem gerust contact op](http
 - [Anadolu: Dutch watchdogs warn of privacy risks](https://www.aa.com.tr/en/europe/dutch-watchdogs-warn-of-privacy-risks-posed-by-meta-s-new-ai-assistant/4166894)
 - [Meta: privacy, veiligheid en beveiliging bij Muse](https://www.meta.com/nl-nl/help/superintelligence/1047255454427887/)
 - [TechCrunch: Meta debuts its Muse AI agent](https://techcrunch.com/2026/09/08/meta-debuts-its-muse-ai-agent-will-consumers-trust-it/)
+- [Test Aankoop: Meta Muse](https://www.test-aankoop.be/hightech/artificiele-intelligentie/nieuws/meta-muse)
 
 *Dit artikel is informatief en geen juridisch advies. Stand van zaken: 23 december 2026.*
