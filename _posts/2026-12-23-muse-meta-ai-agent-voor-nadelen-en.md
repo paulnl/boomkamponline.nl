@@ -9,7 +9,7 @@ post_id: "muse-meta-ai-agent-voor-nadelen"
 permalink: /blog/en/2026/12/muse-meta-ai-agent-voor-nadelen-en/
 redirect_from:
   - /blog/2026/12/muse-meta-ai-agent-voor-nadelen-en/
-image: /images/muse-meta-header.webp
+image: /images/muse-meta-header-en.webp
 ---
 
 Do you see a cream-colored figure with rosy cheeks in WhatsApp lately? That's Muse, Meta's personal AI agent. It promises to take chores off your hands: emailing, reserving, ordering, and arranging travel. Convenient, but what do you give up in return?

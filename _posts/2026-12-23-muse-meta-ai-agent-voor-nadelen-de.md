@@ -9,7 +9,7 @@ post_id: "muse-meta-ai-agent-voor-nadelen"
 permalink: /blog/de/2026/12/muse-meta-ai-agent-voor-nadelen-de/
 redirect_from:
   - /blog/2026/12/muse-meta-ai-agent-voor-nadelen-de/
-image: /images/muse-meta-header.webp
+image: /images/muse-meta-header-de.webp
 ---
 
 Siehst du seit Kurzem eine cremefarbene Figur mit roten Wangen in WhatsApp? Das ist Muse, Metas persönlicher KI-Agent. Er verspricht, dir Aufgaben abzunehmen: E-Mails schreiben, reservieren, bestellen und Reisen organisieren. Praktisch, aber was gibst du dafür auf?
