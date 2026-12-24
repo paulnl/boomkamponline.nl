@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Help de robot: verdachte mail | BoomkampOnline</title>
+<meta name="description" content="Storing 3 van januari: help de robot de phishingmail te ontmaskeren.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://boomkamponline.nl/puzzel/week3.html">
+<meta property="og:title" content="Help de robot: verdachte mail">
+<meta property="og:description" content="Vind jij alle 5 kenmerken van phishing? Speel de puzzel.">
+<meta property="og:image" content="https://boomkamponline.nl/puzzel/week3.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#14181f;color:#f2eee8;font:16px/1.5 system-ui,sans-serif}
+main{max-width:560px;margin:auto;padding:20px 16px 40px}
+h1{font-size:1.6rem;line-height:1.2;margin:.6em 0 .3em}
+.kicker,#time{color:#ff9d3c;font-weight:700}
+nav{text-align:right}
+button,a.btn{font:inherit;cursor:pointer;border:1px solid #ff9d3c;background:none;color:inherit;border-radius:8px;padding:8px 14px;text-decoration:none;display:inline-block}
+nav button{padding:2px 8px;margin-left:4px}
+button[aria-pressed=true],.primary{background:#ff9d3c!important;color:#14181f!important;font-weight:700}
+button:disabled{opacity:.25;cursor:default}
+.log{background:#1f2530;border-left:4px solid #ff9d3c;border-radius:8px;padding:8px 12px}
+ol{list-style:none;padding:0;counter-reset:s}
+li{counter-increment:s;display:flex;align-items:center;gap:8px;background:#262e3b;border-radius:10px;padding:8px 10px;margin:8px 0}
+li::before{content:counter(s);color:#ff9d3c;font-weight:700;width:1.2em}
+li span{flex:1}
+li button{padding:4px 11px}
+#msg{min-height:1.5em;font-weight:700}
+#done{background:#1f2530;border-radius:12px;padding:16px;text-align:center}
+textarea{width:100%;font:inherit;background:#14181f;color:inherit;border:1px solid #444;border-radius:8px;padding:8px}
+[hidden]{display:none!important}
+#mail{background:#f7f5f1;color:#1c1f24;border-radius:12px;padding:12px;margin:12px 0}
+#mail button{display:block;width:100%;text-align:left;border:2px solid transparent;border-radius:6px;padding:6px 8px;margin:2px 0;overflow-wrap:anywhere;color:inherit;opacity:1}
+#mail button.hit{background:#ffd9b0;border-color:#e06c00}
+#mail button.miss{color:#888}
+</style>
+</head>
+<body>
+<main>
+<nav><button data-l="nl">NL</button><button data-l="en">EN</button><button data-l="de">DE</button></nav>
+<div class="kicker" data-t="kicker"></div>
+<h1 data-t="title"></h1>
+<p data-t="intro"></p>
+<p><span data-t="timeLabel"></span>: <span id="time">0</span> s</p>
+<div id="mail"></div>
+<p id="msg" role="status"></p>
+<section id="done" hidden>
+  <h2 data-t="solved"></h2>
+  <p id="result"></p>
+  <p><strong><span data-t="digit"></span> <span style="font-size:1.6rem;color:#ff9d3c">7</span></strong></p>
+  <textarea id="text" readonly rows="3"></textarea>
+  <p><button class="primary" id="share" data-t="share"></button>
+  <a class="btn" id="wa" target="_blank" rel="noopener">WhatsApp</a>
+  <a class="btn" id="fb" target="_blank" rel="noopener">Facebook</a>
+  <a class="btn" id="li" target="_blank" rel="noopener">LinkedIn</a></p>
+  <p id="hint" role="status"></p>
+  <p data-t="cta"></p>
+  <a class="btn" href="/" data-t="site"></a>
+</section>
+</main>
+<script>
+const T={
+nl:{digit:"Bewaar dit! Cijfer 3 van de servercode:",kicker:"Storing 3 van januari",title:"Help de robot: verdachte mail",intro:"Deze mail is verzonnen en niet te vertrouwen. Tik op de 5 regels die verraden dat het phishing is.",logTitle:"Logboek",timeLabel:"Tijd",check:"Test de printer",solved:"🎣 Alle haken gevonden!",share:"Kopieer je uitslag",copied:"Gekopieerd!",paste:"Je uitslag is gekopieerd. Plak hem in je bericht (Ctrl+V of lang drukken).",cta:"Echte storing? Dan weet u ons te vinden.",site:"Naar BoomkampOnline",wrong:"{n} van de 5 kenmerken gevonden.",result:"Ik heb de phishingmail in {s} seconden ontmaskerd, met {p} misser(s).",fine:"Hier is niets mis mee."},
+en:{digit:"Keep this! Digit 3 of the server code:",kicker:"January outage 3",title:"Help the robot: suspicious email",intro:"This email is made up and not to be trusted. Tap the 5 lines that give away the phishing.",logTitle:"Logbook",timeLabel:"Time",check:"Test the printer",solved:"🎣 Every hook found!",share:"Copy your result",copied:"Copied!",paste:"Your result is copied. Paste it into your post (Ctrl+V or long press).",cta:"A real outage? You know where to find us.",site:"To BoomkampOnline",wrong:"{n} of 5 signs found.",result:"I unmasked the phishing email in {s} seconds, with {p} miss(es).",fine:"Nothing wrong with this one."},
+de:{digit:"Gut merken! Ziffer 3 des Servercodes:",kicker:"Störung 3 im Januar",title:"Hilf dem Roboter: verdächtige Mail",intro:"Diese Mail ist erfunden und nicht vertrauenswürdig. Tippe auf die 5 Zeilen, die das Phishing verraten.",logTitle:"Logbuch",timeLabel:"Zeit",check:"Drucker testen",solved:"🎣 Alle Haken gefunden!",share:"Ergebnis kopieren",copied:"Kopiert!",paste:"Dein Ergebnis ist kopiert. Füge es in deinen Beitrag ein (Strg+V oder lange drücken).",cta:"Echte Störung? Sie wissen, wo Sie uns finden.",site:"Zu BoomkampOnline",wrong:"{n} von 5 Merkmalen gefunden.",result:"Ich habe die Phishing-Mail in {s} Sekunden entlarvt, mit {p} Fehlversuch(en).",fine:"Hier ist alles in Ordnung."}};
+const $=id=>document.getElementById(id);
+let start=0,timer=0,tries=0,secs=0,solved=false;
+let lang=new URLSearchParams(location.search).get("lang")||(navigator.language||"nl").slice(0,2);
+if(!T[lang])lang="en";
+const fill=(s,o)=>s.replace(/\{(\w)\}/g,(_,k)=>o[k]);
+const M={
+nl:[["Van: Printerservice <support@printer-servlce-betaling.example>","Vreemd afzenderadres: let op 'servlce' met een l."],["Onderwerp: Uw printercontract",""],["Beste klant,","Geen naam: een echte leverancier weet meestal wie u bent."],["Wij zorgen al jaren voor uw afdrukken.",""],["Betaal binnen 2 uur, anders wordt alles gewist!","Haast en dreiging moeten u zonder nadenken laten klikken."],["Klik: Mijn account (gaat naar http://inloggen.win-nu.example)","De link leidt ergens anders heen dan hij belooft."],["Bijlage: factuur.pdf.exe","Een .exe is een programma, geen factuur."],["Met vriendelijke groet, het serviceteam",""]],
+en:[["From: Printer Service <support@printer-servlce-billing.example>","Odd sender address: note 'servlce' with an l."],["Subject: Your printer contract",""],["Dear customer,","No name: a real supplier usually knows who you are."],["We have looked after your prints for years.",""],["Pay within 2 hours or everything will be erased!","Hurry and threats are meant to make you click without thinking."],["Click: My account (goes to http://login.win-now.example)","The link leads somewhere other than it promises."],["Attachment: invoice.pdf.exe","An .exe is a program, not an invoice."],["Kind regards, the service team",""]],
+de:[["Von: Druckerservice <support@drucker-servlce-zahlung.example>","Seltsame Adresse: 'servlce' mit l."],["Betreff: Ihr Druckervertrag",""],["Lieber Kunde,","Kein Name: Ein echter Anbieter weiß meist, wer Sie sind."],["Wir kümmern uns seit Jahren um Ihre Ausdrucke.",""],["Zahlen Sie in 2 Stunden, sonst wird alles gelöscht!","Eile und Drohungen sollen zum unüberlegten Klicken verleiten."],["Klick: Mein Konto (führt zu http://anmelden.gewinn-jetzt.example)","Der Link führt woandershin als versprochen."],["Anhang: rechnung.pdf.exe","Eine .exe ist ein Programm, keine Rechnung."],["Mit freundlichen Grüßen, das Serviceteam",""]]};
+const found=new Set(),missed=new Set();let note=null;
+M.nl.forEach((_,i)=>{const b=document.createElement("button");b.onclick=()=>pick(i);$("mail").append(b)});
+function render(){
+  const t=T[lang],m=M[lang];document.documentElement.lang=lang;
+  document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t[e.dataset.t]);
+  document.querySelectorAll("[data-l]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===lang));
+  m.forEach(([text],i)=>{const b=$("mail").children[i];b.textContent=(found.has(i)?"🎣 ":missed.has(i)?"✓ ":"")+text;
+    b.className=found.has(i)?"hit":missed.has(i)?"miss":""});
+  $("msg").textContent=(note===null?"":(m[note][1]||t.fine)+" ")+fill(t.wrong,{n:found.size});
+  $("done").hidden=!solved;
+  if(solved){
+    $("result").textContent=fill(t.result,{s:secs,p:tries});
+    const url="https://boomkamponline.nl/puzzel/week3.html?lang="+lang,all=$("result").textContent+" "+url,u=encodeURIComponent(url);
+    $("text").value=all;
+    $("wa").href="https://wa.me/?text="+encodeURIComponent(all);
+    $("fb").href="https://www.facebook.com/sharer/sharer.php?u="+u;
+    $("li").href="https://www.linkedin.com/sharing/share-offsite/?url="+u;
+  }
+}
+function tick(){secs=Math.round((Date.now()-start)/1000);$("time").textContent=secs}
+function begin(){if(!start){start=Date.now();timer=setInterval(tick,500)}}
+function pick(i){note=i;
+  if(!solved&&!found.has(i)&&!missed.has(i)){begin();
+    if(M[lang][i][1])found.add(i);else{missed.add(i);tries++}
+    if(found.size===5){solved=true;clearInterval(timer);tick()}}
+  render()}
+$("share").onclick=async()=>{
+  const box=$("text");let ok=false;
+  try{await navigator.clipboard.writeText(box.value);ok=true}
+  catch(e){box.focus();box.select();ok=document.execCommand("copy")}
+  if(ok)$("share").textContent=T[lang].copied;else{box.focus();box.select()}
+};
+["fb","li"].forEach(id=>$(id).addEventListener("click",()=>{
+  navigator.clipboard?.writeText($("text").value).catch(()=>{});
+  $("hint").textContent=T[lang].paste;
+}));
+document.querySelectorAll("[data-l]").forEach(b=>b.onclick=()=>{lang=b.dataset.l;render()});
+render();
+</script>
+  <script src="puzzel.js" data-week="3"></script>
+</body>
+</html>

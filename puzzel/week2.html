@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Help de robot: het netwerk ligt eruit | BoomkampOnline</title>
+<meta name="description" content="Storing 2 van januari: help de robot het netwerk te herstellen.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://boomkamponline.nl/puzzel/week2.html">
+<meta property="og:title" content="Help de robot: het netwerk ligt eruit">
+<meta property="og:description" content="Kun jij alle kabels weer aansluiten? Speel de puzzel.">
+<meta property="og:image" content="https://boomkamponline.nl/puzzel/week2.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#14181f;color:#f2eee8;font:16px/1.5 system-ui,sans-serif}
+main{max-width:560px;margin:auto;padding:20px 16px 40px}
+h1{font-size:1.6rem;line-height:1.2;margin:.6em 0 .3em}
+.kicker,#time{color:#ff9d3c;font-weight:700}
+nav{text-align:right}
+button,a.btn{font:inherit;cursor:pointer;border:1px solid #ff9d3c;background:none;color:inherit;border-radius:8px;padding:8px 14px;text-decoration:none;display:inline-block}
+nav button{padding:2px 8px;margin-left:4px}
+button[aria-pressed=true],.primary{background:#ff9d3c!important;color:#14181f!important;font-weight:700}
+button:disabled{opacity:.25;cursor:default}
+.log{background:#1f2530;border-left:4px solid #ff9d3c;border-radius:8px;padding:8px 12px}
+ol{list-style:none;padding:0;counter-reset:s}
+li{counter-increment:s;display:flex;align-items:center;gap:8px;background:#262e3b;border-radius:10px;padding:8px 10px;margin:8px 0}
+li::before{content:counter(s);color:#ff9d3c;font-weight:700;width:1.2em}
+li span{flex:1}
+li button{padding:4px 11px}
+#msg{min-height:1.5em;font-weight:700}
+#done{background:#1f2530;border-radius:12px;padding:16px;text-align:center}
+textarea{width:100%;font:inherit;background:#14181f;color:inherit;border:1px solid #444;border-radius:8px;padding:8px}
+[hidden]{display:none!important}
+#grid{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin:12px 0}
+#grid button{aspect-ratio:1;padding:0;border-color:#333d4d;background:#262e3b;opacity:1}
+#grid svg{display:block;width:100%;height:100%}
+</style>
+</head>
+<body>
+<main>
+<nav><button data-l="nl">NL</button><button data-l="en">EN</button><button data-l="de">DE</button></nav>
+<div class="kicker" data-t="kicker"></div>
+<h1 data-t="title"></h1>
+<p data-t="intro"></p>
+<p><span data-t="timeLabel"></span>: <span id="time">0</span> s</p>
+<div id="grid"></div>
+<p id="msg" role="status"></p>
+<section id="done" hidden>
+  <h2 data-t="solved"></h2>
+  <p id="result"></p>
+  <p><strong><span data-t="digit"></span> <span style="font-size:1.6rem;color:#ff9d3c">2</span></strong></p>
+  <textarea id="text" readonly rows="3"></textarea>
+  <p><button class="primary" id="share" data-t="share"></button>
+  <a class="btn" id="wa" target="_blank" rel="noopener">WhatsApp</a>
+  <a class="btn" id="fb" target="_blank" rel="noopener">Facebook</a>
+  <a class="btn" id="li" target="_blank" rel="noopener">LinkedIn</a></p>
+  <p id="hint" role="status"></p>
+  <p data-t="cta"></p>
+  <a class="btn" href="/" data-t="site"></a>
+</section>
+</main>
+<script>
+const T={
+nl:{digit:"Bewaar dit! Cijfer 2 van de servercode:",kicker:"Storing 2 van januari",title:"Help de robot: het netwerk ligt eruit",intro:"Tik op een vakje om de kabel te draaien. Verbind de router 🌐 met alle computers en kabels. Wat oranje is, heeft verbinding.",logTitle:"Logboek",timeLabel:"Tijd",check:"Test de printer",solved:"🌐 Het netwerk draait weer!",share:"Kopieer je uitslag",copied:"Gekopieerd!",paste:"Je uitslag is gekopieerd. Plak hem in je bericht (Ctrl+V of lang drukken).",cta:"Echte storing? Dan weet u ons te vinden.",site:"Naar BoomkampOnline",wrong:"{n} van de 25 onderdelen verbonden.",result:"Ik heb het netwerk in {s} seconden hersteld, met {p} draai(en).",tile:"Vakje",on:"verbonden",off:"niet verbonden"},
+en:{digit:"Keep this! Digit 2 of the server code:",kicker:"January outage 2",title:"Help the robot: the network is down",intro:"Tap a tile to rotate the cable. Connect the router 🌐 to every computer and cable. Orange means connected.",logTitle:"Logbook",timeLabel:"Time",check:"Test the printer",solved:"🌐 The network is back!",share:"Copy your result",copied:"Copied!",paste:"Your result is copied. Paste it into your post (Ctrl+V or long press).",cta:"A real outage? You know where to find us.",site:"To BoomkampOnline",wrong:"{n} of 25 parts connected.",result:"I restored the network in {s} seconds, with {p} turn(s).",tile:"Tile",on:"connected",off:"not connected"},
+de:{digit:"Gut merken! Ziffer 2 des Servercodes:",kicker:"Störung 2 im Januar",title:"Hilf dem Roboter: Das Netzwerk ist ausgefallen",intro:"Tippe auf ein Feld, um das Kabel zu drehen. Verbinde den Router 🌐 mit allen Computern und Kabeln. Orange heißt verbunden.",logTitle:"Logbuch",timeLabel:"Zeit",check:"Drucker testen",solved:"🌐 Das Netzwerk läuft wieder!",share:"Ergebnis kopieren",copied:"Kopiert!",paste:"Dein Ergebnis ist kopiert. Füge es in deinen Beitrag ein (Strg+V oder lange drücken).",cta:"Echte Störung? Sie wissen, wo Sie uns finden.",site:"Zu BoomkampOnline",wrong:"{n} von 25 Teilen verbunden.",result:"Ich habe das Netzwerk in {s} Sekunden repariert, mit {p} Drehung(en).",tile:"Feld",on:"verbunden",off:"nicht verbunden"}};
+const $=id=>document.getElementById(id);
+let start=0,timer=0,tries=0,secs=0,solved=false;
+let lang=new URLSearchParams(location.search).get("lang")||(navigator.language||"nl").slice(0,2);
+if(!T[lang])lang="en";
+const fill=(s,o)=>s.replace(/\{(\w)\}/g,(_,k)=>o[k]);
+const N=5,D=[[0,-1,1],[1,0,2],[0,1,4],[-1,0,8]];
+let seed=2027;const rnd=n=>(seed=(seed*16807)%2147483647)%n;
+const next=(i,d)=>{const x=i%N+D[d][0],y=Math.floor(i/N)+D[d][1];return x<0||y<0||x>=N||y>=N?-1:y*N+x};
+const rot=m=>((m<<1)|(m>>3))&15;
+const SRC=12,cells=Array(N*N).fill(0),seen=new Set([SRC]),stack=[SRC];
+while(stack.length){const i=stack[stack.length-1];
+  const free=[0,1,2,3].filter(d=>next(i,d)>=0&&!seen.has(next(i,d))&&[0,1,2,3].filter(k=>cells[i]>>k&1).length<3);
+  if(!free.length){stack.pop();continue}
+  const d=free[rnd(free.length)],j=next(i,d);cells[i]|=D[d][2];cells[j]|=D[(d+2)%4][2];seen.add(j);stack.push(j)}
+// eventueel overgeslagen vakjes alsnog aansluiten
+while(seen.size<N*N)for(let j=0;j<N*N;j++)if(!seen.has(j))for(let d=0;d<4;d++){const i=next(j,d);
+  if(i>=0&&seen.has(i)&&!seen.has(j)){cells[i]|=D[(d+2)%4][2];cells[j]|=D[d][2];seen.add(j)}}
+const answer=cells.slice(),leaf=answer.map(m=>[1,2,4,8].includes(m));
+for(let i=0;i<N*N;i++)for(let k=rnd(3)+1;k>0;k--)cells[i]=rot(cells[i]);
+function powered(){const on=new Set([SRC]),q=[SRC];
+  while(q.length){const i=q.pop();for(let d=0;d<4;d++){const j=next(i,d);
+    if(j>=0&&!on.has(j)&&cells[i]&D[d][2]&&cells[j]&D[(d+2)%4][2]){on.add(j);q.push(j)}}}
+  return on}
+function draw(i,on){const c=on?"#ff9d3c":"#77839a",b=$("grid").children[i];
+  let h='<svg viewBox="0 0 40 40" aria-hidden="true">';
+  [[20,0],[40,20],[20,40],[0,20]].forEach(([x,y],d)=>{if(cells[i]&D[d][2])h+=`<path d="M20 20L${x} ${y}" stroke="${c}" stroke-width="6"/>`});
+  h+=`<circle cx="20" cy="20" r="3" fill="${c}"/>`;
+  if(i===SRC)h+='<circle cx="20" cy="20" r="12" fill="#14181f" stroke="#ff9d3c" stroke-width="2"/><text x="20" y="25" font-size="14" text-anchor="middle">🌐</text>';
+  else if(leaf[i])h+=`<rect x="11" y="13" width="18" height="13" rx="2" fill="#14181f" stroke="${c}" stroke-width="2"/><path d="M15 30h10" stroke="${c}" stroke-width="2"/>`;
+  b.innerHTML=h+'</svg>'}
+for(let i=0;i<N*N;i++){const b=document.createElement("button");b.onclick=()=>turn(i);$("grid").append(b)}
+function render(){
+  const t=T[lang];document.documentElement.lang=lang;
+  document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t[e.dataset.t]);
+  document.querySelectorAll("[data-l]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===lang));
+  const on=powered();
+  cells.forEach((m,i)=>{draw(i,on.has(i));const b=$("grid").children[i];b.disabled=solved;
+    b.ariaLabel=`${t.tile} ${i%N+1}-${Math.floor(i/N)+1}, ${on.has(i)?t.on:t.off}`});
+  $("msg").textContent=solved?"":fill(t.wrong,{n:on.size});
+  $("done").hidden=!solved;
+  if(solved){
+    $("result").textContent=fill(t.result,{s:secs,p:tries});
+    const url="https://boomkamponline.nl/puzzel/week2.html?lang="+lang,all=$("result").textContent+" "+url,u=encodeURIComponent(url);
+    $("text").value=all;
+    $("wa").href="https://wa.me/?text="+encodeURIComponent(all);
+    $("fb").href="https://www.facebook.com/sharer/sharer.php?u="+u;
+    $("li").href="https://www.linkedin.com/sharing/share-offsite/?url="+u;
+  }
+}
+function tick(){secs=Math.round((Date.now()-start)/1000);$("time").textContent=secs}
+function begin(){if(!start){start=Date.now();timer=setInterval(tick,500)}}
+function turn(i){if(solved)return;begin();tries++;cells[i]=rot(cells[i]);
+  if(powered().size===N*N){solved=true;clearInterval(timer);tick()}render()}
+$("share").onclick=async()=>{
+  const box=$("text");let ok=false;
+  try{await navigator.clipboard.writeText(box.value);ok=true}
+  catch(e){box.focus();box.select();ok=document.execCommand("copy")}
+  if(ok)$("share").textContent=T[lang].copied;else{box.focus();box.select()}
+};
+["fb","li"].forEach(id=>$(id).addEventListener("click",()=>{
+  navigator.clipboard?.writeText($("text").value).catch(()=>{});
+  $("hint").textContent=T[lang].paste;
+}));
+document.querySelectorAll("[data-l]").forEach(b=>b.onclick=()=>{lang=b.dataset.l;render()});
+render();
+</script>
+  <script src="puzzel.js" data-week="2"></script>
+</body>
+</html>

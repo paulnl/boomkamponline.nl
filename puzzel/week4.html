@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Help de robot: de server is op slot | BoomkampOnline</title>
+<meta name="description" content="Storing 4 van januari: help de robot de server te openen.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://boomkamponline.nl/puzzel/week4.html">
+<meta property="og:title" content="Help de robot: de server is op slot">
+<meta property="og:description" content="Kraak jij de code van de server? Speel de puzzel.">
+<meta property="og:image" content="https://boomkamponline.nl/puzzel/week4.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#14181f;color:#f2eee8;font:16px/1.5 system-ui,sans-serif}
+main{max-width:560px;margin:auto;padding:20px 16px 40px}
+h1{font-size:1.6rem;line-height:1.2;margin:.6em 0 .3em}
+.kicker,#time{color:#ff9d3c;font-weight:700}
+nav{text-align:right}
+button,a.btn{font:inherit;cursor:pointer;border:1px solid #ff9d3c;background:none;color:inherit;border-radius:8px;padding:8px 14px;text-decoration:none;display:inline-block}
+nav button{padding:2px 8px;margin-left:4px}
+button[aria-pressed=true],.primary{background:#ff9d3c!important;color:#14181f!important;font-weight:700}
+button:disabled{opacity:.25;cursor:default}
+.log{background:#1f2530;border-left:4px solid #ff9d3c;border-radius:8px;padding:8px 12px}
+ol{list-style:none;padding:0;counter-reset:s}
+li{counter-increment:s;display:flex;align-items:center;gap:8px;background:#262e3b;border-radius:10px;padding:8px 10px;margin:8px 0}
+li::before{content:counter(s);color:#ff9d3c;font-weight:700;width:1.2em}
+li span{flex:1}
+li button{padding:4px 11px}
+#msg{min-height:1.5em;font-weight:700}
+#done{background:#1f2530;border-radius:12px;padding:16px;text-align:center}
+textarea{width:100%;font:inherit;background:#14181f;color:inherit;border:1px solid #444;border-radius:8px;padding:8px}
+[hidden]{display:none!important}
+#code{width:6em;font:700 2rem monospace;letter-spacing:.3em;text-align:center;background:#262e3b;color:inherit;border:1px solid #ff9d3c;border-radius:8px;padding:8px}
+.log a{color:#ff9d3c}
+</style>
+</head>
+<body>
+<main>
+<nav><button data-l="nl">NL</button><button data-l="en">EN</button><button data-l="de">DE</button></nav>
+<div class="kicker" data-t="kicker"></div>
+<h1 data-t="title"></h1>
+<p data-t="intro"></p>
+<p><span data-t="timeLabel"></span>: <span id="time">0</span> s</p>
+<div class="log" id="log"></div>
+<form id="form"><input id="code" inputmode="numeric" maxlength="4" autocomplete="off" placeholder="····"> <button class="primary" id="open" data-t="open"></button></form>
+<p id="msg" role="status"></p>
+<section id="done" hidden>
+  <h2 data-t="solved"></h2>
+  <p id="result"></p>
+  <textarea id="text" readonly rows="3"></textarea>
+  <p><button class="primary" id="share" data-t="share"></button>
+  <a class="btn" id="wa" target="_blank" rel="noopener">WhatsApp</a>
+  <a class="btn" id="fb" target="_blank" rel="noopener">Facebook</a>
+  <a class="btn" id="li" target="_blank" rel="noopener">LinkedIn</a></p>
+  <p id="hint" role="status"></p>
+  <p data-t="cta"></p>
+  <a class="btn" href="/" data-t="site"></a>
+</section>
+</main>
+<script>
+const T={
+nl:{kicker:"Storing 4 van januari",title:"Help de robot: de server is op slot",intro:"De code heeft vier cijfers. De eerste drie verdien je door de storingen van week 1, 2 en 3 op te lossen.",logTitle:"Logboek",timeLabel:"Tijd",check:"Test de printer",solved:"🔓 De server is open!",share:"Kopieer je uitslag",copied:"Gekopieerd!",paste:"Je uitslag is gekopieerd. Plak hem in je bericht (Ctrl+V of lang drukken).",cta:"Echte storing? Dan weet u ons te vinden.",site:"Naar BoomkampOnline",wrong:"Foute code. De server blijft op slot.",result:"Ik heb de server in {s} seconden geopend, met {p} foute code(s).",open:"Open de server",week:"Week",last:"Cijfer 4: tel cijfer 1, 2 en 3 op en neem het laatste cijfer van de uitkomst."},
+en:{kicker:"January outage 4",title:"Help the robot: the server is locked",intro:"The code has four digits. You earn the first three by solving the outages of weeks 1, 2 and 3.",logTitle:"Logbook",timeLabel:"Time",check:"Test the printer",solved:"🔓 The server is open!",share:"Copy your result",copied:"Copied!",paste:"Your result is copied. Paste it into your post (Ctrl+V or long press).",cta:"A real outage? You know where to find us.",site:"To BoomkampOnline",wrong:"Wrong code. The server stays locked.",result:"I opened the server in {s} seconds, with {p} wrong code(s).",open:"Open the server",week:"Week",last:"Digit 4: add digits 1, 2 and 3 and take the last digit of the total."},
+de:{kicker:"Störung 4 im Januar",title:"Hilf dem Roboter: Der Server ist gesperrt",intro:"Der Code hat vier Ziffern. Die ersten drei verdienst du, indem du die Störungen der Wochen 1, 2 und 3 löst.",logTitle:"Logbuch",timeLabel:"Zeit",check:"Drucker testen",solved:"🔓 Der Server ist offen!",share:"Ergebnis kopieren",copied:"Kopiert!",paste:"Dein Ergebnis ist kopiert. Füge es in deinen Beitrag ein (Strg+V oder lange drücken).",cta:"Echte Störung? Sie wissen, wo Sie uns finden.",site:"Zu BoomkampOnline",wrong:"Falscher Code. Der Server bleibt gesperrt.",result:"Ich habe den Server in {s} Sekunden geöffnet, mit {p} falschen Code(s).",open:"Server öffnen",week:"Woche",last:"Ziffer 4: Addiere Ziffer 1, 2 und 3 und nimm die letzte Ziffer der Summe."}};
+const $=id=>document.getElementById(id);
+let start=0,timer=0,tries=0,secs=0,solved=false;
+let lang=new URLSearchParams(location.search).get("lang")||(navigator.language||"nl").slice(0,2);
+if(!T[lang])lang="en";
+const fill=(s,o)=>s.replace(/\{(\w)\}/g,(_,k)=>o[k]);
+let failed=false;
+function render(){
+  const t=T[lang];document.documentElement.lang=lang;
+  document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t[e.dataset.t]);
+  document.querySelectorAll("[data-l]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===lang));
+  $("log").replaceChildren(...["week1.html","week2.html","week3.html"].map((href,i)=>{
+    const p=document.createElement("p");p.append(Object.assign(document.createElement("a"),{href:href+"?lang="+lang,textContent:`${t.week} ${i+1} →`}));return p}),
+    Object.assign(document.createElement("p"),{textContent:t.last}));
+  $("code").ariaLabel="Code";$("code").disabled=$("open").disabled=solved;
+  $("msg").textContent=failed&&!solved?t.wrong:"";
+  $("done").hidden=!solved;
+  if(solved){
+    $("result").textContent=fill(t.result,{s:secs,p:tries});
+    const url="https://boomkamponline.nl/puzzel/week4.html?lang="+lang,all=$("result").textContent+" "+url,u=encodeURIComponent(url);
+    $("text").value=all;
+    $("wa").href="https://wa.me/?text="+encodeURIComponent(all);
+    $("fb").href="https://www.facebook.com/sharer/sharer.php?u="+u;
+    $("li").href="https://www.linkedin.com/sharing/share-offsite/?url="+u;
+  }
+}
+function tick(){secs=Math.round((Date.now()-start)/1000);$("time").textContent=secs}
+function begin(){if(!start){start=Date.now();timer=setInterval(tick,500)}}
+$("code").oninput=begin;
+$("form").onsubmit=e=>{e.preventDefault();const c=$("code").value.trim();if(solved||c.length!==4)return;begin();
+  if(c==="4273"){solved=true;clearInterval(timer);tick()}else{failed=true;tries++}render()};
+$("share").onclick=async()=>{
+  const box=$("text");let ok=false;
+  try{await navigator.clipboard.writeText(box.value);ok=true}
+  catch(e){box.focus();box.select();ok=document.execCommand("copy")}
+  if(ok)$("share").textContent=T[lang].copied;else{box.focus();box.select()}
+};
+["fb","li"].forEach(id=>$(id).addEventListener("click",()=>{
+  navigator.clipboard?.writeText($("text").value).catch(()=>{});
+  $("hint").textContent=T[lang].paste;
+}));
+document.querySelectorAll("[data-l]").forEach(b=>b.onclick=()=>{lang=b.dataset.l;render()});
+render();
+</script>
+  <script src="puzzel.js" data-week="4"></script>
+</body>
+</html>

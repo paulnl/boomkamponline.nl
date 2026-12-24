@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Help de robot: de printer doet niets | BoomkampOnline</title>
+<meta name="description" content="Storing 1 van januari: help de robot de printer weer aan de praat te krijgen.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://boomkamponline.nl/puzzel/week1.html">
+<meta property="og:title" content="Help de robot: de printer doet niets">
+<meta property="og:description" content="Kun jij de printer weer aan de praat krijgen? Speel de puzzel.">
+<meta property="og:image" content="https://boomkamponline.nl/puzzel/week1.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#14181f;color:#f2eee8;font:16px/1.5 system-ui,sans-serif}
+main{max-width:560px;margin:auto;padding:20px 16px 40px}
+h1{font-size:1.6rem;line-height:1.2;margin:.6em 0 .3em}
+.kicker,#time{color:#ff9d3c;font-weight:700}
+nav{text-align:right}
+button,a.btn{font:inherit;cursor:pointer;border:1px solid #ff9d3c;background:none;color:inherit;border-radius:8px;padding:8px 14px;text-decoration:none;display:inline-block}
+nav button{padding:2px 8px;margin-left:4px}
+button[aria-pressed=true],.primary{background:#ff9d3c!important;color:#14181f!important;font-weight:700}
+button:disabled{opacity:.25;cursor:default}
+.log{background:#1f2530;border-left:4px solid #ff9d3c;border-radius:8px;padding:8px 12px}
+ol{list-style:none;padding:0;counter-reset:s}
+li{counter-increment:s;display:flex;align-items:center;gap:8px;background:#262e3b;border-radius:10px;padding:8px 10px;margin:8px 0}
+li::before{content:counter(s);color:#ff9d3c;font-weight:700;width:1.2em}
+li span{flex:1}
+li button{padding:4px 11px}
+#msg{min-height:1.5em;font-weight:700}
+#done{background:#1f2530;border-radius:12px;padding:16px;text-align:center}
+textarea{width:100%;font:inherit;background:#14181f;color:inherit;border:1px solid #444;border-radius:8px;padding:8px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main>
+<nav><button data-l="nl">NL</button><button data-l="en">EN</button><button data-l="de">DE</button></nav>
+<div class="kicker" data-t="kicker"></div>
+<h1 data-t="title"></h1>
+<p data-t="intro"></p>
+<h2 data-t="logTitle"></h2>
+<div class="log" id="log"></div>
+<p><span data-t="timeLabel"></span>: <span id="time">0</span> s</p>
+<ol id="steps"></ol>
+<button class="primary" id="check" data-t="check"></button>
+<p id="msg" role="status"></p>
+<section id="done" hidden>
+  <h2 data-t="solved"></h2>
+  <p id="result"></p>
+  <p><strong><span data-t="digit"></span> <span style="font-size:1.6rem;color:#ff9d3c">4</span></strong></p>
+  <textarea id="text" readonly rows="3"></textarea>
+  <p><button class="primary" id="share" data-t="share"></button>
+  <a class="btn" id="wa" target="_blank" rel="noopener">WhatsApp</a>
+  <a class="btn" id="fb" target="_blank" rel="noopener">Facebook</a>
+  <a class="btn" id="li" target="_blank" rel="noopener">LinkedIn</a></p>
+  <p id="hint" role="status"></p>
+  <p data-t="cta"></p>
+  <a class="btn" href="/" data-t="site"></a>
+</section>
+</main>
+<script>
+const T={
+nl:{digit:"Bewaar dit! Cijfer 1 van de servercode:",kicker:"Storing 1 van januari",title:"Help de robot: de printer doet niets",intro:"Zet de zes stappen met de pijltjes in de juiste volgorde. In het logboek van de robot staan de aanwijzingen.",logTitle:"Logboek",timeLabel:"Tijd",check:"Test de printer",solved:"🖨️ Hij doet het!",share:"Kopieer je uitslag",copied:"Gekopieerd!",paste:"Je uitslag is gekopieerd. Plak hem in je bericht (Ctrl+V of lang drukken).",cta:"Echte storing? Dan weet u ons te vinden.",site:"Naar BoomkampOnline",wrong:"Nog niet. {n} van de 6 stappen staan op de juiste plek.",result:"Ik heb de printer in {s} seconden verslagen, met {p} testpoging(en).",up:"Omhoog",down:"Omlaag",
+steps:["Zet de printer aan","Lees de foutmelding","Haal de papierprop eruit","Leg nieuw papier in de lade","Wis de oude printopdrachten","Print een testpagina"],
+log:["Het schermpje bleef zwart zolang er geen stroom was.","Pas na het lezen wist ik dat er papier vastzat.","Nieuw papier paste er pas in toen de prop weg was.","De wachtrij wiste ik met vers papier al in de lade.","De testpagina kwam helemaal aan het einde."]},
+en:{digit:"Keep this! Digit 1 of the server code:",kicker:"January outage 1",title:"Help the robot: the printer is dead",intro:"Use the arrows to put the six steps in the right order. The robot's logbook holds the clues.",logTitle:"Logbook",timeLabel:"Time",check:"Test the printer",solved:"🖨️ It works!",share:"Copy your result",copied:"Copied!",paste:"Your result is copied. Paste it into your post (Ctrl+V or long press).",cta:"A real outage? You know where to find us.",site:"To BoomkampOnline",wrong:"Not yet. {n} of 6 steps are in the right place.",result:"I beat the printer in {s} seconds, with {p} test attempt(s).",up:"Move up",down:"Move down",
+steps:["Switch on the printer","Read the error message","Remove the jammed paper","Load new paper into the tray","Clear the old print jobs","Print a test page"],
+log:["The screen stayed black while there was no power.","Only after reading it did I know paper was stuck.","New paper only fitted once the jam was gone.","I cleared the queue with fresh paper already in the tray.","The test page came at the very end."]},
+de:{digit:"Gut merken! Ziffer 1 des Servercodes:",kicker:"Störung 1 im Januar",title:"Hilf dem Roboter: Der Drucker streikt",intro:"Bringe die sechs Schritte mit den Pfeilen in die richtige Reihenfolge. Die Hinweise stehen im Logbuch des Roboters.",logTitle:"Logbuch",timeLabel:"Zeit",check:"Drucker testen",solved:"🖨️ Er druckt!",share:"Ergebnis kopieren",copied:"Kopiert!",paste:"Dein Ergebnis ist kopiert. Füge es in deinen Beitrag ein (Strg+V oder lange drücken).",cta:"Echte Störung? Sie wissen, wo Sie uns finden.",site:"Zu BoomkampOnline",wrong:"Noch nicht. {n} von 6 Schritten stehen richtig.",result:"Ich habe den Drucker in {s} Sekunden besiegt, mit {p} Testversuch(en).",up:"Nach oben",down:"Nach unten",
+steps:["Drucker einschalten","Fehlermeldung lesen","Papierstau entfernen","Neues Papier einlegen","Alte Druckaufträge löschen","Testseite drucken"],
+log:["Ohne Strom blieb das Display schwarz.","Erst nach dem Lesen wusste ich, dass Papier feststeckt.","Neues Papier passte erst, als der Stau weg war.","Die Warteschlange löschte ich, als frisches Papier schon im Fach lag.","Die Testseite kam ganz am Schluss."]}};
+const $=id=>document.getElementById(id);
+let order=[3,5,1,4,0,2],start=0,timer=0,tries=0,secs=0,solved=false,last=null;
+let lang=new URLSearchParams(location.search).get("lang")||(navigator.language||"nl").slice(0,2);
+if(!T[lang])lang="en";
+const fill=(s,o)=>s.replace(/\{(\w)\}/g,(_,k)=>o[k]);
+function render(){
+  const t=T[lang];document.documentElement.lang=lang;
+  document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t[e.dataset.t]);
+  document.querySelectorAll("[data-l]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===lang));
+  $("log").replaceChildren(...[3,0,4,2,1].map(i=>Object.assign(document.createElement("div"),{textContent:"• "+t.log[i]})));
+  $("steps").replaceChildren(...order.map((id,i)=>{
+    const li=document.createElement("li"),sp=document.createElement("span");sp.textContent=t.steps[id];li.append(sp);
+    [[-1,"▲",t.up],[1,"▼",t.down]].forEach(([d,ch,label])=>{
+      const b=document.createElement("button");b.textContent=ch;b.ariaLabel=label+": "+t.steps[id];
+      b.disabled=solved||i+d<0||i+d>5;b.onclick=()=>move(i,d);li.append(b)});
+    return li}));
+  $("check").disabled=solved;
+  $("msg").textContent=last===null||solved?"":fill(t.wrong,{n:last});
+  $("done").hidden=!solved;
+  if(solved){
+    $("result").textContent=fill(t.result,{s:secs,p:tries});
+    const url="https://boomkamponline.nl/puzzel/week1.html?lang="+lang,all=$("result").textContent+" "+url,u=encodeURIComponent(url);
+    $("text").value=all;
+    $("wa").href="https://wa.me/?text="+encodeURIComponent(all);
+    $("fb").href="https://www.facebook.com/sharer/sharer.php?u="+u;
+    $("li").href="https://www.linkedin.com/sharing/share-offsite/?url="+u;
+  }
+}
+function tick(){secs=Math.round((Date.now()-start)/1000);$("time").textContent=secs}
+function begin(){if(!start){start=Date.now();timer=setInterval(tick,500)}}
+function move(i,d){begin();[order[i],order[i+d]]=[order[i+d],order[i]];last=null;render()}
+$("check").onclick=()=>{begin();tries++;const n=order.filter((v,i)=>v===i).length;
+  if(n===6){solved=true;clearInterval(timer);tick()}last=n;render()};
+$("share").onclick=async()=>{
+  const box=$("text");let ok=false;
+  try{await navigator.clipboard.writeText(box.value);ok=true}
+  catch(e){box.focus();box.select();ok=document.execCommand("copy")}
+  if(ok)$("share").textContent=T[lang].copied;else{box.focus();box.select()}
+};
+["fb","li"].forEach(id=>$(id).addEventListener("click",()=>{
+  navigator.clipboard?.writeText($("text").value).catch(()=>{});
+  $("hint").textContent=T[lang].paste;
+}));
+document.querySelectorAll("[data-l]").forEach(b=>b.onclick=()=>{lang=b.dataset.l;render()});
+render();
+</script>
+  <script src="puzzel.js" data-week="1"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Doorsturen…</title>
+  <meta name="robots" content="noindex">
+  <script>
+    (function () {
+      var q = window.location.search || '';
+      var target = 'week1.html' + q;
+      window.location.replace(target);
+    })();
+  </script>
+  <noscript><meta http-equiv="refresh" content="0; url=week1.html"></noscript>
+</head>
+<body>
+  <p>Doorsturen naar <a id="link" href="week1.html">week 1</a>…</p>
+  <script>
+    (function(){ var a=document.getElementById('link'); if(a) a.href='week1.html'+(window.location.search||''); })();
+  </script>
+</body>
+</html>
